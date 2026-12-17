@@ -1,7 +1,20 @@
 {
-  "generated_at": "2026-12-17T03:36:37.726Z",
+  "generated_at": "2026-12-17T11:57:45.724Z",
   "username": "PrK071",
   "repos": [
+    {
+      "name": "PrK071.github.io",
+      "description": null,
+      "html_url": "https://github.com/PrK071/PrK071.github.io",
+      "homepage": null,
+      "language": "HTML",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "topics": [],
+      "pushed_at": "2026-12-17T03:36:38Z",
+      "updated_at": "2026-08-24T01:39:20Z"
+    },
     {
       "name": "guardian-tales-bot",
       "description": "Guardian Tales no MSI Player: automação local, memória SQLite e controladores contínuos V3 em desenvolvimento.",
@@ -14,19 +27,6 @@
       "topics": [],
       "pushed_at": "2026-12-16T21:39:23Z",
       "updated_at": "2026-11-20T16:16:06Z"
-    },
-    {
-      "name": "PrK071.github.io",
-      "description": null,
-      "html_url": "https://github.com/PrK071/PrK071.github.io",
-      "homepage": null,
-      "language": "HTML",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "topics": [],
-      "pushed_at": "2026-12-16T20:27:17Z",
-      "updated_at": "2026-08-24T01:39:20Z"
     },
     {
       "name": "simpleenglish",
