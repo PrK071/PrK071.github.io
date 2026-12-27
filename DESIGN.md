@@ -1,318 +1,343 @@
 ---
 name: "Luiz Gabriel — PRK-071"
-description: "PS2-era Y2K disc archive aesthetic uniting obsidian cobalt depth, liquid chrome display type, 1px Win98 beveled windows, and translucent ocean-cyan & atomic-violet acrylic shells."
+description: "Dual-polarity 2000–2003 PlayStation 2 cover-art editorial system pairing a jet-black PAL banner and spectral-cobalt noir spreads with a clinical glacial-mint Phase Paradox light spread."
 colors:
-  ocean: "#26b8ff"
-  ocean-bright: "#8eeaff"
-  ink-on-ocean: "#040914"
-  violet: "#8b4dff"
-  violet-soft: "#c9a8ff"
-  void: "#05060b"
-  void-deep: "#030408"
-  chrome-hi: "#f3f7ff"
-  chrome-mid: "#b4c4df"
-  ink: "#eef4ff"
-  ink-secondary: "#c0cde3"
-  ink-muted: "#8ea1c4"
-  surface-win: "rgba(9, 14, 32, 0.84)"
-  surface-recessed: "rgba(4, 7, 18, 0.88)"
-  bevel-light: "rgba(218, 232, 255, 0.44)"
-  bevel-dark: "rgba(24, 38, 82, 0.92)"
+  cobalt-deep: "#0e2356"
+  cobalt: "#2258d6"
+  cobalt-mist: "#7eb2ff"
+  mint-mist: "#7be9d8"
+  mint-deep: "#0c7267"
+  phase-mint-tint: "rgba(91, 220, 200, 0.18)"
+  crimson: "#e03b2a"
+  black: "#000000"
+  void: "#05070c"
+  pearl: "#f3f6fa"
+  pure-white: "#ffffff"
+  silver: "#c9d2df"
+  ash: "#8f9cad"
+  glass-panel: "rgba(8, 13, 24, 0.72)"
+  hairline-dark: "rgba(243, 246, 250, 0.2)"
+  hairline-strong: "rgba(243, 246, 250, 0.42)"
+  phase-ground: "#f3f6f7"
+  phase-ink: "#10161e"
+  phase-body: "#2c3746"
+  phase-muted: "#536274"
+  phase-rule: "rgba(16, 22, 30, 0.16)"
 typography:
   display:
-    fontFamily: "'Chakra Petch', sans-serif"
-    fontSize: "clamp(2.55rem, 5.1vw, 4.35rem)"
-    fontWeight: 700
-    lineHeight: 0.98
-    letterSpacing: "-0.02em"
+    fontFamily: "'Michroma', sans-serif"
+    fontSize: "clamp(2.1rem, 4.35vw, 3.65rem)"
+    fontWeight: 400
+    lineHeight: 1.12
+    letterSpacing: "0.14em"
   display-sub:
-    fontFamily: "'Chakra Petch', sans-serif"
-    fontSize: "clamp(1.45rem, 2.75vw, 2.3rem)"
-    fontWeight: 600
-    lineHeight: 0.98
-    letterSpacing: "0.04em"
-  headline:
-    fontFamily: "'Chakra Petch', sans-serif"
-    fontSize: "clamp(1.95rem, 3.8vw, 2.75rem)"
-    fontWeight: 700
-    letterSpacing: "0.02em"
+    fontFamily: "'Jura', sans-serif"
+    fontSize: "clamp(1rem, 1.85vw, 1.48rem)"
+    fontWeight: 400
+    letterSpacing: "0.34em"
+  headline-phase:
+    fontFamily: "'Jura', sans-serif"
+    fontSize: "clamp(2.1rem, 4.2vw, 3.25rem)"
+    fontWeight: 300
+    letterSpacing: "0.28em"
+  headline-noir:
+    fontFamily: "'Michroma', sans-serif"
+    fontSize: "clamp(1.85rem, 3.6vw, 2.75rem)"
+    fontWeight: 400
+    letterSpacing: "0.18em"
   title:
-    fontFamily: "'Chakra Petch', sans-serif"
-    fontSize: "1.32rem"
-    fontWeight: 700
-    lineHeight: 1.15
-  subtitle:
-    fontFamily: "'Chakra Petch', sans-serif"
-    fontSize: "1rem"
-    fontWeight: 700
+    fontFamily: "'Michroma', sans-serif"
+    fontSize: "1.25rem"
+    fontWeight: 400
     letterSpacing: "0.08em"
+  subhead:
+    fontFamily: "'Jura', sans-serif"
+    fontSize: "0.92rem"
+    fontWeight: 600
+    letterSpacing: "0.22em"
   body:
-    fontFamily: "'Exo 2', sans-serif"
+    fontFamily: "'Barlow', sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.62
-  label:
-    fontFamily: "'Chakra Petch', sans-serif"
-    fontSize: "0.82rem"
-    fontWeight: 700
-    letterSpacing: "0.12em"
+  nav-action:
+    fontFamily: "'Jura', sans-serif"
+    fontSize: "0.84rem"
+    fontWeight: 600
+    letterSpacing: "0.2em"
   mono-visor:
     fontFamily: "'JetBrains Mono', monospace"
     fontSize: "0.94rem"
     fontWeight: 400
-  mono:
+  mono-meta:
     fontFamily: "'JetBrains Mono', monospace"
     fontSize: "0.75rem"
     fontWeight: 500
-    letterSpacing: "0.08em"
+    letterSpacing: "0.14em"
     fontFeature: "tnum"
 rounded:
   none: "0px"
-  hairline: "1px"
 spacing:
-  xs: "6px"
-  sm: "8px"
-  md: "12px"
-  lg: "20px"
-  xl: "28px"
-  2xl: "36px"
-  section-mobile: "64px"
-  section: "92px"
+  xs: "8px"
+  sm: "14px"
+  md: "18px"
+  lg: "24px"
+  xl: "36px"
+  2xl: "52px"
+  section-mobile: "72px"
+  section: "108px"
 components:
-  button-primary:
-    backgroundColor: "{colors.ocean}"
-    textColor: "{colors.ink-on-ocean}"
-    typography: "{typography.label}"
-    rounded: "{rounded.hairline}"
-    padding: "12px 22px"
-  button-bevel:
-    backgroundColor: "{colors.surface-win}"
-    textColor: "{colors.chrome-hi}"
-    typography: "{typography.label}"
-    rounded: "{rounded.hairline}"
-    padding: "12px 22px"
-  button-bevel-hover:
-    textColor: "#ffffff"
-  contact-button:
-    backgroundColor: "{colors.surface-win}"
-    textColor: "{colors.chrome-hi}"
-    typography: "{typography.label}"
+  ps2-banner:
+    backgroundColor: "{colors.black}"
+    textColor: "{colors.silver}"
+    height: "52px"
+    padding: "0 36px"
+  pal-box:
+    backgroundColor: "{colors.black}"
+    textColor: "{colors.pure-white}"
+    typography: "{typography.mono-meta}"
     rounded: "{rounded.none}"
-    padding: "13px 22px"
-    width: "158px"
+    padding: "4px 8px"
+  button-primary:
+    backgroundColor: "{colors.pearl}"
+    textColor: "{colors.black}"
+    typography: "{typography.nav-action}"
+    rounded: "{rounded.none}"
+    padding: "13px 26px"
+  button-primary-hover:
+    backgroundColor: "{colors.pure-white}"
+  button-hairline:
+    backgroundColor: "rgba(5, 9, 18, 0.56)"
+    textColor: "{colors.pearl}"
+    typography: "{typography.nav-action}"
+    rounded: "{rounded.none}"
+    padding: "13px 26px"
+  button-hairline-hover:
+    backgroundColor: "rgba(243, 246, 250, 0.14)"
+    textColor: "{colors.pure-white}"
+  contact-button:
+    backgroundColor: "rgba(5, 8, 16, 0.72)"
+    textColor: "{colors.pearl}"
+    typography: "{typography.nav-action}"
+    rounded: "{rounded.none}"
+    padding: "13px 24px"
+    width: "164px"
   contact-button-hover:
-    backgroundColor: "{colors.ocean}"
-    textColor: "{colors.ink-on-ocean}"
-  nav-topbar:
-    backgroundColor: "{colors.void}"
-    textColor: "{colors.ink-secondary}"
-    height: "54px"
-    padding: "0 28px"
-  type-visor:
-    backgroundColor: "{colors.surface-recessed}"
-    textColor: "{colors.ink}"
+    backgroundColor: "{colors.pearl}"
+    textColor: "{colors.black}"
+  role-visor:
+    textColor: "#eef4fa"
     typography: "{typography.mono-visor}"
     rounded: "{rounded.none}"
-    padding: "8px 15px"
-    height: "42px"
-  win98-panel:
-    backgroundColor: "{colors.surface-win}"
-    textColor: "{colors.ink}"
+    padding: "6px 0 6px 14px"
+    height: "34px"
+  hero-index-rail:
+    backgroundColor: "{colors.glass-panel}"
+    textColor: "{colors.silver}"
     rounded: "{rounded.none}"
-  project-module:
-    backgroundColor: "{colors.surface-win}"
-    textColor: "{colors.ink-secondary}"
-    rounded: "{rounded.none}"
-    padding: "20px 20px 22px"
-  filter-tab:
-    backgroundColor: "{colors.surface-recessed}"
-    textColor: "{colors.ink-secondary}"
-    rounded: "{rounded.none}"
-    padding: "8px 15px"
-  filter-tab-active:
-    backgroundColor: "{colors.ocean}"
-    textColor: "{colors.ink-on-ocean}"
-  acrylic-plate:
-    backgroundColor: "{colors.surface-win}"
-    textColor: "{colors.ink}"
+  disc-plate:
+    backgroundColor: "rgba(9, 14, 26, 0.84)"
+    textColor: "{colors.silver}"
     rounded: "{rounded.none}"
     padding: "22px 22px 24px"
-  skill-chip:
-    backgroundColor: "{colors.surface-recessed}"
-    textColor: "{colors.ink}"
-    typography: "{typography.mono}"
+  filter-pill:
+    backgroundColor: "transparent"
+    textColor: "{colors.ash}"
     rounded: "{rounded.none}"
-    padding: "5px 10px"
+    padding: "8px 16px"
+  filter-pill-active:
+    backgroundColor: "{colors.pearl}"
+    textColor: "{colors.black}"
+  phase-tag:
+    backgroundColor: "rgba(255, 255, 255, 0.76)"
+    textColor: "{colors.phase-ink}"
+    rounded: "{rounded.none}"
+    padding: "5px 11px"
+  phase-tag-core:
+    backgroundColor: "{colors.phase-mint-tint}"
+    textColor: "#083d37"
 ---
 
 # Design System: Luiz Gabriel — PRK-071
 
 ## Overview
 
-**Creative North Star: "PS2 Disc Archive"**
+**Creative North Star: "PS2 Cover Art Editorial (2000–2003)"**
 
-Every screen element behaves like a precision piece of 2000–2004 PlayStation 2 system software and Win98/2000 archival hardware floating over an obsidian cobalt void. Translucent DualShock-era ocean-cyan and atomic-violet acrylic shells, razor-sharp 1px directional bevels, and extruded liquid-chrome display typography give the portfolio unmistakable physical materiality without sacrificing recruiter-grade scan speed.
+Every section behaves like a high-craft physical PlayStation 2 PAL box sleeve and manual booklet from 2000–2003, anchored at the viewport top by a jet-black (`#000000`) console banner, a razor-sharp `1px` white separator, and a split `[PAL|BR]` region stamp. The page alternates intentionally between two photographic polarities drawn directly from four reference sleeves: nocturnal atmospheric spreads (`Project ZERO`, `Dead or Alive 2`, `Silent Hill 3`) bathed in spectral cobalt bloom, vertical fluted-glass ribs, and fine 35mm film grain, contrasted against a clinical, luminous `Phase Paradox` light spread (`#f3f6f7`) etched with glacial seafoam-mint wireframe mist and Swiss-strict hairline rules.
 
-This system explicitly rejects generic neon SaaS pill-cards, bubbly rounded containers, acid-lime cyberpunk clichés, and flat black backgrounds devoid of spatial depth. Atmospheric texture stays strictly subordinate to legibility: the real-time Three.js liquid-chrome 5-point star and gliding perspective wireframe horizon fade back as visitors scroll into dense project metadata, while subtle CRT scanlines and a masked halftone veil remain non-interactive behind crisp high-contrast silver-white prose.
+This system explicitly rejects the previously attempted Win98 beveled-window purple-gradient build, liquid-chrome 3D widgets, decorative `_ □ ×` chrome buttons, neon SaaS pill cards, and rounded container clichés. Print-editorial restraint replaces chrome ornament: sharp `0px` corners, wide-tracked `Michroma` and `Jura` titling, crisp `1px` hairline dividers, and a single `7px`–`8px` crimson micro-stamp (`#e03b2a`) guide recruiters cleanly from the hero Disc Index rail through live-synced GitHub projects and contact channels.
 
 **Key Characteristics:**
-- Orthogonal zero-radius hardware geometry (`0px` corners across windows, tabs, and chips; `1px` micro-chamfer only on `.btn` action controls).
-- Four-side directional 1px Win98/2000 bevels (`--bevel-light` top/left, `--bevel-dark` right/bottom) that invert for recessed telemetry wells and active button presses.
-- Dual translucent spectral accents — ocean cyan (`#26b8ff`) for primary action and telemetry focus, atomic violet (`#8b4dff`) for secondary depth and disc indexing — anchored by brushed chrome silver (`#f3f7ff`) headlines.
-- Continuous disc-track cataloging (`DISC_01`, `TRK 01`, `ONLINE // HH:MM:SS`) in tabular monospace paired with clean achromatic reading copy (`#eef4ff` / `#c0cde3`).
-- Real-time WebGL atmospheric backdrop paired with static structural clarity and full `prefers-reduced-motion` degradation.
+- Iconic jet-black (`#000000`) fixed `52px` PlayStation 2 header banner sealed by a `1px` white bottom rule (`rgba(255, 255, 255, 0.86)`) and an inverted `[PAL|BR]` monochrome box.
+- Dual-polarity editorial rhythm: nocturnal cobalt-void spreads (`#05070c` with `#0e2356` / `#2258d6` spectral blooms) sandwiching a clinical `Phase Paradox` white-glacial spread (`#f3f6f7` with `#10161e` ink and `#0c7267` deep mint accents).
+- Atmospheric print finishes layered behind zero-radius hairline grids: DOA2 vertical fluted-glass ribs (`18px` hero, `28px` projects), frosted cobalt title bands (`backdrop-filter: blur(6px)`), translucent seafoam wireframe backdrop (`#sobre`), and fixed `5.5%` 35mm SVG fractal-noise film grain.
+- Four-font typographic discipline uniting `Michroma` extended display, wide-tracked `Jura` subheads and actions, `Barlow` reading prose, and `JetBrains Mono` tabular colophon metadata.
+- Singular `7px`–`8px` square crimson registration marks (`#e03b2a`) punctuating major editorial anchors without competing against the cobalt-and-mint spectrum.
 
 ## Colors
 
-A deep obsidian-cobalt void illuminated exclusively by translucent ocean-cyan, atomic-violet, and brushed liquid-chrome silver registers.
+A disciplined dual-polarity palette pairing nocturnal spectral cobalt (`#0e2356` / `#2258d6`) and glacial mint (`#7be9d8`) against abyssal dark spreads, inverted into crisp charcoal ink (`#10161e`) and clinical deep mint (`#0c7267`) on a luminous white-mist paper plane, punctuated by a tiny crimson registration stamp (`#e03b2a`).
 
 ### Primary
-- **Ocean Cyan** (`#26b8ff` / `--ocean`): Primary active edge, keyboard `:focus-visible` outline (`2px solid`), caret color, pulsing signal LED, primary hover border, and base hue for the 3-stop ocean button gradient (`--btn-ocean-grad`).
-- **Ocean Bright** (`#8eeaff` / `--ocean-bright`): Illuminated cyan accent for hero surname display, top-left HUD bracket, active telemetry readouts, brand suffix (`-071`), track numbers, and card subtitle lines.
-- **Ink on Ocean** (`#040914`): High-contrast abyssal dark ink placed exclusively atop ocean-cyan gradient surfaces (primary CTA, active filter tabs, live demo actions, and hovered contact buttons).
+- **Cobalt Deep** (`#0e2356` / `--cobalt-deep`): Deep nocturnal blue wash driving the frosted `.doa-title-band` (`rgba(14, 35, 86, 0.42)`), featured `.disc-plate-banner` header gradient (`0.86`), and closing `.contact-scrim` radial aura (`0.34`).
+- **Spectral Cobalt** (`#2258d6` / `--cobalt`): Luminous `Project ZERO` spectral halo powering `.hero-title` vertical text bloom (`0.72`–`0.78`), `.noir-projects` ambient radial glow (`0.22`), `.noir-head h2` and `.contact-box h2` light bleed, and hover washes on `.rail-item` (`0.28`) and `.manual-row` (`0.14`).
+- **Cobalt Mist** (`#7eb2ff` / `--cobalt-mist`): Icy cobalt highlight reserved for the `>_` terminal prompt inside `.role-visor`.
 
 ### Secondary
-- **Atomic Violet** (`#8b4dff` / `--violet`): Secondary spectral accent driving the right half of section header divider rules, translucent 3D acrylic monoliths, ambient radial halos, and violet tag borders.
-- **Violet Soft** (`#c9a8ff` / `--violet-soft`): High-luminance lavender highlight for the CLI visor prompt (`>_`), bottom-right HUD bracket, GitHub star pills, and spotlight track badges.
+- **Glacial Mint Mist** (`#7be9d8` / `--mint-mist`): High-luminance seafoam accent across dark spreads: `PRK071` wordmark numerals, nav underline reveals, global `:focus-visible` outlines (`2px solid`), text caret, `.role-visor` left border and cursor, `.btn.primary:hover` border, disc indices, `.sync-btn` ink/border, featured subtitles, accent tags, and footer link hover.
+- **Clinical Mint Deep** (`#0c7267` / `--mint-deep`): High-contrast dark seafoam accent calibrated for the light `Phase Paradox` spread: `2px` `.phase-status-note` left accent bar, `01`–`04` `.phase-idx` row numbers, and `.phase-tag.core` border (`rgba(12, 114, 103, 0.45)`).
+- **Phase Mint Tint** (`rgba(91, 220, 200, 0.18)` / `--phase-mint-tint`): Translucent glacial wash marking core stack tags (`.phase-tag.core`: `Python`, `FastAPI`, `React / Vite`, paired with `#083d37` ink) on the clinical light spread.
+
+### Tertiary
+- **Silent Hill Crimson** (`#e03b2a` / `--crimson`): Surgical editorial micro-stamp rendered exclusively as `7px × 7px` (`.rail-dot`) or `8px × 8px` (`.crimson-mark`) unrounded squares anchoring the Disc Index header, hero colophon, Status subhead, Projects sync status, and footer colophon.
 
 ### Neutral
-- **Obsidian Void** (`#05060b` / `--void`): Primary document ground and WebGL exponential fog color (`0x05060b`), ensuring seamless transition between DOM sections and 3D canvas.
-- **Abyssal Track** (`#030408` / `--void-deep`): Recessed scrollbar track background beneath the chrome-beveled thumb.
-- **Chrome Highlight** (`#f3f7ff` / `--chrome-hi`): Brushed liquid-chrome silver for display headlines, brand wordmark, section headings, and beveled button labels.
-- **Chrome Mid** (`#b4c4df` / `--chrome-mid`): Metallic silver-slate for inactive HUD brackets (`tr`, `bl`), hardware spec strip labels, and footer barcode bars.
-- **Silver Ink** (`#eef4ff` / `--ink`): Primary achromatic reading ink for body text and high-legibility content.
-- **Secondary Ink** (`#c0cde3` / `--ink-secondary`): Cool silver-white copy for hero descriptions, project summaries, focus list rows, and default navigation buttons.
-- **Muted Telemetry Ink** (`#8ea1c4` / `--ink-muted`): De-emphasized slate-blue for timestamps, repository update dates, disc identifiers (`DISC 01 // PAL-BR`), and secondary metadata.
-- **Window Surface** (`rgba(9, 14, 32, 0.84)` / `--surface-win`): Translucent midnight-cobalt panel fill used across Win98 windows, project modules, toolbars, and directory tables (paired with `backdrop-filter: blur(10px)`).
-- **Recessed Well** (`rgba(4, 7, 18, 0.88)` / `--surface-recessed`): Deeper inset fill for the CLI typing visor, topbar telemetry readout, archive track buttons, inactive filter pills, and sync controls.
-- **Bevel Light** (`rgba(218, 232, 255, 0.44)` / `--bevel-light`): Specular chrome top and left 1px edge highlight on raised windows and hardware buttons.
-- **Bevel Dark** (`rgba(24, 38, 82, 0.92)` / `--bevel-dark`): Deep cobalt right and bottom 1px edge shadow on raised panels, inverted to top and left on recessed wells.
+- **Pure Banner Black** (`#000000` / `--black`): Solid PlayStation 2 top banner bar, `#contato` base ground, footer bar, scrollbar track, `.pal-box` code fill, and inverted high-contrast ink on pearl buttons and active filter pills.
+- **Noir Void** (`#05070c` / `--void`): Primary dark document ground (`html`, `body`, `.hero`, `.noir-projects`).
+- **Pearl Ink** (`#f3f6fa` / `--pearl`): Primary cool-white ink on dark spreads, solid fill for `.btn.primary`, `.filter-pill.active`, `.mini-btn.live`, hovered `.contact-btn`, and footer barcode bars.
+- **Pure White** (`#ffffff`): Peak contrast ink for the `PRK071` banner wordmark, `[PAL|BR]` box framing and inverted region fill, noir section headings, hovered primary CTA fill, and active hover text peaks.
+- **Silver Copy** (`#c9d2df` / `--silver`): Primary long-form reading ink across dark spreads (navigation links, hero description, Disc Index preview copy, project summaries, colophon metadata, and contact text).
+- **Ash Metadata** (`#8f9cad` / `--ash`): De-emphasized slate-grey for secondary labels (`PORTFOLIO EDITION`, live clock, rail subtitles, repository update dates, inactive filter pills, and footer colophon text).
+- **Frosted Panel Glass** (`rgba(8, 13, 24, 0.72)` / `--glass-panel`): Translucent dark housing for `.hero-index-rail` paired with `backdrop-filter: blur(12px)`.
+- **Hairline Dark** (`rgba(243, 246, 250, 0.2)` / `--hairline-dark`): Subtle `1px` perimeter rules on the Disc Index rail, empty-state panels, and subtle card boundaries.
+- **Hairline Strong** (`rgba(243, 246, 250, 0.42)` / `--hairline-strong`): High-clarity `1px` editorial rules framing `.noir-head`, `.manual-index`, `.contact-box`, and hairline/contact buttons.
+- **Clinical Phase Ground** (`#f3f6f7` / `--phase-ground`): Luminous cool-white background of the `Phase Paradox` `#sobre` spread, layered beneath the translucent seafoam wireframe artwork plate (`ps2-phase-mist.jpg` at `0.92` opacity).
+- **Clinical Phase Ink** (`#10161e` / `--phase-ink`): Primary deep charcoal ink for the `#sobre` display heading, `1px` header divider, subheadings, and default `.phase-tag` labels.
+- **Clinical Phase Body** (`#2c3746` / `--phase-body`): Comfortable dark slate reading ink for biographical paragraphs and numbered focus items on `#f3f6f7`.
+- **Clinical Phase Muted** (`#536274` / `--phase-muted`): Technical grey-slate for `PROFILE // FULLSTACK & AI`, revision stamps, and stack group labels (`Core & Web`, `IA Local & Voz`, `Automação & Infra`).
+- **Clinical Phase Rule** (`rgba(16, 22, 30, 0.16)` / `--phase-rule`): Crisp `1px` hairline separating bio sections, focus list rows, and the right-hand stack matrix on the light spread.
 
 ### Named Rules
-**The Spectral Dual-Accent Rule.** Limit chromatic energy strictly to ocean cyan (`#26b8ff` / `#8eeaff`) for primary actions and system focus, and atomic violet (`#8b4dff` / `#c9a8ff`) for secondary hardware depth and metadata tags. Never introduce warm neon, acid green, or uncalibrated third accents; audit by verifying every interactive state resolves to cyan, violet, or chrome neutral.
+**The Dual-Polarity Spread Rule.** Dark noir spreads (`#05070c` / `#000000`) use cool pearl-and-silver inks (`#f3f6fa`, `#c9d2df`) with luminous mint (`#7be9d8`) and spectral cobalt (`#2258d6`) accents, while the clinical `Phase Paradox` light spread (`#f3f6f7`) strictly switches to charcoal-slate inks (`#10161e`, `#2c3746`, `#536274`) and deep seafoam mint (`#0c7267`). Never place luminous `#7be9d8` text or dark-spread silver inks directly on `#f3f6f7`; audit by verifying every light-spread element uses `--phase-*` or `--mint-deep` tokens.
 
-**The Achromatic Reading Rule.** Long-form descriptions, list entries, and biographical prose stay on cool silver-white registers (`#eef4ff` and `#c0cde3`) against dark obsidian-cobalt wells (`rgba(9, 14, 32, 0.84)` or deeper), reserving saturated cyan and violet exclusively for interactive triggers, structural edges, and short metadata markers.
+**The Crimson Micro-Stamp Rule.** Reserve `#e03b2a` (`--crimson`) exclusively for `7px`–`8px` square editorial registration markers (`.rail-dot`, `.crimson-mark`) placed at most once per major header or colophon bar. Never apply crimson to button fills, large borders, or body typography so it retains its physical PS2 sleeve-stamp authority.
+
+**The Spectral Bloom Boundary Rule.** Confine soft `#2258d6` (`--cobalt`) luminous glows strictly to display headings (`.hero-title`, `.noir-head h2`, `.contact-box h2`) and background atmosphere (`.noir-projects`, `.contact-scrim`). Keep body prose, metadata tables, and interactive buttons completely free of colored outer box-glows.
 
 ## Typography
 
-**Display / Body / Label-Mono Fonts:** `Chakra Petch` (500, 600, 700) provides angular, machined Y2K display authority for headlines and hardware labels; `Exo 2` (400, 500, 600, 700) delivers crisp humanist-geometric legibility for Portuguese prose; `JetBrains Mono` (400, 500, 600) enforces tabular precision across disc indices, CLI visors, and live GitHub telemetry.
+**Display / Subhead / Body / Label-Mono Fonts:** `Michroma` (400) delivers wide-stance, futuristic 2001 console display typography for the hero name, brand wordmark, noir headings, and project titles; `Jura` (300, 400, 500, 600, 700) provides geometric, ultra-wide-tracked editorial elegance for the clinical section header, subheads, navigation, and uppercase buttons; `Barlow` (300, 400, 500, 600) anchors effortless Portuguese reading prose; `JetBrains Mono` (400, 500) enforces tabular precision across disc indices, timestamps, `[PAL|BR]` stamps, and stack chips.
 
 ### Hierarchy
-- **Display** (`Chakra Petch`, 700, `clamp(2.55rem, 5.1vw, 4.35rem)`, line-height `0.98`, tracking `-0.02em`, uppercase): Hero primary name (`LUIZ GABRIEL`), finished with a 4-layer metallic chrome extrusion `text-shadow`.
-- **Display Surname** (`Chakra Petch`, 600, `clamp(1.45rem, 2.75vw, 2.3rem)`, line-height `0.98`, tracking `0.04em`, uppercase): Secondary hero lockup (`DE ANDRADE SOUZA`) rendered in `--ocean-bright` with a cobalt drop step.
-- **Headline** (`Chakra Petch`, 700, `clamp(1.95rem, 3.8vw, 2.75rem)`, tracking `0.02em`, uppercase): Section titles (`SOBRE MIM`, `PROJETOS`) and contact callout (`clamp(2rem, 4.2vw, 3rem)`), balanced with `text-wrap: balance`.
-- **Title** (`Chakra Petch`, 700, `1.32rem`, line-height `1.15`): Spotlight project card headings (`JARVIS`, `Kari`, `Ichthus`) with `overflow-wrap: anywhere` for long repository names.
-- **Subtitle** (`Chakra Petch`, 700, `1rem`, tracking `0.08em`, uppercase): Manifest block headings, acrylic stack plate title, and archive selector track names (`1rem`, tracking `0.03em`).
-- **Body** (`Exo 2`, 400, `1rem` / `16px`, line-height `1.62`): Document default reading copy, constrained to `58ch`–`66ch` measures (`1.02rem` in hero lead, `0.92rem`–`0.96rem` inside cards and spec sheets).
-- **Action Label** (`Chakra Petch`, 700, `0.82rem`, tracking `0.12em`, uppercase): Primary CTAs, beveled hardware buttons, and contact transmission buttons.
-- **Mono Visor** (`JetBrains Mono`, 400, `0.94rem`, mobile `0.82rem`): Interactive CLI typing visor displaying rotating engineering roles.
-- **Mono Label** (`JetBrains Mono`, 500–600, `0.75rem`, tracking `0.08em`–`0.12em`, `tabular-nums`): Win98 titlebar filenames, topbar telemetry clock, section status badges, track numbers (`TRK 01`), repository dates, and technology chips (`0.75rem`–`0.76rem`).
+- **Display** (`Michroma`, 400, `clamp(2.1rem, 4.35vw, 3.65rem)`, line-height `1.12`, tracking `0.14em` desktop / `0.08em` mobile, uppercase, `text-wrap: balance`): Hero primary title (`LUIZ GABRIEL`) in `#f6f9ff` with vertical `Project ZERO` spectral cobalt bloom.
+- **Display Subtitle** (`Jura`, 400, `clamp(1rem, 1.85vw, 1.48rem)`, tracking `0.34em` desktop / `0.2em` mobile, uppercase): Secondary surname lockup (`DE ANDRADE SOUZA`) in pale glacial mint (`#a9f5ea`) set directly beneath the display title.
+- **Headline — Clinical Phase** (`Jura`, 300, `clamp(2.1rem, 4.2vw, 3.25rem)`, tracking `0.28em` desktop / `0.16em` mobile, uppercase, `text-wrap: balance`): Light-spread section heading (`SOBRE MIM`) in `--phase-ink`, echoing `Phase Paradox` cover titling.
+- **Headline — Noir** (`Michroma`, 400, `clamp(1.85rem, 3.6vw, 2.75rem)`, tracking `0.18em`, uppercase, `text-wrap: balance`): Dark-spread section title (`PROJETOS`); the closing contact callout (`.contact-box h2`) scales slightly softer (`clamp(1.75rem, 3.6vw, 2.75rem)`, `0.14em` tracking) with split pearl-and-cobalt lateral halo.
+- **Title** (`Michroma`, 400, `1.25rem`, tracking `0.08em`, `overflow-wrap: anywhere`): Featured project disc-plate headings (`JARVIS`, `Kari`, `Ichthus`), paired with a `0.8rem` `Jura` (500, `0.18em` tracking) uppercase mint subtitle; secondary `.manual-name` rows step down to `0.96rem` (`0.06em`) and `.rail-name` items to `0.86rem` (`0.08em`).
+- **Subhead** (`Jura`, 600, `0.92rem`, tracking `0.22em`, uppercase): Clinical spread block titles (`QUEM SOU EU`, `STATUS`, `FOCO TÉCNICO`, `STACK & HABILIDADES`).
+- **Body** (`Barlow`, 400, `1rem` / `16px`, line-height `1.62`): Document default reading text (`1.05rem` in hero lead capped at `58ch`, `1.02rem` in clinical bio capped at `62ch`, `0.94rem` inside featured plates, `0.9rem` 2-line clamped in manual rows).
+- **Nav & Action Label** (`Jura`, 600, `0.84rem`, tracking `0.2em`, uppercase): Primary, hairline, and contact buttons; topbar `.ps2-nav button` uses `Jura` 500 at `0.82rem` (`0.22em` tracking; `0.75rem` / `0.12em` mobile), `.filter-pill` uses `0.78rem` (`0.18em`), and `.mini-btn` uses `0.75rem` (`0.14em`).
+- **Mono Visor** (`JetBrains Mono`, 400, `0.94rem`): Rotating engineering role phrase inside `.role-visor`.
+- **Mono Meta** (`JetBrains Mono`, 400–500, `0.75rem`, tracking `0.08em`–`0.14em`, `tabular-nums`): Live clock, `[PAL|BR]` region stamp, Disc Index numbers (`01`–`03`), hero colophon, sync counters, `.sync-btn`, disc tags, manual track numbers (`0.78rem`), skill chips (`0.78rem`), and footer colophon.
 
 ### Named Rules
-**The Tabular Disc-Index Rule.** Every numeric counter, timestamp, track identifier, and repository count (`TRK 01`, `DISC_01`, `ONLINE // 14:22:08`, `UPD // OUT 2026`) must render in `JetBrains Mono` with `font-variant-numeric: tabular-nums` (`.tabular`) so live clock ticks and GitHub sync updates never cause horizontal jitter.
+**The Wide-Tracked Editorial Voice Rule.** Pair extended `Michroma` display titles (`0.08em`–`0.18em` tracking) exclusively with wide-tracked uppercase `Jura` subheads and controls (`0.14em`–`0.34em`), while keeping multi-sentence `Barlow` prose at natural `0em` tracking and `50ch`–`62ch` line measures.
+
+**The Tabular Colophon Rule.** Every ticking clock, disc number, repository total, star count, and push date (`00:00:00`, `DISC 01 // AI`, `01`–`04`, `UPD OUT 2026`) must use `JetBrains Mono` with `font-variant-numeric: tabular-nums` (`.tabular`) so live updates and sync refreshes never shift surrounding columns.
 
 ## Layout
 
-A structured, desktop-first 1200px archival grid with deliberate asymmetric splits and continuous vertical rhythm over a full-bleed fixed WebGL backdrop.
+An editorial `1220px` single-page spread layout alternating full-bleed photographic noir bands with a luminous white-mist paper section, separated cleanly by `1px` edge-to-edge rules.
 
-- **Page Container:** Centered `max-width: 1200px` with `28px` horizontal padding on desktop (`16px` below `700px`), sitting at `z-index: 2` above atmospheric layers.
-- **Fixed Topbar:** Spans full viewport width at `height: 54px` (`50px` below `700px`), constraining inner navigation to `1200px` with `20px` flex gaps.
-- **First-Viewport Hero Stage:** Minimum `100vh` with `74px` top padding and `40px` bottom padding (`70px / 36px` mobile). The framed `.hero-frame` (`padding: 32px 34px 30px`) divides into an asymmetric two-column grid (`minmax(0, 1.08fr) minmax(0, 0.92fr)`, `38px` gap, `align-items: end`), leaving `162px` top clearance in the right column so the real-time 3D chrome star hovers cleanly above the `ARCHIVE.EXE` selector window.
-- **Hardware Spec Strip:** Full-width horizontal divider band (`14px 28px` padding) containing six uppercase skill markers across `max-width: 1144px`; collapses to a 2-column grid on mobile (`<=700px`).
-- **Profile Spec Sheet (`#sobre`):** Asymmetric two-column layout (`minmax(0, 1.32fr) minmax(0, 0.68fr)`, `24px` gap) pairing a wide Win98 bio/focus manifest (internally split `1.15fr / 0.85fr` on top, 4-row `[01]`–`[04]` tabular focus log below) with a vertical translucent acrylic stack plate.
-- **Projects Catalog (`#projetos`):** Full-width beveled toolbar above a dual-format catalog: featured spotlights occupy a 3-column grid (`repeat(3, minmax(0, 1fr))`, `20px` gap), while secondary synced repositories stack below inside a 5-column Win98 directory table (`78px minmax(0, 1.35fr) 120px 104px auto`, `16px` gap).
-- **Section Rhythm & Breakpoints:** Sections breathe with `92px` vertical padding on desktop and `64px` below `700px`; section headers carry `16px` bottom padding and `36px` bottom margin. Responsive breakpoints trigger at `1024px` (single-column hero and profile sheet, 2-column project grid, compact 3-column directory hiding language/date columns, topbar telemetry and disc suffix hidden) and `700px` (single-column project grid and stacked directory rows, full-width contact buttons, 2-column spec strip).
+- **Page Container:** Centered `max-width: 1220px` with `36px` horizontal padding on desktop (`18px` at `<=700px`), sitting at `z-index: 3` above full-bleed cover photography and scrims.
+- **Fixed PS2 Top Banner:** Spans `100%` viewport width at `height: 52px` (`50px` below `700px`), constraining `.ps2-banner-inner` to `1220px` with `20px` flex gaps and `28px` nav spacing (`14px` mobile).
+- **Hero Cover-Art Spread:** Full-bleed `min-height: 100vh` (`padding-top: 52px`), structured as a vertical flex spread with `.hero-stage` (`padding: 56px 0 36px`) above a pinned `.hero-colophon` bar (`13px 36px`). Inside `.hero-layout`, an asymmetric two-column grid (`minmax(0, 1.32fr) minmax(0, 0.68fr)`, `52px` gap) pairs the left frosted title band, role visor, prose, and CTAs with the right-margin monochrome Disc Index rail.
+- **Clinical Light Spread (`#sobre`):** Generous `108px` vertical padding (`72px` mobile) divided into a full-width header (`.phase-head`, `margin-bottom: 48px`) and an asymmetric two-column grid (`minmax(0, 1.25fr) minmax(0, 0.75fr)`, `64px` gap). The left bio column splits its lead into `1.15fr / 0.85fr` (`36px` gap) above a `44px / 1fr` numbered focus matrix; the right stack column separates via a `1px` vertical `--phase-rule` (`padding-left: 36px`).
+- **Noir Projects Archive (`#projetos`):** `108px` vertical padding (`72px` mobile) housing a ruled header, a filter-and-sync toolbar (`.noir-toolbar`), and a dual-tier catalog separated by `44px` gaps: a 3-column featured grid (`repeat(3, minmax(0, 1fr))`, `24px` gap) above a 5-column PS2 manual tracklist (`64px minmax(0, 1.45fr) 136px 104px auto`, `18px` gap).
+- **Noir Contact Close (`#contato`) & Back-Cover Footer:** `112px` vertical padding (`72px` mobile) centering a `max-width: 760px` top-and-bottom ruled frosted panel (`padding: 52px 40px`; `36px 20px` mobile), followed by a compact `26px` jet-black colophon footer.
+- **Responsive Breakpoints:**
+  - `<= 1024px`: Single-column `.hero-layout` (`36px` gap) and `.phase-grid` (`44px` gap, moving the stack border from left to top), 2-column `.featured-grid`, compact 3-column `.manual-row` (`56px 1fr auto`, hiding language and date columns), and hidden `.ps2-edition` and `.ps2-clock`.
+  - `<= 700px`: `18px` gutters, `50px` banner, hidden `[PAL|BR]` box, `72px` section padding, single-column `.phase-lead-split`, `.featured-grid`, and `.manual-row`, full-width `.contact-btn` rows, and hidden `.rail-tag` column.
 
 ## Elevation & Depth
 
-Depth is constructed through four explicit z-axis atmospheric strata combined with directional 1px bevel lighting rather than heavy drop-shadow soup.
+Depth is achieved through photographic cover layering, vertical fluted-glass optical ribs, frosted hairline planes, and subtle dark drop shadows — with zero 3D bevels or elevated SaaS cards.
 
-- **Stratum 0 (`z-index: 0`):** Fixed `#bg3d` Three.js WebGL stage rendering the liquid-chrome 5-point star, dual orbital rings, translucent acrylic monoliths, and gliding cyan-violet perspective grid; opacity attenuates smoothly on scroll from `1.0` to `0.28` (`1 - scrollY/1000 * 0.72`).
-- **Stratum 1 (`z-index: 1`):** Fixed non-interactive `.crt-atmosphere` (radial ocean/cobalt ambient blooms plus 3px repeating CRT scanlines at `2.2%` white opacity) and `.halftone-veil` (7px dotted print screen at `9%` opacity masked radially toward the hero stage).
-- **Stratum 2 (`z-index: 2`):** Frosted foreground Win98 windows (`backdrop-filter: blur(10px)`) and translucent acrylic plates (`backdrop-filter: blur(12px)`), grounded by deep black ambient shadows.
-- **Stratum 3 (`z-index: 60`):** Fixed `.ps2-topbar` glass bar (`rgba(4, 6, 13, 0.92)`, `blur(10px)`) separating scroll content cleanly from the viewport top.
+- **Layer 0 (`z-index: 0`):** Full-bleed photographic art plates (`.hero-art-img` with subtle pointer parallax, `.phase-bg-img` at `0.92` opacity, and mirrored `.contact-bg-img` at `0.26` opacity).
+- **Layer 1 (`z-index: 1`):** Non-interactive directional dark scrims and vertical fluted-glass ribs (`.hero-fluted-glass`, `.noir-projects::before`, `.contact-scrim`) ensuring effortless foreground readability over photography.
+- **Layer 3 (`z-index: 3`):** Foreground `.container`, frosted title bands (`blur(6px)`), contact box (`blur(8px)`), and Disc Index rail (`blur(12px)`).
+- **Layer 40 (`z-index: 40`):** Fixed `.film-grain` overlay (`pointer-events: none`, `opacity: 0.055`, `mix-blend-mode: overlay`) rendering an inline SVG `feTurbulence` 35mm print texture across the viewport.
+- **Layer 60 (`z-index: 60`):** Fixed solid-black `.ps2-banner` cleanly slicing the top of every scrolled spread with a `1px` crisp white edge.
 
 ### Shadow Vocabulary
-- **Topbar Separation:** `0 8px 28px rgba(0, 0, 0, 0.62)` — anchors the fixed hairline header over scrolling content.
-- **Hero Stage Frame:** `0 24px 64px rgba(0, 0, 0, 0.6)` — floats the HUD-bracketed hero stage over the WebGL horizon.
-- **Win98 System Window:** `0 22px 54px rgba(0, 0, 0, 0.72)` — gives archival windows (`ARCHIVE.EXE`, `BIO_MANIFEST.DAT`) physical weight.
-- **Acrylic Stack Plate:** `0 22px 50px rgba(0, 0, 0, 0.66), inset 0 1px 0 rgba(255, 255, 255, 0.25)` — combines deep cast shadow with a top glass rim highlight.
-- **Project Module & Directory:** `0 16px 40px rgba(0, 0, 0, 0.56)` at rest, elevating to `0 22px 52px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(38, 184, 255, 0.35)` on hover alongside a pointer-tracked radial sheen (`--mx`, `--my`).
-- **Primary Ocean CTA:** `0 10px 26px rgba(38, 184, 255, 0.34)` resting, lifting to `0 14px 32px rgba(38, 184, 255, 0.5)` on hover.
-- **Beveled Chrome & Contact Controls:** `0 8px 22px rgba(0, 0, 0, 0.48)` (`0 10px 28px rgba(0, 0, 0, 0.52)` on contact buttons), expanding with `inset 0 0 14px rgba(38, 184, 255, 0.16)` on bevel hover or `0 14px 34px rgba(38, 184, 255, 0.42)` on contact hover.
-- **Recessed CLI Visor:** `inset 2px 2px 8px rgba(0, 0, 0, 0.75)` — carves the typing visor beneath the frame plane.
-- **Liquid Chrome Headline Extrusion:** `0 1px 0 #ffffff, 0 2px 0 #7b93bf, 0 4px 0 #172a5c, 0 10px 28px rgba(31, 84, 214, 0.44)` — simulates stepped metallic type without raster images.
+- **Disc Index Rail Grounding:** `0 24px 60px rgba(0, 0, 0, 0.65)` — floats the frosted right-margin spotlight index over the hero photography.
+- **Featured Disc-Plate Hover:** `0 22px 48px rgba(0, 0, 0, 0.68)` — pairs with a `-4px` vertical lift and `rgba(243, 246, 250, 0.65)` hairline brightening.
+- **Primary Pearl Button:** `0 10px 28px rgba(0, 0, 0, 0.55)` — separates the solid pearl CTA cleanly against dark cover photography.
+- **Hero Spectral Cobalt Bloom (`text-shadow`):** `0 -8px 24px rgba(34, 88, 214, 0.72), 0 10px 28px rgba(34, 88, 214, 0.78), 0 2px 6px rgba(0, 0, 0, 0.85)` — recreates `Project ZERO`'s vertical luminous cobalt bleed behind crisp white display letters.
+- **Noir Section Headline Glow (`text-shadow`):** `0 6px 24px rgba(34, 88, 214, 0.45)` — echoes the hero cobalt aura softly on `PROJETOS`.
+- **Contact Split Spectral Halo (`text-shadow`):** `-14px 0 28px rgba(243, 246, 250, 0.32), 14px 0 28px rgba(34, 88, 214, 0.48)` — casts an asymmetric pearl-left, cobalt-right photographic edge glow behind `BORA TROCAR UMA IDEIA?`.
 
 ### Named Rules
-**The Bevel-Before-Shadow Rule.** Every raised container and interactive control must declare its physical elevation first through directional 1px borders (`--bevel-light` on top/left, `--bevel-dark` on right/bottom) before applying ambient black drop shadows. Recessed wells invert the light source (`--bevel-dark` top/left, subtle chrome/spectral bottom/right) plus an inner shadow.
+**The Atmosphere-Behind-Hairlines Rule.** Every photographic backdrop, fluted-glass streak, radial ambient glow, and 35mm film grain layer must stay strictly `pointer-events: none` beneath foreground hairlines and glass scrims so texture enriches mood without ever obscuring text contrast or intercepting clicks.
 
 ## Shapes
 
-Sharp, machined orthogonal contours inspired by PS2 BIOS frames and Win98 hardware bezels.
+Razor-sharp `0px` print-editorial geometry derived directly from physical PS2 sleeve layouts and instruction manuals.
 
-- **Corner Radii:** Strict `0px` corners across all windows, titlebars, cards, filter tabs, chips, visors, and directory rows. Only `.btn` hero/pagination controls carry a `1px` hairline chamfer (`border-radius: 1px`). Pill radii (`999px`) are banned.
-- **Directional Bevel Borders:** Raised surfaces pair `1px solid var(--bevel-light)` on top and left with `1px solid var(--bevel-dark)` on right and bottom. Primary ocean buttons sharpen top/left to `#ffffff` and right/bottom to `#0b3c7d`, flipping those edges on `:active` for tactile detent feedback.
-- **HUD Corner Brackets:** Major architectural frames (`.hero-frame`, `.contact-panel`) mount four `18px × 18px` `2px`-thick corner brackets (`tl` in `--ocean-bright`, `tr`/`bl` in `--chrome-mid`, `br` in `--violet-soft`) overhanging by `-1px`.
-- **Section Accent Bar:** Every `.section-header` carries a `1px` full-width hairline divider overlaid at the left edge by a `132px × 2px` cyan-to-violet gradient bar.
-- **Surface Micro-Geometry:** Translucent `.acrylic-plate` shells etch a `24px × 24px` cyan/violet PCB grid (`opacity: 0.16`) behind content; the `PRK-071` brand mark and contact watermark repeat a sharp 5-point Y2K star motif; the footer embeds an 11-bar hardware barcode glyph.
+- **Zero Radius Everywhere:** Every banner, button, filter pill, `[PAL|BR]` box, Disc Index rail, project plate, tag chip, and crimson square carries strict `0px` corners (no `border-radius` declarations exist anywhere in the stylesheet).
+- **1px Hairline Architecture:** Structural boundaries rely on crisp `1px` rules — `rgba(255, 255, 255, 0.86)` under the PlayStation 2 banner, `#10161e` under the clinical section header, `--hairline-strong` framing the frosted title band, noir headers, and contact box, and `--phase-rule` subdividing the clinical bio matrix.
+- **2px Vertical Accent Rules:** Editorial callouts use a single left-edge `2px` bar rather than enclosed boxes (`.role-visor` in `--mint-mist`, `.phase-status-note` in `--mint-deep`).
+- **Optical Fluted Glass & Print Glyphs:** Repeating `1px` vertical translucent ribs every `18px` (hero) and `28px` (projects) evoke `Dead or Alive 2`'s motion-blurred architectural glass; the topbar mounts a split monochrome `[PAL|BR]` region stamp; `7px`–`8px` crimson squares act as print registration marks; the footer concludes with an 11-bar monochrome barcode glyph (`15px` tall).
 
 ## Components
 
-### Primary & Beveled Action Buttons
-Tactile hardware keys with 1px directional bevels and an angled specular chrome sheen sweep on hover.
-- **Shape & Padding:** `1px` hairline radius on `.btn` (`padding: 12px 22px`), `0px` sharp corners on `.mini-action` (`6px 12px`) and `.contact-btn` (`13px 22px`, `min-width: 158px`).
-- **Color Roles:** Primary (`.btn.primary`, `.mini-action.demo`) uses `--btn-ocean-grad` (`#dff7ff` → `#61d4ff` → `#1e8fe8`) with `#040914` dark ink and `#ffffff` / `#0b3c7d` bevels. Secondary beveled (`.btn.bevel`, `.mini-action`, `.contact-btn`) uses `--btn-chrome-grad` with `#f3f7ff` chrome ink and `--bevel-light` / `--bevel-dark` edges.
-- **States:** `:hover` lifts `-2px` (`-3px` on `.contact-btn`), sweeps a `skewX(-20deg)` white specular streak across `.btn::after` in `0.45s var(--ease-out-expo)`, and shifts beveled borders to `--ocean` (contact buttons invert into `--btn-ocean-grad` with `#040914` ink). `:focus-visible` renders a `2px solid #26b8ff` outline (`2px` offset). `:active` depresses `+1px` and flips primary bevel edges.
+### PlayStation 2 Top Banner & `[PAL|BR]` Region Stamp
+An iconic jet-black console header slicing the top of the viewport with zero translucency and crisp monochrome precision.
+- **Shape & Padding:** Full-width `52px` (`50px` mobile) solid `#000000` bar with `0 36px` (`0 18px` mobile) inner padding and a `1px solid rgba(255, 255, 255, 0.86)` bottom edge.
+- **Color Roles:** Left `.ps2-brand` pairs `PRK` (`#ffffff`) and `071` (`--mint-mist`) in `Michroma` (`0.92rem`, `0.22em`) beside a `1px` vertical rule and `PORTFOLIO EDITION` (`--ash`). Center `.ps2-nav` uses uppercase `Jura` (`0.82rem`, `--silver`) with a `1px` `--mint-mist` bottom bar. Right `.ps2-region-group` pairs the tabular `--ash` clock with `.pal-box` (`1px solid #ffffff`, inverted `#ffffff` / `#000000` `PAL` half and `#000000` / `#ffffff` `BR` half, `4px 8px` / `4px 7px` padding).
+- **States:** Nav button `:hover` transitions text to `#ffffff` (`0.18s ease`) and expands its bottom mint underline from `scaleX(0)` to `scaleX(1)` (`0.24s var(--ease-expo)`); `:focus-visible` shows a `2px solid #7be9d8` outline (`3px` offset).
 
-### PS2 Hairline Topbar Navigation
-A razor-thin fixed console header anchoring identity, section jumps, and live system telemetry.
-- **Shape & Padding:** Full-width `54px` bar (`50px` mobile) with `0 28px` (`0 16px` mobile) inner padding, `rgba(4, 6, 13, 0.92)` glass fill, and `1px solid rgba(206, 224, 255, 0.3)` bottom hairline.
-- **Color Roles:** Left brand button combines a 18px chrome-gradient 5-point star SVG, `PRK-071` wordmark (`--chrome-hi` + `--ocean-bright`), and `DISC 01 // PAL-BR` mono divider (`--ink-muted`). Center `.nav-links button` uses uppercase `Chakra Petch` (`0.78rem`, `6px 14px` padding) in `--ink-secondary`. Right `.topbar-telemetry` sits in a recessed `--surface-recessed` well with a `7px` pulsing `--ocean` LED and live `ONLINE // HH:MM:SS` readout.
-- **States:** Nav button `:hover` illuminates `#ffffff` ink on `rgba(38, 184, 255, 0.1)` with a 1px `--bevel-light` / `--ocean` border frame; `:focus-visible` uses the global `2px` ocean ring.
+### Primary Pearl, Hairline Glass, Mini & Contact Buttons
+Sharp zero-radius uppercase editorial triggers relying on high-contrast monochrome inversion rather than chrome gradients.
+- **Shape & Padding:** `0px` corners across all variants; `.btn` uses `13px 26px` padding, `.contact-btn` uses `13px 24px` (`min-width: 164px`, full-width on `<=700px`), and `.mini-btn` uses compact `6px 12px` padding.
+- **Color Roles:** `.btn.primary` and `.mini-btn.live` invert to solid `--pearl` (`#f3f6fa`) with `#000000` ink. `.btn.hairline` (`rgba(5, 9, 18, 0.56)` + `blur(8px)`), `.contact-btn` (`rgba(5, 8, 16, 0.72)`), and default `.mini-btn` (`transparent`) render `--pearl` labels framed by `1px solid var(--hairline-strong)`.
+- **States:** `.btn.primary:hover` shifts fill to `#ffffff`, border to `--mint-mist`, and lifts `-2px`; `.btn.hairline:hover` washes in `rgba(243, 246, 250, 0.14)` with `#ffffff` border/ink and `-2px` lift; `.contact-btn:hover` and `.mini-btn:hover` invert fully to `--pearl` fill with `#000000` ink (`.mini-btn.live:hover` shifts to solid `--mint-mist`). Global `:focus-visible` renders a `2px solid #7be9d8` outline (`3px` offset).
 
-### Win98 System Window & Live Archive Selector
-Signature archival container pairing a cobalt-violet-ocean gradient titlebar with interactive disc-track rows and a recessed preview tray.
-- **Shape & Padding:** `0px` sharp corners, 1px raised bevels, frosted `--surface-win` fill (`blur(10px)`). Titlebar (`padding: 7px 10px 7px 12px`) carries `--titlebar-grad` (active/featured) or `--titlebar-muted` (secondary), uppercase `0.75rem` mono filename, and decorative `15px × 15px` chrome-beveled `_ □ ×` control glyphs (`aria-hidden="true"`).
-- **Color Roles & Track Rows:** Inside `ARCHIVE.EXE`, `.track-btn` rows (`padding: 11px 12px`, 3-column grid `52px / 1fr / auto`) sit in `--surface-recessed` with `TRK 01` in `--ocean-bright`, project title in `#f6f9ff`, subtitle in `--ink-muted`, and badge in `--violet-soft`. Below sits `.archive-preview` (`rgba(4, 7, 16, 0.92)` recessed box) displaying live description, tabular update status, and `DEMO ↗` / `REPO ↗` mini actions.
-- **States:** `.track-btn:hover` and `.track-btn.active` shift `translateX(2px)`, highlight the border in `--ocean`, and wash the row in a horizontal cobalt-to-violet translucent gradient.
+### DOA2 Frosted Title Band & CLI Role Visor
+A translucent cobalt-tinted editorial title band paired with an unboxed left-ruled terminal role readout.
+- **Shape & Padding:** `.doa-title-band` spans `100%` of the left hero column (`padding: 24px 0 22px`), bounded strictly top and bottom by `1px solid rgba(255, 255, 255, 0.34)` over a horizontal fading cobalt wash (`backdrop-filter: blur(6px)`). `.role-visor` sits beneath with `padding: 6px 0 6px 14px`, `min-height: 34px`, and a `2px solid var(--mint-mist)` left border.
+- **Color Roles & States:** `.role-visor` pairs `--cobalt-mist` `>_` prompt, `#eef4fa` mono text (`0.94rem`), and a `7px` `--mint-mist` cursor blinking at `0.9s step-end`. Under `prefers-reduced-motion: reduce`, blinking and typing loops pause on `desenvolvedor python`.
 
-### CLI Typing Visor
-A recessed terminal readout framing Luiz Gabriel's rotating engineering roles directly beneath the hero lockup.
-- **Shape & Padding:** `0px` corners, `min-height: 42px`, `padding: 8px 15px`, inverted bevels (`--bevel-dark` top/left, `rgba(38, 184, 255, 0.55)` right, `rgba(139, 77, 255, 0.55)` bottom) with `inset 2px 2px 8px rgba(0, 0, 0, 0.75)`.
-- **Color Roles:** `--surface-recessed` fill, `--violet-soft` bold `>_` prompt, `#f4f8ff` mono phrase (`0.94rem`), and an `8px` solid `--ocean` block cursor blinking at `0.85s step-end`.
-- **States:** Under `prefers-reduced-motion: reduce`, cursor blink stops and the static primary phrase (`desenvolvedor python`) renders immediately.
+### Monochrome Disc Index Rail
+A right-margin `Phase Paradox`-inspired interactive spotlight selector surfacing featured GitHub projects above the fold.
+- **Shape & Padding:** `0px` corners, `1px solid var(--hairline-dark)`, `--glass-panel` fill (`blur(12px)`). Contains `.rail-head` (`12px 18px` with `7px` crimson square dot), `.rail-item` track buttons (`14px 18px`, 3-column grid `36px / 1fr / auto`), and `.rail-preview` (`16px 18px 18px` over `rgba(3, 5, 10, 0.76)`).
+- **Color Roles & States:** Track numbers render in `--mint-mist`, names in `#ffffff` (`Michroma`), subtitles in `--ash`, and tags in `--silver`. `.rail-item:hover` and `.rail-item.active` apply a translucent cobalt-to-mint horizontal wash and nudge `padding-left` from `18px` to `22px` (`0.2s var(--ease-expo)`).
 
-### Filter Tabs & GitHub Live Sync Toolbar
-A beveled control bar switching live repository views (`Todos`, `Destaques`, `Com Demo ao Vivo`) and triggering fresh GitHub REST API syncs.
-- **Shape & Padding:** `.projects-toolbar` wraps controls in `--surface-win` (`padding: 10px 12px`, `0px` corners, 1px raised bevel). `.filter-pill` uses `8px 15px` padding; `.sync-btn` uses `8px 14px` with an inline `13px` refresh SVG.
-- **Color Roles:** Inactive `.filter-pill` uses `--surface-recessed` and `--ink-secondary`; `.sync-btn` uses `--surface-recessed`, `--ocean-bright` ink, and illuminated top/left cyan borders.
-- **States:** Hover highlights border to `--ocean` and ink to `#ffffff`; `.filter-pill.active` switches to `--btn-ocean-grad` with `#040914` ink and crisp white top/left bevels; `.sync-btn.loading` spins its SVG icon (`0.85s linear infinite`) while updating label text to `SYNCING...`.
+### Clinical Phase Paradox Bio Matrix & Stack Tags
+Light-mode editorial typography and crisp mono skill chips grounded on the `#f3f6f7` spread.
+- **Shape & Padding:** `.phase-list li` arranges `44px / 1fr` numbered rows (`13px 0` padding, `1px` `--phase-rule` dividers). `.phase-tag` renders sharp `0px` chips (`5px 11px` padding, `8px` wrap gap).
+- **Color Roles & States:** Default `.phase-tag` uses translucent white (`rgba(255, 255, 255, 0.76)`), `1px solid rgba(16, 22, 30, 0.24)`, and `--phase-ink` text, sharpening to `#ffffff` and `--phase-ink` border on `:hover`. Core technologies (`.phase-tag.core`) carry `--phase-mint-tint` fill, `rgba(12, 114, 103, 0.45)` border, and `#083d37` medium-weight ink.
 
-### Project Module Card & Disc-Track Directory Row
-Two complementary data presentations: rich 3-column Win98 spotlight modules for featured projects and a compact 5-column disc directory for remaining public repositories.
-- **Shape & Padding:** `.project-module` (`0px` corners, 1px bevel, `--surface-win`, featured cards upgraded to a diagonal cobalt-obsidian-violet gradient) contains a Win98 titlebar (`DISC_01 // JARVIS.AI`), `20px 20px 22px` body, `42px × 42px` beveled icon emblem, `6px 11px` action buttons, `7px 10px` tabular meta strip, body copy, and dashed-top tag tray. `.directory-row` (`15px 18px` padding) displays track number, name + 2-line clamped description, violet language chip, tabular push date, and mini actions.
-- **States:** `.project-module:hover` lifts `-5px`, locks border to `--ocean`, and reveals a cursor-following cyan/violet radial acrylic sheen (`--mx`, `--my`). `.directory-row:hover` washes in `rgba(20, 44, 108, 0.28)`. Empty filter results render `.projects-empty` (`36px 24px`, centered mono status).
+### Noir Filter Tabs & GitHub Live Sync Toolbar
+A minimal hairline control bar switching repository filters (`Todos`, `Destaques`, `Com Demo ao Vivo`) and triggering manual GitHub API refreshes.
+- **Shape & Padding:** `.noir-toolbar` aligns tabs and sync control across a single bottom-ruled row (`padding-bottom: 16px`, `margin-bottom: 34px`). `.filter-pill` uses `8px 16px` padding (`0px` corners); `.sync-btn` uses `8px 14px` with an inline `13px` refresh icon.
+- **Color Roles & States:** Inactive `.filter-pill` is transparent with `--ash` text and `rgba(243, 246, 250, 0.18)` border, shifting to `#ffffff` / `--hairline-strong` on `:hover`, and inverting to `--pearl` fill with `#000000` ink on `.active`. `.sync-btn` displays `--mint-mist` text and `rgba(123, 233, 216, 0.38)` border, washing in `rgba(123, 233, 216, 0.12)` with `#ffffff` ink on `:hover`, and spinning its SVG (`0.85s linear infinite`) during `.loading`.
 
-### Translucent Acrylic Stack Plate & Hardware Chips
-A DualShock-inspired translucent housing showcasing grouped technical capabilities alongside color-coded hardware metadata chips.
-- **Shape & Padding:** `.acrylic-plate` (`0px` corners, `blur(12px)`, `22px 22px 24px` inner padding) layers a diagonal ocean-blue-to-atomic-violet translucent gradient over a `24px` etched PCB grid. Chips (`.skill`, `.spec-pill`, `.tag`) stay sharp `0px` rectangles with `4px 9px` to `5px 10px` padding in `JetBrains Mono`.
-- **Color Roles:** `.skill` uses dark cobalt-obsidian (`rgba(5, 9, 24, 0.78)`) with chrome bevels, while `.skill.hl` highlights core technologies (`Python`, `FastAPI`, `React / Vite`) with translucent ocean-cyan wash. `.tag` cycles cyan (first 2), violet `.tag.v` (next 2), and chrome-silver `.tag.s` (5th).
-- **States:** `.skill:hover` shifts `-1px` vertically and highlights its border in `--ocean`.
+### Featured Disc-Sleeve Plate & Manual Tracklist Row
+Dual-tier repository presentation pairing atmospheric 3-column disc plates for featured builds with a hairline 5-column PS2 manual index for remaining public repositories.
+- **Shape & Padding:** `.disc-plate` (`0px` corners, `rgba(9, 14, 26, 0.84)`, `1px solid rgba(243, 246, 250, 0.22)`) stacks a cobalt-to-teal `.disc-plate-banner` (`16px 20px`) over a `22px 22px 24px` body, top/bottom ruled `.disc-meta-line`, `3px 9px` `.disc-tag` chips (first two in `.accent` `--mint-mist`), and `.mini-btn` actions. `.manual-row` (`18px 8px`) separates secondary repositories with `1px` hairlines (`rgba(243, 246, 250, 0.13)`).
+- **States:** `.disc-plate:hover` lifts `-4px`, brightens its perimeter to `rgba(243, 246, 250, 0.65)`, and casts `0 22px 48px rgba(0, 0, 0, 0.68)`. `.manual-row:hover` washes in `rgba(34, 88, 214, 0.14)` and indents `padding-left` from `8px` to `14px`. Empty filter sets display `.projects-empty` (`42px 24px` centered mono box).
+
+### Back-Cover Colophon Footer
+A jet-black `#000000` print colophon closing the page like the bottom edge of a PS2 retail case.
+- **Shape & Padding:** Full-width `26px 0` bar topped by `1px solid rgba(255, 255, 255, 0.24)`, pairing an 11-bar `--pearl` `.barcode` (`15px` tall, `0.72` opacity) and handle lockup on the left with a crimson square mark, copyright, underlined `.link-btn`, and `PAL-BR` code on the right.
+- **States:** `.link-btn:hover` shifts from `--pearl` to `--mint-mist`.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** use strict orthogonal `0px` corners on windows, cards, tabs, and chips (reserving `1px` micro-chamfer solely for `.btn`) with four-side 1px directional bevels (`--bevel-light` top/left, `--bevel-dark` right/bottom).
-- **Do** anchor all copy on cool achromatic silver-white inks (`#eef4ff`, `#c0cde3`) over obsidian-cobalt surfaces (`#05060b`, `rgba(9, 14, 32, 0.84)`), reserving `#040914` dark ink for ocean-cyan gradient fills.
-- **Do** pair `Chakra Petch` uppercase headlines and labels with `Exo 2` body copy and `JetBrains Mono` (`tabular-nums`) for every track index, timestamp, and GitHub sync count.
-- **Do** keep atmospheric WebGL, CRT scanlines (`2.2%`), and halftone textures (`9%`) non-interactive (`pointer-events: none`) and attenuate `#bg3d` opacity down to `0.28` as the user scrolls into content.
-- **Do** respect `prefers-reduced-motion: reduce` by freezing WebGL time (`t = 0`), disabling typing animation loops, and pausing pulsing LED/cursor keyframes.
-- **Do** preserve synchronous fallback rendering (`FALLBACK_REPOS`) before async GitHub REST API and `repos.json` hydration so first paint is never empty.
+- **Do** keep the fixed `52px` (`50px` mobile) PlayStation 2 top banner pure jet black (`#000000`) with a crisp `1px` white bottom border (`rgba(255, 255, 255, 0.86)`) and the inverted `[PAL|BR]` monochrome region box.
+- **Do** preserve strict `0px` orthogonal corners across every button, tag, plate, filter pill, rail, and registration mark, relying on `1px` hairlines and `2px` left accent rules for structure.
+- **Do** enforce strict dual-polarity color separation: use `--void` (`#05070c`), `--pearl` (`#f3f6fa`), `--silver` (`#c9d2df`), `--cobalt` (`#2258d6`), and `--mint-mist` (`#7be9d8`) on dark spreads, and switch exclusively to `--phase-ground` (`#f3f6f7`), `--phase-ink` (`#10161e`), `--phase-body` (`#2c3746`), and `--mint-deep` (`#0c7267`) on the clinical light spread.
+- **Do** pair `Michroma` display titles with wide-tracked uppercase `Jura` subheads/buttons, natural-tracking `Barlow` prose, and tabular `JetBrains Mono` (`font-variant-numeric: tabular-nums`) metadata.
+- **Do** limit `#e03b2a` (`--crimson`) exclusively to `7px`–`8px` square registration stamps (`.rail-dot`, `.crimson-mark`) placed sparingly at major editorial anchors.
+- **Do** keep all photographic backgrounds, fluted-glass streaks, scrims, and the `5.5%` 35mm SVG film grain strictly `pointer-events: none`, and honor `prefers-reduced-motion: reduce` for hero parallax, typing loops, cursor blinking, and smooth scrolling.
 
 ### Don't:
-- **Don't** introduce bubbly rounded cards (`>= 8px` radius), pill-shaped buttons (`999px`), or generic floating SaaS glassmorphism without directional 1px Win98 bevels.
-- **Don't** add acid-lime, hot-pink, orange, or uncalibrated neon accents outside the ocean-cyan (`#26b8ff` / `#8eeaff`), atomic-violet (`#8b4dff` / `#c9a8ff`), and brushed-chrome (`#f3f7ff` / `#b4c4df`) palette.
-- **Don't** turn decorative Win98 titlebar glyphs (`_ □ ×`) into fake interactive traps or expose them to assistive technology (keep `aria-hidden="true"`).
-- **Don't** use `JetBrains Mono` for multi-sentence body paragraphs or drop readable interface labels below `0.75rem` (`12px`).
-- **Don't** rely on `transition: all` on interactive controls; animate explicit GPU-friendly properties (`transform`, `border-color`, `background`, `color`, `box-shadow`, `opacity`) with `var(--ease-out-expo)` or crisp `0.16s`–`0.22s` detents.
-- **Don't** fabricate metrics, testimonials, or unverified repository counts; every displayed star, date, and demo button must originate from live GitHub sync or verified local fallback metadata.
+- **Don't** reintroduce rejected Win98 1px directional bevel windows, decorative `_ □ ×` chrome titlebars, purple/violet neon gradients, or spinning 3D WebGL chrome widgets.
+- **Don't** add `border-radius` pills, rounded cards, or heavy colored drop-shadow glows around buttons and project plates.
+- **Don't** place bright `--mint-mist` (`#7be9d8`) text, outlines, or low-contrast silver inks on top of the `#f3f6f7` clinical `Phase Paradox` light spread; use `--mint-deep` (`#0c7267`) and `--phase-ink` (`#10161e`) instead.
+- **Don't** use `Michroma` or `JetBrains Mono` for multi-sentence body paragraphs, or drop readable metadata labels below `0.75rem` (`12px`).
+- **Don't** animate layout-thrashing properties or `transition: all`; animate explicit properties (`transform`, `background`, `color`, `border-color`, `box-shadow`, `padding-left`) with `var(--ease-expo)` or fast `0.16s`–`0.24s` ease transitions.
+- **Don't** fabricate unverified project metrics, star counts, or demos; every repository plate, spotlight rail item, and manual tracklist row must bind to live GitHub sync, `repos.json`, or verified `FALLBACK_REPOS` data.

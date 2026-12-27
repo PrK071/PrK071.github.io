@@ -1,401 +1,445 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T06:35:00Z",
+  "generatedAt": "2026-12-27T07:02:00Z",
   "title": "Design System: Luiz Gabriel — PRK-071",
   "extensions": {
     "colorMeta": {
-      "ocean": {
+      "cobalt-deep": {
         "role": "primary",
-        "displayName": "Ocean Cyan",
-        "canonical": "#26b8ff",
+        "displayName": "Cobalt Deep",
+        "canonical": "#0e2356",
         "tonalRamp": [
-          "#062538",
-          "#0a3d5c",
-          "#0d5a8a",
-          "#137ec2",
-          "#26b8ff",
-          "#6ad1ff",
-          "#b0e8ff",
-          "#e6f8ff"
+          "#081533",
+          "#0e2356",
+          "#173882",
+          "#2450b0",
+          "#406fd1",
+          "#7397e6",
+          "#b0c6f5",
+          "#e6eefc"
         ]
       },
-      "ocean-bright": {
+      "cobalt": {
         "role": "primary",
-        "displayName": "Ocean Bright",
-        "canonical": "#8eeaff",
+        "displayName": "Spectral Cobalt",
+        "canonical": "#2258d6",
         "tonalRamp": [
-          "#082936",
-          "#0f4459",
-          "#186582",
-          "#288cb0",
-          "#52bae0",
-          "#8eeaff",
-          "#c7f5ff",
-          "#eefcff"
+          "#0b1d4a",
+          "#123078",
+          "#1943a8",
+          "#2258d6",
+          "#4b7be8",
+          "#82a5f2",
+          "#bdd1fa",
+          "#ebf1fe"
         ]
       },
-      "ink-on-ocean": {
+      "cobalt-mist": {
         "role": "primary",
-        "displayName": "Ink on Ocean",
-        "canonical": "#040914",
+        "displayName": "Cobalt Mist",
+        "canonical": "#7eb2ff",
         "tonalRamp": [
-          "#040914",
-          "#0b162e",
-          "#16274d",
-          "#273d70",
-          "#435c96",
-          "#738bc0",
-          "#b1c2e6",
-          "#e8effc"
+          "#0e2240",
+          "#18396b",
+          "#24549c",
+          "#3674cf",
+          "#5894f0",
+          "#7eb2ff",
+          "#bad6ff",
+          "#ebf3ff"
         ]
       },
-      "violet": {
+      "mint-mist": {
         "role": "secondary",
-        "displayName": "Atomic Violet",
-        "canonical": "#8b4dff",
+        "displayName": "Glacial Mint Mist",
+        "canonical": "#7be9d8",
         "tonalRamp": [
-          "#1c0d3d",
-          "#2f1666",
-          "#482299",
-          "#6633cc",
-          "#8b4dff",
-          "#b082ff",
-          "#d6bdff",
-          "#f2ebff"
+          "#0b2e29",
+          "#134d44",
+          "#1c7063",
+          "#289987",
+          "#47c4b0",
+          "#7be9d8",
+          "#baf5ec",
+          "#e8fcf9"
         ]
       },
-      "violet-soft": {
+      "mint-deep": {
         "role": "secondary",
-        "displayName": "Violet Soft",
-        "canonical": "#c9a8ff",
+        "displayName": "Clinical Mint Deep",
+        "canonical": "#0c7267",
         "tonalRamp": [
-          "#211538",
-          "#362359",
-          "#513782",
-          "#704fb0",
-          "#9a78db",
-          "#c9a8ff",
-          "#e4d4ff",
-          "#f6f0ff"
+          "#062b27",
+          "#094a43",
+          "#0c7267",
+          "#179688",
+          "#3bb8aa",
+          "#76d4c9",
+          "#b7ebe5",
+          "#e8f9f7"
+        ]
+      },
+      "phase-mint-tint": {
+        "role": "secondary",
+        "displayName": "Phase Mint Tint",
+        "canonical": "rgba(91, 220, 200, 0.18)",
+        "tonalRamp": [
+          "#0a2e28",
+          "#124c43",
+          "#1b6e61",
+          "#299686",
+          "#42bfa9",
+          "#5bdcc8",
+          "#a8efe4",
+          "#e5faf6"
+        ]
+      },
+      "crimson": {
+        "role": "tertiary",
+        "displayName": "Silent Hill Crimson",
+        "canonical": "#e03b2a",
+        "tonalRamp": [
+          "#3d0d08",
+          "#66170f",
+          "#942216",
+          "#c22e1f",
+          "#e03b2a",
+          "#ed7468",
+          "#f7b2ab",
+          "#fde9e7"
+        ]
+      },
+      "black": {
+        "role": "neutral",
+        "displayName": "Pure Banner Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#000000",
+          "#171717",
+          "#303030",
+          "#4f4f4f",
+          "#737373",
+          "#9e9e9e",
+          "#cccccc",
+          "#f2f2f2"
         ]
       },
       "void": {
         "role": "neutral",
-        "displayName": "Obsidian Void",
-        "canonical": "#05060b",
+        "displayName": "Noir Void",
+        "canonical": "#05070c",
         "tonalRamp": [
-          "#05060b",
-          "#111424",
-          "#21263d",
-          "#383f5e",
-          "#596285",
-          "#8690b3",
-          "#bcc4de",
-          "#edeff7"
+          "#05070c",
+          "#131724",
+          "#242b3d",
+          "#3a435c",
+          "#5a6582",
+          "#8691ad",
+          "#bcc3d6",
+          "#edeff5"
         ]
       },
-      "void-deep": {
+      "pearl": {
         "role": "neutral",
-        "displayName": "Abyssal Track",
-        "canonical": "#030408",
+        "displayName": "Pearl Ink",
+        "canonical": "#f3f6fa",
         "tonalRamp": [
-          "#030408",
-          "#0e111f",
-          "#1d2236",
-          "#333a54",
-          "#525b7a",
-          "#7f89a8",
-          "#b7bfd6",
-          "#ebedf5"
+          "#171d26",
+          "#283240",
+          "#3f4d61",
+          "#5c6e87",
+          "#8496b0",
+          "#b2c0d4",
+          "#dbe3ee",
+          "#f3f6fa"
         ]
       },
-      "chrome-hi": {
+      "pure-white": {
         "role": "neutral",
-        "displayName": "Chrome Highlight",
-        "canonical": "#f3f7ff",
+        "displayName": "Pure White",
+        "canonical": "#ffffff",
         "tonalRamp": [
-          "#141b29",
-          "#242f45",
-          "#3b4a69",
-          "#596c91",
-          "#8295ba",
-          "#b2c2de",
-          "#dce5f5",
-          "#f3f7ff"
+          "#1a1a1a",
+          "#2e2e2e",
+          "#474747",
+          "#666666",
+          "#8c8c8c",
+          "#b5b5b5",
+          "#dedede",
+          "#ffffff"
         ]
       },
-      "chrome-mid": {
+      "silver": {
         "role": "neutral",
-        "displayName": "Chrome Mid",
-        "canonical": "#b4c4df",
+        "displayName": "Silver Copy",
+        "canonical": "#c9d2df",
         "tonalRamp": [
-          "#151c29",
-          "#263147",
-          "#3d4d6b",
-          "#5a6e94",
-          "#8499bf",
-          "#b4c4df",
-          "#d8e2f2",
-          "#f0f4fa"
+          "#181e26",
+          "#293240",
+          "#404d61",
+          "#5e6f87",
+          "#8799b2",
+          "#b3c0d4",
+          "#c9d2df",
+          "#f1f4f8"
         ]
       },
-      "ink": {
+      "ash": {
         "role": "neutral",
-        "displayName": "Silver Ink",
-        "canonical": "#eef4ff",
+        "displayName": "Ash Metadata",
+        "canonical": "#8f9cad",
         "tonalRamp": [
-          "#131926",
-          "#232e42",
-          "#394866",
-          "#576a8f",
-          "#7f93b8",
-          "#afc0de",
-          "#d9e3f5",
-          "#eef4ff"
+          "#171d24",
+          "#29323d",
+          "#404c5c",
+          "#5d6d82",
+          "#8f9cad",
+          "#b0bac7",
+          "#d5dce5",
+          "#f0f3f7"
         ]
       },
-      "ink-secondary": {
+      "glass-panel": {
         "role": "neutral",
-        "displayName": "Secondary Ink",
-        "canonical": "#c0cde3",
+        "displayName": "Frosted Panel Glass",
+        "canonical": "rgba(8, 13, 24, 0.72)",
         "tonalRamp": [
-          "#161d29",
-          "#273247",
-          "#3e4f6e",
-          "#5c7096",
-          "#899ec2",
-          "#c0cde3",
-          "#dee6f5",
-          "#f2f5fa"
+          "#080d18",
+          "#131d33",
+          "#223152",
+          "#364a75",
+          "#556c9e",
+          "#8297c4",
+          "#bac7e3",
+          "#ebeef7"
         ]
       },
-      "ink-muted": {
+      "hairline-dark": {
         "role": "neutral",
-        "displayName": "Muted Telemetry Ink",
-        "canonical": "#8ea1c4",
+        "displayName": "Hairline Dark",
+        "canonical": "rgba(243, 246, 250, 0.2)",
         "tonalRamp": [
-          "#161d2b",
-          "#26324a",
-          "#3d4f73",
-          "#5e739e",
-          "#8ea1c4",
-          "#b7c5de",
-          "#dae2f0",
+          "#171d26",
+          "#283240",
+          "#3f4d61",
+          "#5c6e87",
+          "#8496b0",
+          "#b2c0d4",
+          "#dbe3ee",
+          "#f3f6fa"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "rgba(243, 246, 250, 0.42)",
+        "tonalRamp": [
+          "#171d26",
+          "#283240",
+          "#3f4d61",
+          "#5c6e87",
+          "#8496b0",
+          "#b2c0d4",
+          "#dbe3ee",
+          "#f3f6fa"
+        ]
+      },
+      "phase-ground": {
+        "role": "neutral",
+        "displayName": "Clinical Phase Ground",
+        "canonical": "#f3f6f7",
+        "tonalRamp": [
+          "#192024",
+          "#2b363b",
+          "#425159",
+          "#5f727d",
+          "#859aa6",
+          "#b1c1c9",
+          "#dae2e6",
+          "#f3f6f7"
+        ]
+      },
+      "phase-ink": {
+        "role": "neutral",
+        "displayName": "Clinical Phase Ink",
+        "canonical": "#10161e",
+        "tonalRamp": [
+          "#10161e",
+          "#1d2736",
+          "#303e54",
+          "#485b78",
+          "#6c809e",
+          "#9aa9c2",
+          "#cbd4e3",
+          "#eff2f7"
+        ]
+      },
+      "phase-body": {
+        "role": "neutral",
+        "displayName": "Clinical Phase Body",
+        "canonical": "#2c3746",
+        "tonalRamp": [
+          "#141a21",
+          "#2c3746",
+          "#415066",
+          "#5c6e8a",
+          "#8193b0",
+          "#aebbd1",
+          "#d5dde9",
           "#f0f3f8"
         ]
       },
-      "surface-win": {
+      "phase-muted": {
         "role": "neutral",
-        "displayName": "Window Surface",
-        "canonical": "rgba(9, 14, 32, 0.84)",
+        "displayName": "Clinical Phase Muted",
+        "canonical": "#536274",
         "tonalRamp": [
-          "#090e20",
-          "#121c3d",
-          "#1f2e61",
-          "#32478c",
-          "#5169b8",
-          "#8298d9",
-          "#bdc9ed",
-          "#ebf0fa"
+          "#171d24",
+          "#29333f",
+          "#3e4b5c",
+          "#536274",
+          "#77879c",
+          "#a4b1c2",
+          "#cfd7e2",
+          "#eef1f6"
         ]
       },
-      "surface-recessed": {
+      "phase-rule": {
         "role": "neutral",
-        "displayName": "Recessed Well",
-        "canonical": "rgba(4, 7, 18, 0.88)",
+        "displayName": "Clinical Phase Rule",
+        "canonical": "rgba(16, 22, 30, 0.16)",
         "tonalRamp": [
-          "#040712",
-          "#0e1530",
-          "#1b2652",
-          "#2d3d7a",
-          "#4b5fa6",
-          "#7c8fcc",
-          "#b8c3e6",
-          "#eaeef7"
-        ]
-      },
-      "bevel-light": {
-        "role": "neutral",
-        "displayName": "Bevel Light",
-        "canonical": "rgba(218, 232, 255, 0.44)",
-        "tonalRamp": [
-          "#161f30",
-          "#283754",
-          "#415780",
-          "#627eb0",
-          "#8ea9d9",
-          "#bdd0f2",
-          "#dae8ff",
-          "#f0f6ff"
-        ]
-      },
-      "bevel-dark": {
-        "role": "neutral",
-        "displayName": "Bevel Dark",
-        "canonical": "rgba(24, 38, 82, 0.92)",
-        "tonalRamp": [
-          "#0b132b",
-          "#182652",
-          "#273c7d",
-          "#3b57ad",
-          "#5d7ad4",
-          "#8ca4e6",
-          "#c2d0f5",
-          "#edf1fc"
+          "#10161e",
+          "#1f2938",
+          "#334257",
+          "#4d607a",
+          "#7185a1",
+          "#9eafc7",
+          "#cdd7e5",
+          "#eff3f8"
         ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Hero primary name lockup with 4-layer metallic liquid-chrome extrusion shadow."
+        "purpose": "Hero primary title in Michroma with Project ZERO vertical spectral cobalt bloom."
       },
       "display-sub": {
-        "displayName": "Display Surname",
-        "purpose": "Secondary hero surname line illuminated in ocean-bright cyan."
+        "displayName": "Display Subtitle",
+        "purpose": "Wide-tracked Jura surname lockup set in pale glacial mint directly under the hero title."
       },
-      "headline": {
-        "displayName": "Headline",
-        "purpose": "Uppercase section headers and contact transmission callout."
+      "headline-phase": {
+        "displayName": "Headline — Clinical Phase",
+        "purpose": "Light-weight wide-tracked Jura heading for the clinical Phase Paradox light spread."
+      },
+      "headline-noir": {
+        "displayName": "Headline — Noir",
+        "purpose": "Uppercase Michroma section heading for the noir Projects archive and Contact close."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Spotlight project module headings with safe wrapping for repository slugs."
+        "purpose": "Featured project disc-plate headings in Michroma with safe wrapping for repository names."
       },
-      "subtitle": {
-        "displayName": "Subtitle",
-        "purpose": "Manifest sub-blocks, acrylic stack title, and archive selector track titles."
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "Wide-tracked uppercase Jura block headings inside the clinical profile spread."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Portuguese reading prose across hero summary, bio manifest, and repository descriptions."
+        "purpose": "Portuguese reading prose in Barlow across dark and clinical spreads."
       },
-      "label": {
-        "displayName": "Action Label",
-        "purpose": "Uppercase machined hardware labels on primary, beveled, and contact buttons."
+      "nav-action": {
+        "displayName": "Nav & Action Label",
+        "purpose": "Wide-tracked uppercase Jura labels for primary, hairline, contact, and navigation controls."
       },
       "mono-visor": {
         "displayName": "Mono Visor",
-        "purpose": "Interactive CLI typing visor phrases beneath the hero display name."
+        "purpose": "Interactive CLI typing visor displaying rotating engineering specialties in JetBrains Mono."
       },
-      "mono": {
-        "displayName": "Mono Label",
-        "purpose": "Tabular disc indices, Win98 titlebars, live telemetry clock, dates, and skill chips."
+      "mono-meta": {
+        "displayName": "Mono Meta",
+        "purpose": "Tabular JetBrains Mono metadata for the live clock, [PAL|BR] box, disc indices, tags, and colophons."
       }
     },
     "shadows": [
       {
-        "name": "topbar-drop",
-        "value": "0 8px 28px rgba(0, 0, 0, 0.62)",
-        "purpose": "Anchors the fixed 54px PS2 hairline topbar over scrolling content."
+        "name": "rail-grounding",
+        "value": "0 24px 60px rgba(0, 0, 0, 0.65)",
+        "purpose": "Floats the frosted right-margin Disc Index rail over the full-bleed hero photography."
       },
       {
-        "name": "hero-stage",
-        "value": "0 24px 64px rgba(0, 0, 0, 0.6)",
-        "purpose": "Floats the HUD-bracketed hero stage above the fixed WebGL horizon."
-      },
-      {
-        "name": "win98-panel",
-        "value": "0 22px 54px rgba(0, 0, 0, 0.72)",
-        "purpose": "Elevates archival Win98 windows (ARCHIVE.EXE, BIO_MANIFEST.DAT)."
-      },
-      {
-        "name": "acrylic-plate",
-        "value": "0 22px 50px rgba(0, 0, 0, 0.66), inset 0 1px 0 rgba(255, 255, 255, 0.25)",
-        "purpose": "Combines deep elevation with a top specular glass edge on the stack plate."
-      },
-      {
-        "name": "module-rest",
-        "value": "0 16px 40px rgba(0, 0, 0, 0.56)",
-        "purpose": "Default elevation for project modules and the secondary repository directory."
-      },
-      {
-        "name": "module-hover",
-        "value": "0 22px 52px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(38, 184, 255, 0.35)",
-        "purpose": "Hover lift and cyan rim lock on interactive project modules."
+        "name": "disc-plate-hover",
+        "value": "0 22px 48px rgba(0, 0, 0, 0.68)",
+        "purpose": "Elevates featured disc-sleeve project plates on hover alongside a -4px vertical lift."
       },
       {
         "name": "btn-primary-rest",
-        "value": "0 10px 26px rgba(38, 184, 255, 0.34)",
-        "purpose": "Resting ocean-cyan ambient glow under primary hardware buttons."
+        "value": "0 10px 28px rgba(0, 0, 0, 0.55)",
+        "purpose": "Separates the solid pearl primary CTA button cleanly over dark cover art."
       },
       {
-        "name": "btn-primary-hover",
-        "value": "0 14px 32px rgba(38, 184, 255, 0.5)",
-        "purpose": "Intensified ocean glow on primary button hover lift."
+        "name": "hero-cobalt-bloom",
+        "value": "0 -8px 24px rgba(34, 88, 214, 0.72), 0 10px 28px rgba(34, 88, 214, 0.78), 0 2px 6px rgba(0, 0, 0, 0.85)",
+        "purpose": "Vertical Project ZERO spectral cobalt text-shadow bloom behind the Michroma hero display name."
       },
       {
-        "name": "btn-bevel-rest",
-        "value": "0 8px 22px rgba(0, 0, 0, 0.48)",
-        "purpose": "Resting elevation for secondary chrome-beveled buttons."
+        "name": "noir-headline-glow",
+        "value": "0 6px 24px rgba(34, 88, 214, 0.45)",
+        "purpose": "Subtle spectral cobalt text-shadow bleed beneath the PROJETOS noir heading."
       },
       {
-        "name": "btn-bevel-hover",
-        "value": "0 12px 28px rgba(0, 0, 0, 0.62), inset 0 0 14px rgba(38, 184, 255, 0.16)",
-        "purpose": "Hover shadow and inner cyan illumination on beveled chrome buttons."
-      },
-      {
-        "name": "contact-panel",
-        "value": "0 24px 60px rgba(0, 0, 0, 0.68)",
-        "purpose": "Grounds the closing signal transmission contact panel."
-      },
-      {
-        "name": "visor-recessed",
-        "value": "inset 2px 2px 8px rgba(0, 0, 0, 0.75)",
-        "purpose": "Carves the CLI typing visor below the surrounding frame plane."
-      },
-      {
-        "name": "chrome-extrude-text",
-        "value": "0 1px 0 #ffffff, 0 2px 0 #7b93bf, 0 4px 0 #172a5c, 0 10px 28px rgba(31, 84, 214, 0.44)",
-        "purpose": "Four-step metallic liquid-chrome text-shadow extrusion for hero display typography."
+        "name": "contact-split-halo",
+        "value": "-14px 0 28px rgba(243, 246, 250, 0.32), 14px 0 28px rgba(34, 88, 214, 0.48)",
+        "purpose": "Asymmetric pearl-left and cobalt-right lateral text-shadow on the closing contact headline."
       }
     ],
     "motion": [
       {
-        "name": "ease-out-expo",
+        "name": "ease-expo",
         "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Primary deceleration curve for button lifts, sheen sweeps, track nudges, and card elevation."
+        "purpose": "Primary deceleration curve for hero parallax, nav underline reveals, button lifts, rail/row indents, and plate elevation."
       },
       {
-        "name": "ui-detent",
-        "value": "160ms ease",
-        "purpose": "Crisp mechanical hover detent for nav links, track rows, sync controls, and directory highlights."
+        "name": "ui-snap",
+        "value": "160ms–180ms ease",
+        "purpose": "Crisp editorial color, background, and border transitions on nav links, mini buttons, filter pills, sync controls, and phase tags."
       },
       {
-        "name": "module-lift",
-        "value": "220ms cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Vertical lift (-5px) and spectral sheen fade on project module cards."
+        "name": "nav-underline-reveal",
+        "value": "240ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Left-origin scaleX(0 -> 1) mint hairline reveal beneath hovered PS2 banner links."
       },
       {
-        "name": "button-sheen-sweep",
-        "value": "450ms cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Angled white specular sweep across .btn::after on hover."
+        "name": "plate-lift",
+        "value": "240ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Smooth -4px elevation lift and hairline brighten on featured disc-sleeve project plates."
       },
       {
-        "name": "led-pulse",
-        "value": "2.2s ease-in-out infinite",
-        "purpose": "Subtle opacity pulse (1 to 0.42) on the topbar online signal LED."
+        "name": "hero-parallax",
+        "value": "600ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Subtle pointer-driven translate3d drift (-14px X / -10px Y) on the hero cover artwork."
       },
       {
         "name": "cursor-blink",
-        "value": "0.85s step-end infinite",
-        "purpose": "Hard-step terminal cursor blink inside the CLI typing visor."
+        "value": "0.9s step-end infinite",
+        "purpose": "Hard-step mint block cursor blink inside the CLI role visor."
       },
       {
         "name": "sync-spin",
         "value": "0.85s linear infinite",
-        "purpose": "Continuous rotation of the refresh glyph while live GitHub sync is in flight."
+        "purpose": "Continuous rotation of the refresh SVG icon while live GitHub sync is loading."
       },
       {
         "name": "reduced-motion-override",
         "value": "prefers-reduced-motion: reduce",
-        "purpose": "Freezes WebGL clock (t=0), disables typing visor loop, resets smooth scroll to auto, and stops LED/cursor animations."
+        "purpose": "Disables smooth scrolling, hero parallax JS and transition, typing loop, and visor cursor blink."
       }
     ],
     "breakpoints": [
       {
         "name": "container-max",
-        "value": "1200px"
+        "value": "1220px"
       },
       {
         "name": "tablet",
@@ -409,117 +453,127 @@
   },
   "components": [
     {
-      "name": "Primary Action Button",
+      "name": "PlayStation 2 Top Banner",
+      "kind": "nav",
+      "refersTo": "ps2-banner",
+      "description": "Jet-black 52px console header sealed by a 1px white rule, wide-tracked Jura links with mint underline reveal, live clock, and [PAL|BR] box.",
+      "html": "<header class=\"ds-ps2-banner\"><div class=\"ds-ps2-inner\"><button class=\"ds-ps2-brand\" type=\"button\"><span class=\"ds-ps2-wordmark\">PRK<span class=\"ds-ps2-num\">071</span></span><span class=\"ds-ps2-edition\">PORTFOLIO EDITION</span></button><nav class=\"ds-ps2-nav\" aria-label=\"Navegação principal\"><button type=\"button\">Sobre</button><button type=\"button\">Projetos</button><button type=\"button\">Contato</button></nav><div class=\"ds-ps2-region\"><span class=\"ds-ps2-clock\">14:22:08</span><span class=\"ds-pal-box\" aria-hidden=\"true\"><span class=\"ds-pal-region\">PAL</span><span class=\"ds-pal-code\">BR</span></span></div></div></header>",
+      "css": ".ds-ps2-banner { height: 52px; background: var(--black, #000000); border-bottom: 1px solid rgba(255, 255, 255, 0.86); } .ds-ps2-inner { height: 100%; padding: 0 36px; display: flex; align-items: center; justify-content: space-between; gap: 20px; } .ds-ps2-brand { display: inline-flex; align-items: center; gap: 14px; background: transparent; border: none; cursor: pointer; padding: 4px 0; } .ds-ps2-brand:focus-visible, .ds-ps2-nav button:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-ps2-wordmark { font-family: 'Michroma', sans-serif; font-size: 0.92rem; letter-spacing: 0.22em; color: #ffffff; text-transform: uppercase; } .ds-ps2-num { color: var(--mint-mist, #7be9d8); } .ds-ps2-edition { font-family: 'Jura', sans-serif; font-weight: 400; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ash, #8f9cad); padding-left: 14px; border-left: 1px solid rgba(255, 255, 255, 0.24); } .ds-ps2-nav { display: flex; align-items: center; gap: 28px; } .ds-ps2-nav button { position: relative; background: transparent; border: none; padding: 6px 2px; font-family: 'Jura', sans-serif; font-weight: 500; font-size: 0.82rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--silver, #c9d2df); cursor: pointer; transition: color 0.18s ease; } .ds-ps2-nav button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--mint-mist, #7be9d8); transform: scaleX(0); transform-origin: left; transition: transform 0.24s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-ps2-nav button:hover { color: #ffffff; } .ds-ps2-nav button:hover::after { transform: scaleX(1); } .ds-ps2-nav button:active { color: var(--mint-mist, #7be9d8); } .ds-ps2-region { display: inline-flex; align-items: center; gap: 14px; } .ds-ps2-clock { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; letter-spacing: 0.08em; color: var(--ash, #8f9cad); } .ds-pal-box { display: inline-flex; align-items: center; border: 1px solid #ffffff; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 500; letter-spacing: 0.14em; line-height: 1; } .ds-pal-region { background: #ffffff; color: #000000; padding: 4px 8px; } .ds-pal-code { color: #ffffff; padding: 4px 7px; }"
+    },
+    {
+      "name": "Primary Pearl Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "High-contrast ocean-cyan specular button with 1px directional bevels and an angled hover sheen sweep.",
-      "html": "<button class=\"ds-btn-primary\" type=\"button\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M5 12h14M13 5l7 7-7 7\"/></svg>Ver projetos</button>",
-      "css": ".ds-btn-primary { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 9px; padding: 12px 22px; border-radius: 1px; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; background: var(--btn-ocean-grad, linear-gradient(180deg, #dff7ff 0%, #61d4ff 44%, #1e8fe8 100%)); color: #040914; border-top: 1px solid #ffffff; border-left: 1px solid #ffffff; border-right: 1px solid #0b3c7d; border-bottom: 1px solid #0b3c7d; box-shadow: 0 10px 26px rgba(38, 184, 255, 0.34); transition: transform 0.16s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.2s ease; } .ds-btn-primary::after { content: ''; position: absolute; top: -15%; left: -130%; width: 48%; height: 130%; background: linear-gradient(108deg, transparent 0%, rgba(255, 255, 255, 0.5) 50%, transparent 100%); transform: skewX(-20deg); transition: left 0.45s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)); pointer-events: none; } .ds-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(38, 184, 255, 0.5); } .ds-btn-primary:hover::after { left: 150%; } .ds-btn-primary:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-btn-primary:active { transform: translateY(1px); border-top-color: #0b3c7d; border-left-color: #0b3c7d; border-right-color: #ffffff; border-bottom-color: #ffffff; }"
+      "description": "Solid zero-radius pearl CTA button with jet-black ink, mint border highlight, and subtle vertical lift on hover.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Ver projetos<svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><path d=\"M5 12h14M13 5l7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; padding: 13px 26px; font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.84rem; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer; background: var(--pearl, #f3f6fa); color: var(--black, #000000); border: 1px solid var(--pearl, #f3f6fa); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55); transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-btn-primary:hover { background: #ffffff; border-color: var(--mint-mist, #7be9d8); transform: translateY(-2px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-btn-primary:active { transform: translateY(0); }"
     },
     {
-      "name": "Beveled Chrome Button",
+      "name": "Hairline Glass Button",
       "kind": "button",
-      "refersTo": "button-bevel",
-      "description": "Secondary dark-chrome hardware button used for external profile links and pagination expansion.",
-      "html": "<button class=\"ds-btn-bevel\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z\"/></svg>GitHub</button>",
-      "css": ".ds-btn-bevel { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 9px; padding: 12px 22px; border-radius: 1px; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; background: var(--btn-chrome-grad, linear-gradient(180deg, rgba(212, 228, 255, 0.16) 0%, rgba(16, 26, 58, 0.88) 52%, rgba(9, 15, 36, 0.94) 100%)); color: var(--chrome-hi, #f3f7ff); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48); transition: transform 0.16s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.2s ease, border-color 0.2s ease, color 0.2s ease; } .ds-btn-bevel:hover { transform: translateY(-2px); border-color: var(--ocean, #26b8ff); color: #ffffff; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.62), inset 0 0 14px rgba(38, 184, 255, 0.16); } .ds-btn-bevel:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-btn-bevel:active { transform: translateY(1px); }"
+      "refersTo": "button-hairline",
+      "description": "Translucent dark hairline secondary button used for GitHub, LinkedIn, and repository expansion triggers.",
+      "html": "<button class=\"ds-btn-hairline\" type=\"button\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z\"/></svg>GitHub</button>",
+      "css": ".ds-btn-hairline { display: inline-flex; align-items: center; gap: 10px; padding: 13px 26px; font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.84rem; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer; background: rgba(5, 9, 18, 0.56); color: var(--pearl, #f3f6fa); border: 1px solid var(--hairline-strong, rgba(243, 246, 250, 0.42)); backdrop-filter: blur(8px); transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-btn-hairline:hover { background: rgba(243, 246, 250, 0.14); border-color: #ffffff; color: #ffffff; transform: translateY(-2px); } .ds-btn-hairline:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-btn-hairline:active { transform: translateY(0); }"
     },
     {
-      "name": "PS2 Hairline Topbar",
-      "kind": "nav",
-      "refersTo": "nav-topbar",
-      "description": "Fixed 54px console hairline header combining 5-point chrome brand lockup, beveled nav triggers, and recessed telemetry clock.",
-      "html": "<header class=\"ds-topbar\"><div class=\"ds-topbar-inner\"><button class=\"ds-brand\" type=\"button\"><svg class=\"ds-brand-star\" viewBox=\"0 0 100 100\" fill=\"none\" aria-hidden=\"true\"><defs><linearGradient id=\"dsChromeStar\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#ffffff\"/><stop offset=\"48%\" stop-color=\"#8eeaff\"/><stop offset=\"78%\" stop-color=\"#8b4dff\"/><stop offset=\"100%\" stop-color=\"#e8f1ff\"/></linearGradient></defs><path d=\"M50 3 L60 37 L97 37 L67 57 L79 95 L50 71 L21 95 L33 57 L3 37 L40 37 Z\" fill=\"url(#dsChromeStar)\" stroke=\"#ffffff\" stroke-width=\"2\"/></svg><span class=\"ds-brand-word\">PRK<span class=\"ds-brand-accent\">-071</span></span><span class=\"ds-brand-disc\">DISC 01 // PAL-BR</span></button><nav class=\"ds-nav-links\" aria-label=\"Principal\"><button type=\"button\">Sobre</button><button type=\"button\">Projetos</button><button type=\"button\">Contato</button></nav><div class=\"ds-telemetry\"><span class=\"ds-led\" aria-hidden=\"true\"></span><span>ONLINE // 14:22:08</span></div></div></header>",
-      "css": ".ds-topbar { height: 54px; background: rgba(4, 6, 13, 0.92); border-bottom: 1px solid rgba(206, 224, 255, 0.3); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.62); backdrop-filter: blur(10px); } .ds-topbar-inner { height: 100%; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; } .ds-brand { display: inline-flex; align-items: center; gap: 11px; background: transparent; border: none; cursor: pointer; padding: 4px 0; } .ds-brand:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-brand-star { width: 18px; height: 18px; filter: drop-shadow(0 2px 5px rgba(38, 184, 255, 0.45)); } .ds-brand-word { font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 0.95rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--chrome-hi, #f3f7ff); } .ds-brand-accent { color: var(--ocean-bright, #8eeaff); } .ds-brand-disc { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.12em; color: var(--ink-muted, #8ea1c4); padding-left: 10px; border-left: 1px solid rgba(180, 196, 223, 0.24); } .ds-nav-links { display: flex; align-items: center; gap: 6px; } .ds-nav-links button { font-family: 'Chakra Petch', sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-secondary, #c0cde3); background: transparent; border: 1px solid transparent; padding: 6px 14px; cursor: pointer; transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease; } .ds-nav-links button:hover { color: #ffffff; background: rgba(38, 184, 255, 0.1); border-top-color: var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left-color: var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right-color: var(--ocean, #26b8ff); border-bottom-color: var(--ocean, #26b8ff); } .ds-nav-links button:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-nav-links button:active { background: rgba(38, 184, 255, 0.18); } .ds-telemetry { display: inline-flex; align-items: center; gap: 9px; padding: 5px 11px; background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); border-top: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-left: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-right: 1px solid rgba(180, 196, 223, 0.28); border-bottom: 1px solid rgba(180, 196, 223, 0.28); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; letter-spacing: 0.08em; color: var(--ocean-bright, #8eeaff); } .ds-led { width: 7px; height: 7px; background: var(--ocean, #26b8ff); border: 1px solid #d6f7ff; }"
-    },
-    {
-      "name": "Filter Tabs & Live Sync Bar",
-      "kind": "chip",
-      "refersTo": "filter-tab",
-      "description": "Beveled Win98 repository toolbar combining detented category tabs and a manual GitHub API refresh trigger.",
-      "html": "<div class=\"ds-toolbar\"><div class=\"ds-filter-tabs\" role=\"tablist\"><button class=\"ds-filter-tab ds-filter-tab-active\" type=\"button\" role=\"tab\" aria-selected=\"true\">Todos</button><button class=\"ds-filter-tab\" type=\"button\" role=\"tab\" aria-selected=\"false\">Destaques</button><button class=\"ds-filter-tab\" type=\"button\" role=\"tab\" aria-selected=\"false\">Com Demo ao Vivo</button></div><button class=\"ds-sync-btn\" type=\"button\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M21 12a9 9 0 1 1-2.64-6.36\"/><polyline points=\"21 3 21 9 15 9\"/></svg><span>GITHUB LIVE SYNC</span></button></div>",
-      "css": ".ds-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 10px 12px; background: var(--surface-win, rgba(9, 14, 32, 0.84)); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); } .ds-filter-tabs { display: inline-flex; flex-wrap: wrap; gap: 6px; } .ds-filter-tab { font-family: 'Chakra Petch', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 8px 15px; background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); color: var(--ink-secondary, #c0cde3); border-top: 1px solid rgba(180, 196, 223, 0.24); border-left: 1px solid rgba(180, 196, 223, 0.24); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); cursor: pointer; transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease; } .ds-filter-tab:hover { color: #ffffff; border-color: var(--ocean, #26b8ff); } .ds-filter-tab:focus-visible, .ds-sync-btn:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-filter-tab:active, .ds-sync-btn:active { transform: translateY(1px); } .ds-filter-tab-active { color: #040914; background: var(--btn-ocean-grad, linear-gradient(180deg, #dff7ff 0%, #61d4ff 44%, #1e8fe8 100%)); border-top-color: #ffffff; border-left-color: #ffffff; border-right-color: #0c3d7c; border-bottom-color: #0c3d7c; } .ds-filter-tab-active:hover { color: #040914; } .ds-sync-btn { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--ocean-bright, #8eeaff); background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); border-top: 1px solid rgba(142, 234, 255, 0.42); border-left: 1px solid rgba(142, 234, 255, 0.42); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); cursor: pointer; transition: border-color 0.16s ease, color 0.16s ease; } .ds-sync-btn:hover { border-color: var(--ocean, #26b8ff); color: #ffffff; }"
-    },
-    {
-      "name": "CLI Typing Visor",
+      "name": "CLI Role Visor",
       "kind": "input",
-      "refersTo": "type-visor",
-      "description": "Recessed terminal readout with inverted spectral bevels, violet prompt, and cyan block cursor.",
-      "html": "<div class=\"ds-type-visor\" role=\"status\" aria-label=\"Especialidade\"><span class=\"ds-visor-prompt\" aria-hidden=\"true\">&gt;_</span><span>desenvolvedor python</span><span class=\"ds-visor-cursor\" aria-hidden=\"true\"></span></div>",
-      "css": ".ds-type-visor { display: inline-flex; align-items: center; gap: 10px; min-height: 42px; padding: 8px 15px; background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); border-top: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-left: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-right: 1px solid rgba(38, 184, 255, 0.55); border-bottom: 1px solid rgba(139, 77, 255, 0.55); box-shadow: inset 2px 2px 8px rgba(0, 0, 0, 0.75); font-family: 'JetBrains Mono', monospace; font-size: 0.94rem; color: #f4f8ff; } .ds-visor-prompt { color: var(--violet-soft, #c9a8ff); font-weight: 600; } .ds-visor-cursor { display: inline-block; width: 8px; height: 1.1em; background: var(--ocean, #26b8ff); }"
+      "refersTo": "role-visor",
+      "description": "Unboxed left-ruled terminal readout with glacial mint edge bar, cobalt-mist prompt, and blinking mint cursor.",
+      "html": "<div class=\"ds-role-visor\" aria-label=\"Especialidade\"><span class=\"ds-visor-prompt\" aria-hidden=\"true\">&gt;_</span><span>desenvolvedor python</span><span class=\"ds-visor-cursor\" aria-hidden=\"true\"></span></div>",
+      "css": ".ds-role-visor { display: inline-flex; align-items: center; gap: 10px; padding: 6px 0 6px 14px; border-left: 2px solid var(--mint-mist, #7be9d8); font-family: 'JetBrains Mono', monospace; font-size: 0.94rem; color: #eef4fa; min-height: 34px; } .ds-visor-prompt { color: var(--cobalt-mist, #7eb2ff); } .ds-visor-cursor { display: inline-block; width: 7px; height: 1.05em; background: var(--mint-mist, #7be9d8); vertical-align: text-bottom; }"
     },
     {
-      "name": "Win98 Archive Selector",
+      "name": "Monochrome Disc Index Rail",
       "kind": "custom",
-      "refersTo": "win98-panel",
-      "description": "Signature hero ARCHIVE.EXE window with gradient titlebar, selectable disc-track rows, and recessed preview tray.",
-      "html": "<div class=\"ds-win98-panel\"><div class=\"ds-win98-bar\"><span class=\"ds-win98-title\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/></svg>ARCHIVE.EXE — DESTAQUES GITHUB</span><span class=\"ds-win98-ctrls\" aria-hidden=\"true\"><span>_</span><span>□</span><span>×</span></span></div><div class=\"ds-tracks\"><button type=\"button\" class=\"ds-track ds-track-active\"><span class=\"ds-track-num\">TRK 01</span><span><span class=\"ds-track-name\">JARVIS</span><span class=\"ds-track-sub\">assistente de IA local</span></span><span class=\"ds-track-meta\">★ 1 · AI</span></button><button type=\"button\" class=\"ds-track\"><span class=\"ds-track-num\">TRK 02</span><span><span class=\"ds-track-name\">Kari</span><span class=\"ds-track-sub\">leitor de mangás fullstack</span></span><span class=\"ds-track-meta\">DEMO ↗</span></button></div><div class=\"ds-preview\"><p class=\"ds-preview-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local com voz em pt-BR e interface HUD web.</p><div class=\"ds-preview-bar\"><span class=\"ds-preview-meta\">★ 1 · UPD OUT 2026 · AI</span><button class=\"ds-mini-btn\" type=\"button\">REPO ↗</button></div></div></div>",
-      "css": ".ds-win98-panel { background: var(--surface-win, rgba(9, 14, 32, 0.84)); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); box-shadow: 0 22px 54px rgba(0, 0, 0, 0.72); backdrop-filter: blur(10px); max-width: 440px; } .ds-win98-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 10px 7px 12px; background: var(--titlebar-grad, linear-gradient(90deg, #102464 0%, #4b24a8 58%, #1464b0 100%)); border-bottom: 1px solid rgba(218, 232, 255, 0.25); } .ds-win98-title { display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #f6f9ff; } .ds-win98-ctrls { display: inline-flex; gap: 3px; } .ds-win98-ctrls span { width: 15px; height: 15px; display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; color: #071024; background: linear-gradient(180deg, #eff5ff 0%, #9cb0d4 100%); border-top: 1px solid #ffffff; border-left: 1px solid #ffffff; border-right: 1px solid #1b2d5c; border-bottom: 1px solid #1b2d5c; } .ds-tracks { padding: 12px; display: flex; flex-direction: column; gap: 8px; } .ds-track { width: 100%; text-align: left; display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 11px 12px; background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); border: 1px solid rgba(154, 180, 224, 0.2); cursor: pointer; transition: border-color 0.16s ease, background 0.16s ease, transform 0.16s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-track:hover, .ds-track-active { background: linear-gradient(90deg, rgba(22, 52, 122, 0.52) 0%, rgba(56, 26, 118, 0.36) 100%); border-color: var(--ocean, #26b8ff); transform: translateX(2px); } .ds-track:focus-visible, .ds-mini-btn:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-track:active { transform: translateX(1px); } .ds-track-num { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ocean-bright, #8eeaff); } .ds-track-name { display: block; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 1rem; color: #f6f9ff; } .ds-track-sub { display: block; font-family: 'Exo 2', sans-serif; font-size: 0.82rem; color: var(--ink-muted, #8ea1c4); } .ds-track-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--violet-soft, #c9a8ff); } .ds-preview { margin: 0 12px 12px; padding: 12px 13px; background: rgba(4, 7, 16, 0.92); border-top: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-left: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-right: 1px solid rgba(180, 196, 223, 0.22); border-bottom: 1px solid rgba(180, 196, 223, 0.22); } .ds-preview-desc { font-family: 'Exo 2', sans-serif; font-size: 0.84rem; line-height: 1.5; color: var(--ink-secondary, #c0cde3); margin: 0; } .ds-preview-bar { margin-top: 10px; padding-top: 9px; border-top: 1px dashed rgba(180, 196, 223, 0.18); display: flex; align-items: center; justify-content: space-between; gap: 10px; } .ds-preview-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--ink-muted, #8ea1c4); } .ds-mini-btn { padding: 6px 12px; font-family: 'Chakra Petch', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; cursor: pointer; background: var(--btn-chrome-grad, linear-gradient(180deg, rgba(212, 228, 255, 0.16) 0%, rgba(16, 26, 58, 0.88) 52%, rgba(9, 15, 36, 0.94) 100%)); color: var(--chrome-hi, #f3f7ff); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); transition: border-color 0.15s ease, color 0.15s ease; } .ds-mini-btn:hover { border-color: var(--ocean, #26b8ff); color: #ffffff; } .ds-mini-btn:active { transform: translateY(1px); }"
+      "refersTo": "hero-index-rail",
+      "description": "Signature Phase Paradox-inspired frosted spotlight index pairing a crimson square stamp, numbered tracks, and dark preview tray.",
+      "html": "<aside class=\"ds-rail\"><div class=\"ds-rail-head\"><span>DISC INDEX // DESTAQUES</span><span class=\"ds-rail-dot\" aria-hidden=\"true\"></span></div><div class=\"ds-rail-tracks\"><button type=\"button\" class=\"ds-rail-item ds-rail-active\"><span class=\"ds-rail-num\">01</span><span><span class=\"ds-rail-name\">JARVIS</span><span class=\"ds-rail-sub\">assistente de IA local</span></span><span class=\"ds-rail-tag\">★ 1</span></button><button type=\"button\" class=\"ds-rail-item\"><span class=\"ds-rail-num\">02</span><span><span class=\"ds-rail-name\">Kari</span><span class=\"ds-rail-sub\">leitor de mangás fullstack</span></span><span class=\"ds-rail-tag\">DEMO</span></button></div><div class=\"ds-rail-preview\"><p class=\"ds-rail-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local com voz em pt-BR e interface HUD web.</p><div class=\"ds-rail-foot\"><span class=\"ds-rail-meta\">★ 1 · UPD OUT 2026</span><div class=\"ds-rail-actions\"><button class=\"ds-mini-btn\" type=\"button\">REPO ↗</button></div></div></div></aside>",
+      "css": ".ds-rail { max-width: 420px; background: var(--glass-panel, rgba(8, 13, 24, 0.72)); border: 1px solid var(--hairline-dark, rgba(243, 246, 250, 0.2)); backdrop-filter: blur(12px); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65); } .ds-rail-head { padding: 12px 18px; border-bottom: 1px solid var(--hairline-dark, rgba(243, 246, 250, 0.2)); display: flex; align-items: center; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--silver, #c9d2df); } .ds-rail-dot { width: 7px; height: 7px; background: var(--crimson, #e03b2a); display: inline-block; } .ds-rail-tracks { display: flex; flex-direction: column; } .ds-rail-item { width: 100%; text-align: left; background: transparent; border: none; border-bottom: 1px solid rgba(243, 246, 250, 0.12); padding: 14px 18px; display: grid; grid-template-columns: 36px minmax(0, 1fr) auto; gap: 12px; align-items: center; cursor: pointer; transition: background 0.18s ease, padding-left 0.2s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-rail-item:hover, .ds-rail-active { background: linear-gradient(90deg, rgba(34, 88, 214, 0.28) 0%, rgba(123, 233, 216, 0.08) 100%); padding-left: 22px; } .ds-rail-item:focus-visible, .ds-mini-btn:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-rail-item:active { background: rgba(34, 88, 214, 0.36); } .ds-rail-num { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--mint-mist, #7be9d8); } .ds-rail-name { display: block; font-family: 'Michroma', sans-serif; font-size: 0.86rem; letter-spacing: 0.08em; color: #ffffff; } .ds-rail-sub { display: block; margin-top: 2px; font-family: 'Barlow', sans-serif; font-size: 0.82rem; color: var(--ash, #8f9cad); } .ds-rail-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--silver, #c9d2df); } .ds-rail-preview { padding: 16px 18px 18px; background: rgba(3, 5, 10, 0.76); } .ds-rail-desc { margin: 0; font-family: 'Barlow', sans-serif; font-size: 0.88rem; line-height: 1.54; color: var(--silver, #c9d2df); } .ds-rail-foot { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(243, 246, 250, 0.12); display: flex; align-items: center; justify-content: space-between; gap: 10px; } .ds-rail-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--ash, #8f9cad); } .ds-mini-btn { padding: 6px 12px; font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; background: transparent; color: var(--pearl, #f3f6fa); border: 1px solid var(--hairline-strong, rgba(243, 246, 250, 0.42)); cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-mini-btn:hover { background: var(--pearl, #f3f6fa); color: var(--black, #000000); border-color: var(--pearl, #f3f6fa); } .ds-mini-btn:active { background: var(--mint-mist, #7be9d8); border-color: var(--mint-mist, #7be9d8); color: var(--black, #000000); }"
     },
     {
-      "name": "Project Module Card",
+      "name": "Clinical Phase Stack Tags",
+      "kind": "chip",
+      "refersTo": "phase-tag",
+      "description": "Sharp zero-radius mono skill tags on the #f3f6f7 Phase Paradox light spread with glacial seafoam-tinted core highlights.",
+      "html": "<div class=\"ds-phase-wrap\"><div class=\"ds-phase-label\">Core &amp; Web</div><div class=\"ds-phase-tags\"><span class=\"ds-phase-tag ds-phase-core\">Python</span><span class=\"ds-phase-tag ds-phase-core\">FastAPI</span><span class=\"ds-phase-tag ds-phase-core\">React / Vite</span><span class=\"ds-phase-tag\">JavaScript</span><span class=\"ds-phase-tag\">WebAssembly</span></div></div>",
+      "css": ".ds-phase-wrap { padding: 20px; background: var(--phase-ground, #f3f6f7); color: var(--phase-ink, #10161e); border-left: 1px solid var(--phase-rule, rgba(16, 22, 30, 0.16)); } .ds-phase-label { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--phase-muted, #536274); margin-bottom: 10px; } .ds-phase-tags { display: flex; flex-wrap: wrap; gap: 8px; } .ds-phase-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; padding: 5px 11px; color: var(--phase-ink, #10161e); background: rgba(255, 255, 255, 0.76); border: 1px solid rgba(16, 22, 30, 0.24); transition: border-color 0.16s ease, background 0.16s ease; } .ds-phase-tag:hover { border-color: var(--phase-ink, #10161e); background: #ffffff; } .ds-phase-core { background: var(--phase-mint-tint, rgba(91, 220, 200, 0.18)); border-color: rgba(12, 114, 103, 0.45); color: #083d37; font-weight: 500; }"
+    },
+    {
+      "name": "Noir Filter Tabs & Live Sync Bar",
+      "kind": "chip",
+      "refersTo": "filter-pill",
+      "description": "Hairline noir repository filter controls paired with a mint-bordered GitHub Live Sync refresh button.",
+      "html": "<div class=\"ds-noir-toolbar\"><div class=\"ds-filter-tabs\" role=\"tablist\"><button class=\"ds-filter-pill ds-filter-active\" type=\"button\" role=\"tab\" aria-selected=\"true\">Todos</button><button class=\"ds-filter-pill\" type=\"button\" role=\"tab\" aria-selected=\"false\">Destaques</button><button class=\"ds-filter-pill\" type=\"button\" role=\"tab\" aria-selected=\"false\">Com Demo ao Vivo</button></div><button class=\"ds-sync-btn\" type=\"button\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><path d=\"M21 12a9 9 0 1 1-2.64-6.36\"/><polyline points=\"21 3 21 9 15 9\"/></svg><span>GITHUB LIVE SYNC</span></button></div>",
+      "css": ".ds-noir-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 12px 0 16px; background: var(--void, #05070c); border-bottom: 1px solid rgba(243, 246, 250, 0.14); } .ds-filter-tabs { display: inline-flex; flex-wrap: wrap; gap: 8px; } .ds-filter-pill { padding: 8px 16px; background: transparent; color: var(--ash, #8f9cad); border: 1px solid rgba(243, 246, 250, 0.18); font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer; transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease; } .ds-filter-pill:hover { color: #ffffff; border-color: var(--hairline-strong, rgba(243, 246, 250, 0.42)); } .ds-filter-pill:focus-visible, .ds-sync-btn:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-filter-pill:active, .ds-sync-btn:active { opacity: 0.85; } .ds-filter-active { background: var(--pearl, #f3f6fa); color: var(--black, #000000); border-color: var(--pearl, #f3f6fa); } .ds-filter-active:hover { color: var(--black, #000000); } .ds-sync-btn { display: inline-flex; align-items: center; gap: 9px; padding: 8px 14px; background: transparent; color: var(--mint-mist, #7be9d8); border: 1px solid rgba(123, 233, 216, 0.38); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.1em; cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-sync-btn:hover { background: rgba(123, 233, 216, 0.12); border-color: var(--mint-mist, #7be9d8); color: #ffffff; }"
+    },
+    {
+      "name": "Featured Disc-Sleeve Plate",
       "kind": "card",
-      "refersTo": "project-module",
-      "description": "Featured Win98 spotlight repository module with beveled emblem, tabular metadata strip, and tri-color stack tags.",
-      "html": "<article class=\"ds-project-module\"><div class=\"ds-mod-bar\"><span class=\"ds-mod-title\">DISC_01 // JARVIS.AI</span><span class=\"ds-mod-ctrls\" aria-hidden=\"true\"><span>_</span><span>□</span></span></div><div class=\"ds-mod-body\"><div class=\"ds-mod-head\"><div class=\"ds-mod-emblem\" aria-hidden=\"true\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"9\" stroke-dasharray=\"4 3\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3\"/></svg></div><button class=\"ds-mod-action\" type=\"button\">REPO ↗</button></div><h3 class=\"ds-mod-h3\">JARVIS<span class=\"ds-mod-sub\">assistente de IA local</span></h3><div class=\"ds-mod-meta\"><span class=\"ds-star-pill\">★ 1</span><span>UPD // OUT 2026</span></div><p class=\"ds-mod-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local: voz em pt-BR, pesquisa web com fontes citadas e interface HUD web.</p><div class=\"ds-mod-tags\"><span class=\"ds-tag\">Python</span><span class=\"ds-tag\">Qwen3.5</span><span class=\"ds-tag ds-tag-v\">Whisper STT</span><span class=\"ds-tag ds-tag-s\">Interface Web</span></div></div></article>",
-      "css": ".ds-project-module { max-width: 380px; display: flex; flex-direction: column; background: linear-gradient(165deg, rgba(16, 28, 66, 0.86) 0%, rgba(10, 14, 34, 0.92) 60%, rgba(28, 16, 62, 0.84) 100%); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.56); transition: transform 0.22s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), border-color 0.2s ease, box-shadow 0.22s ease; } .ds-project-module:hover { transform: translateY(-5px); border-color: var(--ocean, #26b8ff); box-shadow: 0 22px 52px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(38, 184, 255, 0.35); } .ds-mod-bar { display: flex; align-items: center; justify-content: space-between; padding: 7px 10px 7px 12px; background: var(--titlebar-grad, linear-gradient(90deg, #102464 0%, #4b24a8 58%, #1464b0 100%)); border-bottom: 1px solid rgba(218, 232, 255, 0.25); } .ds-mod-title { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: 0.08em; color: #f6f9ff; } .ds-mod-ctrls { display: inline-flex; gap: 3px; } .ds-mod-ctrls span { width: 15px; height: 15px; display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; color: #071024; background: linear-gradient(180deg, #eff5ff 0%, #9cb0d4 100%); border-top: 1px solid #ffffff; border-left: 1px solid #ffffff; border-right: 1px solid #1b2d5c; border-bottom: 1px solid #1b2d5c; } .ds-mod-body { padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 12px; } .ds-mod-head { display: flex; align-items: center; justify-content: space-between; } .ds-mod-emblem { width: 42px; height: 42px; display: grid; place-items: center; background: linear-gradient(145deg, rgba(24, 52, 120, 0.7), rgba(8, 13, 32, 0.94)); border-top: 1px solid rgba(206, 224, 255, 0.45); border-left: 1px solid rgba(206, 224, 255, 0.45); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); color: var(--ocean-bright, #8eeaff); } .ds-mod-action { padding: 6px 11px; font-family: 'Chakra Petch', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; cursor: pointer; color: var(--chrome-hi, #f3f7ff); background: var(--btn-chrome-grad, linear-gradient(180deg, rgba(212, 228, 255, 0.16) 0%, rgba(16, 26, 58, 0.88) 52%, rgba(9, 15, 36, 0.94) 100%)); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease; } .ds-mod-action:hover { border-color: var(--ocean, #26b8ff); color: #040914; background: var(--btn-ocean-grad, linear-gradient(180deg, #dff7ff 0%, #61d4ff 44%, #1e8fe8 100%)); } .ds-mod-action:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-mod-action:active { transform: translateY(1px); } .ds-mod-h3 { margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 1.32rem; font-weight: 700; line-height: 1.15; color: #f4f8ff; } .ds-mod-sub { display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ocean-bright, #8eeaff); } .ds-mod-meta { display: flex; align-items: center; justify-content: space-between; padding: 7px 10px; background: rgba(4, 7, 16, 0.72); border: 1px solid rgba(180, 206, 245, 0.14); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--ink-muted, #8ea1c4); } .ds-star-pill { color: var(--violet-soft, #c9a8ff); font-weight: 600; } .ds-mod-desc { margin: 0; font-family: 'Exo 2', sans-serif; font-size: 0.92rem; line-height: 1.62; color: var(--ink-secondary, #c0cde3); } .ds-mod-tags { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 10px; border-top: 1px dashed rgba(180, 206, 245, 0.18); } .ds-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 500; padding: 4px 9px; color: #d6f4ff; background: rgba(38, 184, 255, 0.12); border: 1px solid rgba(38, 184, 255, 0.34); } .ds-tag-v { color: #e4d4ff; background: rgba(139, 77, 255, 0.14); border-color: rgba(176, 134, 255, 0.38); } .ds-tag-s { color: #e6eefc; background: rgba(180, 196, 223, 0.12); border-color: rgba(180, 196, 223, 0.32); }"
-    },
-    {
-      "name": "Acrylic Stack Plate & Skill Chips",
-      "kind": "custom",
-      "refersTo": "acrylic-plate",
-      "description": "DualShock-inspired translucent ocean-to-violet shell with etched 24px PCB grid and beveled hardware skill chips.",
-      "html": "<aside class=\"ds-acrylic-plate\"><div class=\"ds-acrylic-bar\"><span class=\"ds-acrylic-title\">STACK_SHELL.CFG</span><span class=\"ds-acrylic-ctrls\" aria-hidden=\"true\"><span>_</span><span>□</span><span>×</span></span></div><div class=\"ds-acrylic-inner\"><h3 class=\"ds-acrylic-h3\">Stack &amp; habilidades</h3><div class=\"ds-skill-label\">Core &amp; Web</div><div class=\"ds-skills-wrap\"><span class=\"ds-skill ds-skill-hl\">Python</span><span class=\"ds-skill ds-skill-hl\">FastAPI</span><span class=\"ds-skill ds-skill-hl\">React / Vite</span><span class=\"ds-skill\">WebAssembly</span><span class=\"ds-skill\">Playwright</span></div></div></aside>",
-      "css": ".ds-acrylic-plate { position: relative; overflow: hidden; max-width: 360px; background: linear-gradient(155deg, rgba(24, 54, 130, 0.56) 0%, rgba(16, 18, 48, 0.84) 54%, rgba(56, 24, 116, 0.62) 100%); border-top: 1px solid rgba(186, 224, 255, 0.52); border-left: 1px solid rgba(186, 224, 255, 0.42); border-right: 1px solid rgba(38, 184, 255, 0.32); border-bottom: 1px solid rgba(139, 77, 255, 0.44); box-shadow: 0 22px 50px rgba(0, 0, 0, 0.66), inset 0 1px 0 rgba(255, 255, 255, 0.25); backdrop-filter: blur(12px); } .ds-acrylic-plate::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.16; background-image: linear-gradient(rgba(142, 234, 255, 0.45) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 168, 255, 0.4) 1px, transparent 1px); background-size: 24px 24px; } .ds-acrylic-bar { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; padding: 7px 10px 7px 12px; background: var(--titlebar-muted, linear-gradient(90deg, #0d183b 0%, #241954 58%, #103263 100%)); border-bottom: 1px solid rgba(218, 232, 255, 0.25); } .ds-acrylic-title { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; color: #f6f9ff; } .ds-acrylic-ctrls { display: inline-flex; gap: 3px; } .ds-acrylic-ctrls span { width: 15px; height: 15px; display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; color: #071024; background: linear-gradient(180deg, #eff5ff 0%, #9cb0d4 100%); border-top: 1px solid #ffffff; border-left: 1px solid #ffffff; border-right: 1px solid #1b2d5c; border-bottom: 1px solid #1b2d5c; } .ds-acrylic-inner { position: relative; z-index: 2; padding: 22px 22px 24px; } .ds-acrylic-h3 { margin: 0 0 16px; font-family: 'Chakra Petch', sans-serif; font-size: 1rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #ffffff; } .ds-skill-label { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ocean-bright, #8eeaff); margin-bottom: 8px; } .ds-skills-wrap { display: flex; flex-wrap: wrap; gap: 7px; } .ds-skill { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 500; padding: 5px 10px; color: #eef5ff; background: rgba(5, 9, 24, 0.78); border-top: 1px solid rgba(196, 218, 255, 0.36); border-left: 1px solid rgba(196, 218, 255, 0.36); border-right: 1px solid rgba(18, 32, 74, 0.9); border-bottom: 1px solid rgba(18, 32, 74, 0.9); transition: border-color 0.15s ease, transform 0.15s ease; } .ds-skill:hover { border-color: var(--ocean, #26b8ff); transform: translateY(-1px); } .ds-skill-hl { background: linear-gradient(180deg, rgba(38, 184, 255, 0.24) 0%, rgba(14, 34, 86, 0.84) 100%); border-color: rgba(114, 218, 255, 0.56); color: #ffffff; }"
+      "refersTo": "disc-plate",
+      "description": "Atmospheric PS2 disc-sleeve spotlight card with cobalt-to-teal banner, Michroma heading, ruled metadata strip, and accent stack tags.",
+      "html": "<article class=\"ds-disc-plate\"><div class=\"ds-plate-banner\"><span class=\"ds-plate-id\"><svg class=\"ds-plate-icon\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"9\" stroke-dasharray=\"4 3\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3\"/></svg>DISC 01 // AI</span><span class=\"ds-plate-id\">OUT 2026</span></div><div class=\"ds-plate-body\"><h3 class=\"ds-plate-h3\">JARVIS<span class=\"ds-plate-sub\">assistente de IA local</span></h3><div class=\"ds-plate-meta\"><span class=\"ds-star-val\">★ 1</span><span>Python</span></div><p class=\"ds-plate-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local: voz em pt-BR, pesquisa web com fontes citadas e interface HUD web.</p><div class=\"ds-plate-tags\"><span class=\"ds-disc-tag ds-disc-accent\">Python</span><span class=\"ds-disc-tag ds-disc-accent\">Qwen3.5</span><span class=\"ds-disc-tag\">Whisper STT</span><span class=\"ds-disc-tag\">Piper TTS</span></div><div class=\"ds-plate-actions\"><button class=\"ds-plate-btn\" type=\"button\">REPO ↗</button></div></div></article>",
+      "css": ".ds-disc-plate { max-width: 380px; display: flex; flex-direction: column; background: rgba(9, 14, 26, 0.84); border: 1px solid rgba(243, 246, 250, 0.22); overflow: hidden; transition: transform 0.24s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)), border-color 0.2s ease, box-shadow 0.24s ease; } .ds-disc-plate:hover { transform: translateY(-4px); border-color: rgba(243, 246, 250, 0.65); box-shadow: 0 22px 48px rgba(0, 0, 0, 0.68); } .ds-plate-banner { padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(125deg, rgba(14, 35, 86, 0.86) 0%, rgba(7, 14, 30, 0.94) 62%, rgba(18, 66, 72, 0.54) 100%); border-bottom: 1px solid rgba(243, 246, 250, 0.18); } .ds-plate-id { display: inline-flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; letter-spacing: 0.14em; color: var(--pearl, #f3f6fa); } .ds-plate-icon { color: var(--mint-mist, #7be9d8); } .ds-plate-body { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 14px; } .ds-plate-h3 { margin: 0; font-family: 'Michroma', sans-serif; font-weight: 400; font-size: 1.25rem; letter-spacing: 0.08em; color: #ffffff; } .ds-plate-sub { display: block; margin-top: 6px; font-family: 'Jura', sans-serif; font-weight: 500; font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mint-mist, #7be9d8); } .ds-plate-meta { display: flex; align-items: center; justify-content: space-between; padding: 8px 0; border-top: 1px solid rgba(243, 246, 250, 0.12); border-bottom: 1px solid rgba(243, 246, 250, 0.12); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--ash, #8f9cad); } .ds-star-val { color: var(--pearl, #f3f6fa); } .ds-plate-desc { margin: 0; font-family: 'Barlow', sans-serif; font-size: 0.94rem; line-height: 1.62; color: var(--silver, #c9d2df); } .ds-plate-tags { display: flex; flex-wrap: wrap; gap: 6px; } .ds-disc-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; padding: 3px 9px; color: var(--silver, #c9d2df); border: 1px solid rgba(243, 246, 250, 0.2); background: rgba(255, 255, 255, 0.03); } .ds-disc-accent { color: var(--mint-mist, #7be9d8); border-color: rgba(123, 233, 216, 0.34); } .ds-plate-actions { display: flex; gap: 8px; padding-top: 8px; } .ds-plate-btn { padding: 6px 12px; font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; background: transparent; color: var(--pearl, #f3f6fa); border: 1px solid var(--hairline-strong, rgba(243, 246, 250, 0.42)); cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-plate-btn:hover { background: var(--pearl, #f3f6fa); color: var(--black, #000000); border-color: var(--pearl, #f3f6fa); } .ds-plate-btn:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-plate-btn:active { background: var(--mint-mist, #7be9d8); border-color: var(--mint-mist, #7be9d8); color: var(--black, #000000); }"
     }
   ],
   "narrative": {
-    "northStar": "PS2 Disc Archive",
-    "overview": "Every screen element behaves like a precision piece of 2000–2004 PlayStation 2 system software and Win98/2000 archival hardware floating over an obsidian cobalt void. Translucent DualShock-era ocean-cyan and atomic-violet acrylic shells, razor-sharp 1px directional bevels, and extruded liquid-chrome display typography give the portfolio unmistakable physical materiality without sacrificing recruiter-grade scan speed.\n\nThis system explicitly rejects generic neon SaaS pill-cards, bubbly rounded containers, acid-lime cyberpunk clichés, and flat black backgrounds devoid of spatial depth. Atmospheric texture stays strictly subordinate to legibility: the real-time Three.js liquid-chrome 5-point star and gliding perspective wireframe horizon fade back as visitors scroll into dense project metadata, while subtle CRT scanlines and a masked halftone veil remain non-interactive behind crisp high-contrast silver-white prose.",
+    "northStar": "PS2 Cover Art Editorial (2000–2003)",
+    "overview": "Every section behaves like a high-craft physical PlayStation 2 PAL box sleeve and manual booklet from 2000–2003, anchored at the viewport top by a jet-black (`#000000`) console banner, a razor-sharp `1px` white separator, and a split `[PAL|BR]` region stamp. The page alternates intentionally between two photographic polarities drawn directly from four reference sleeves: nocturnal atmospheric spreads (`Project ZERO`, `Dead or Alive 2`, `Silent Hill 3`) bathed in spectral cobalt bloom, vertical fluted-glass ribs, and fine 35mm film grain, contrasted against a clinical, luminous `Phase Paradox` light spread (`#f3f6f7`) etched with glacial seafoam-mint wireframe mist and Swiss-strict hairline rules.\n\nThis system explicitly rejects the previously attempted Win98 beveled-window purple-gradient build, liquid-chrome 3D widgets, decorative `_ □ ×` chrome buttons, neon SaaS pill cards, and rounded container clichés. Print-editorial restraint replaces chrome ornament: sharp `0px` corners, wide-tracked `Michroma` and `Jura` titling, crisp `1px` hairline dividers, and a single `7px`–`8px` crimson micro-stamp (`#e03b2a`) guide recruiters cleanly from the hero Disc Index rail through live-synced GitHub projects and contact channels.",
     "keyCharacteristics": [
-      "Orthogonal zero-radius hardware geometry (`0px` corners across windows, tabs, and chips; `1px` micro-chamfer only on `.btn` action controls).",
-      "Four-side directional 1px Win98/2000 bevels (`--bevel-light` top/left, `--bevel-dark` right/bottom) that invert for recessed telemetry wells and active button presses.",
-      "Dual translucent spectral accents — ocean cyan (`#26b8ff`) for primary action and telemetry focus, atomic violet (`#8b4dff`) for secondary depth and disc indexing — anchored by brushed chrome silver (`#f3f7ff`) headlines.",
-      "Continuous disc-track cataloging (`DISC_01`, `TRK 01`, `ONLINE // HH:MM:SS`) in tabular monospace paired with clean achromatic reading copy (`#eef4ff` / `#c0cde3`).",
-      "Real-time WebGL atmospheric backdrop paired with static structural clarity and full `prefers-reduced-motion` degradation."
+      "Iconic jet-black (`#000000`) fixed `52px` PlayStation 2 header banner sealed by a `1px` white bottom rule (`rgba(255, 255, 255, 0.86)`) and an inverted `[PAL|BR]` monochrome box.",
+      "Dual-polarity editorial rhythm: nocturnal cobalt-void spreads (`#05070c` with `#0e2356` / `#2258d6` spectral blooms) sandwiching a clinical `Phase Paradox` white-glacial spread (`#f3f6f7` with `#10161e` ink and `#0c7267` deep mint accents).",
+      "Atmospheric print finishes layered behind zero-radius hairline grids: DOA2 vertical fluted-glass ribs (`18px` hero, `28px` projects), frosted cobalt title bands (`backdrop-filter: blur(6px)`), translucent seafoam wireframe backdrop (`#sobre`), and fixed `5.5%` 35mm SVG fractal-noise film grain.",
+      "Four-font typographic discipline uniting `Michroma` extended display, wide-tracked `Jura` subheads and actions, `Barlow` reading prose, and `JetBrains Mono` tabular colophon metadata.",
+      "Singular `7px`–`8px` square crimson registration marks (`#e03b2a`) punctuating major editorial anchors without competing against the cobalt-and-mint spectrum."
     ],
     "rules": [
       {
-        "name": "The Spectral Dual-Accent Rule",
-        "body": "Limit chromatic energy strictly to ocean cyan (`#26b8ff` / `#8eeaff`) for primary actions and system focus, and atomic violet (`#8b4dff` / `#c9a8ff`) for secondary hardware depth and metadata tags. Never introduce warm neon, acid green, or uncalibrated third accents; audit by verifying every interactive state resolves to cyan, violet, or chrome neutral.",
+        "name": "The Dual-Polarity Spread Rule",
+        "body": "Dark noir spreads (`#05070c` / `#000000`) use cool pearl-and-silver inks (`#f3f6fa`, `#c9d2df`) with luminous mint (`#7be9d8`) and spectral cobalt (`#2258d6`) accents, while the clinical `Phase Paradox` light spread (`#f3f6f7`) strictly switches to charcoal-slate inks (`#10161e`, `#2c3746`, `#536274`) and deep seafoam mint (`#0c7267`). Never place luminous `#7be9d8` text or dark-spread silver inks directly on `#f3f6f7`; audit by verifying every light-spread element uses `--phase-*` or `--mint-deep` tokens.",
         "section": "colors"
       },
       {
-        "name": "The Achromatic Reading Rule",
-        "body": "Long-form descriptions, list entries, and biographical prose stay on cool silver-white registers (`#eef4ff` and `#c0cde3`) against dark obsidian-cobalt wells (`rgba(9, 14, 32, 0.84)` or deeper), reserving saturated cyan and violet exclusively for interactive triggers, structural edges, and short metadata markers.",
+        "name": "The Crimson Micro-Stamp Rule",
+        "body": "Reserve `#e03b2a` (`--crimson`) exclusively for `7px`–`8px` square editorial registration markers (`.rail-dot`, `.crimson-mark`) placed at most once per major header or colophon bar. Never apply crimson to button fills, large borders, or body typography so it retains its physical PS2 sleeve-stamp authority.",
         "section": "colors"
       },
       {
-        "name": "The Tabular Disc-Index Rule",
-        "body": "Every numeric counter, timestamp, track identifier, and repository count (`TRK 01`, `DISC_01`, `ONLINE // 14:22:08`, `UPD // OUT 2026`) must render in `JetBrains Mono` with `font-variant-numeric: tabular-nums` (`.tabular`) so live clock ticks and GitHub sync updates never cause horizontal jitter.",
+        "name": "The Spectral Bloom Boundary Rule",
+        "body": "Confine soft `#2258d6` (`--cobalt`) luminous glows strictly to display headings (`.hero-title`, `.noir-head h2`, `.contact-box h2`) and background atmosphere (`.noir-projects`, `.contact-scrim`). Keep body prose, metadata tables, and interactive buttons completely free of colored outer box-glows.",
+        "section": "colors"
+      },
+      {
+        "name": "The Wide-Tracked Editorial Voice Rule",
+        "body": "Pair extended `Michroma` display titles (`0.08em`–`0.18em` tracking) exclusively with wide-tracked uppercase `Jura` subheads and controls (`0.14em`–`0.34em`), while keeping multi-sentence `Barlow` prose at natural `0em` tracking and `50ch`–`62ch` line measures.",
         "section": "typography"
       },
       {
-        "name": "The Bevel-Before-Shadow Rule",
-        "body": "Every raised container and interactive control must declare its physical elevation first through directional 1px borders (`--bevel-light` on top/left, `--bevel-dark` on right/bottom) before applying ambient black drop shadows. Recessed wells invert the light source (`--bevel-dark` top/left, subtle chrome/spectral bottom/right) plus an inner shadow.",
+        "name": "The Tabular Colophon Rule",
+        "body": "Every ticking clock, disc number, repository total, star count, and push date (`00:00:00`, `DISC 01 // AI`, `01`–`04`, `UPD OUT 2026`) must use `JetBrains Mono` with `font-variant-numeric: tabular-nums` (`.tabular`) so live updates and sync refreshes never shift surrounding columns.",
+        "section": "typography"
+      },
+      {
+        "name": "The Atmosphere-Behind-Hairlines Rule",
+        "body": "Every photographic backdrop, fluted-glass streak, radial ambient glow, and 35mm film grain layer must stay strictly `pointer-events: none` beneath foreground hairlines and glass scrims so texture enriches mood without ever obscuring text contrast or intercepting clicks.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "Do use strict orthogonal `0px` corners on windows, cards, tabs, and chips (reserving `1px` micro-chamfer solely for `.btn`) with four-side 1px directional bevels (`--bevel-light` top/left, `--bevel-dark` right/bottom).",
-      "Do anchor all copy on cool achromatic silver-white inks (`#eef4ff`, `#c0cde3`) over obsidian-cobalt surfaces (`#05060b`, `rgba(9, 14, 32, 0.84)`), reserving `#040914` dark ink for ocean-cyan gradient fills.",
-      "Do pair `Chakra Petch` uppercase headlines and labels with `Exo 2` body copy and `JetBrains Mono` (`tabular-nums`) for every track index, timestamp, and GitHub sync count.",
-      "Do keep atmospheric WebGL, CRT scanlines (`2.2%`), and halftone textures (`9%`) non-interactive (`pointer-events: none`) and attenuate `#bg3d` opacity down to `0.28` as the user scrolls into content.",
-      "Do respect `prefers-reduced-motion: reduce` by freezing WebGL time (`t = 0`), disabling typing animation loops, and pausing pulsing LED/cursor keyframes.",
-      "Do preserve synchronous fallback rendering (`FALLBACK_REPOS`) before async GitHub REST API and `repos.json` hydration so first paint is never empty."
+      "Do keep the fixed `52px` (`50px` mobile) PlayStation 2 top banner pure jet black (`#000000`) with a crisp `1px` white bottom border (`rgba(255, 255, 255, 0.86)`) and the inverted `[PAL|BR]` monochrome region box.",
+      "Do preserve strict `0px` orthogonal corners across every button, tag, plate, filter pill, rail, and registration mark, relying on `1px` hairlines and `2px` left accent rules for structure.",
+      "Do enforce strict dual-polarity color separation: use `--void` (`#05070c`), `--pearl` (`#f3f6fa`), `--silver` (`#c9d2df`), `--cobalt` (`#2258d6`), and `--mint-mist` (`#7be9d8`) on dark spreads, and switch exclusively to `--phase-ground` (`#f3f6f7`), `--phase-ink` (`#10161e`), `--phase-body` (`#2c3746`), and `--mint-deep` (`#0c7267`) on the clinical light spread.",
+      "Do pair `Michroma` display titles with wide-tracked uppercase `Jura` subheads/buttons, natural-tracking `Barlow` prose, and tabular `JetBrains Mono` (`font-variant-numeric: tabular-nums`) metadata.",
+      "Do limit `#e03b2a` (`--crimson`) exclusively to `7px`–`8px` square registration stamps (`.rail-dot`, `.crimson-mark`) placed sparingly at major editorial anchors.",
+      "Do keep all photographic backgrounds, fluted-glass streaks, scrims, and the `5.5%` 35mm SVG film grain strictly `pointer-events: none`, and honor `prefers-reduced-motion: reduce` for hero parallax, typing loops, cursor blinking, and smooth scrolling."
     ],
     "donts": [
-      "Don't introduce bubbly rounded cards (`>= 8px` radius), pill-shaped buttons (`999px`), or generic floating SaaS glassmorphism without directional 1px Win98 bevels.",
-      "Don't add acid-lime, hot-pink, orange, or uncalibrated neon accents outside the ocean-cyan (`#26b8ff` / `#8eeaff`), atomic-violet (`#8b4dff` / `#c9a8ff`), and brushed-chrome (`#f3f7ff` / `#b4c4df`) palette.",
-      "Don't turn decorative Win98 titlebar glyphs (`_ □ ×`) into fake interactive traps or expose them to assistive technology (keep `aria-hidden=\"true\"`).",
-      "Don't use `JetBrains Mono` for multi-sentence body paragraphs or drop readable interface labels below `0.75rem` (`12px`).",
-      "Don't rely on `transition: all` on interactive controls; animate explicit GPU-friendly properties (`transform`, `border-color`, `background`, `color`, `box-shadow`, `opacity`) with `var(--ease-out-expo)` or crisp `0.16s`–`0.22s` detents.",
-      "Don't fabricate metrics, testimonials, or unverified repository counts; every displayed star, date, and demo button must originate from live GitHub sync or verified local fallback metadata."
+      "Don't reintroduce rejected Win98 1px directional bevel windows, decorative `_ □ ×` chrome titlebars, purple/violet neon gradients, or spinning 3D WebGL chrome widgets.",
+      "Don't add `border-radius` pills, rounded cards, or heavy colored drop-shadow glows around buttons and project plates.",
+      "Don't place bright `--mint-mist` (`#7be9d8`) text, outlines, or low-contrast silver inks on top of the `#f3f6f7` clinical `Phase Paradox` light spread; use `--mint-deep` (`#0c7267`) and `--phase-ink` (`#10161e`) instead.",
+      "Don't use `Michroma` or `JetBrains Mono` for multi-sentence body paragraphs, or drop readable metadata labels below `0.75rem` (`12px`).",
+      "Don't animate layout-thrashing properties or `transition: all`; animate explicit properties (`transform`, `background`, `color`, `border-color`, `box-shadow`, `padding-left`) with `var(--ease-expo)` or fast `0.16s`–`0.24s` ease transitions.",
+      "Don't fabricate unverified project metrics, star counts, or demos; every repository plate, spotlight rail item, and manual tracklist row must bind to live GitHub sync, `repos.json`, or verified `FALLBACK_REPOS` data."
     ]
   }
 }

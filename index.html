@@ -7,36 +7,37 @@
 <meta name="description" content="Portfólio de Luiz Gabriel de Andrade Souza (PRK-071) — Desenvolvedor focado em IA local, web fullstack e automação.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Exo+2:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Jura:wght@300;400;500;600;700&family=Michroma&display=swap" rel="stylesheet">
 <style>
 :root {
-  --void: #05060b;
-  --void-deep: #030408;
-  --cobalt-dark: #0a1126;
-  --cobalt-mid: #132557;
-  --cobalt-glow: #1f54d6;
-  --ocean: #26b8ff;
-  --ocean-bright: #8eeaff;
-  --ocean-dim: rgba(38, 184, 255, 0.22);
-  --violet: #8b4dff;
-  --violet-soft: #c9a8ff;
-  --violet-dim: rgba(139, 77, 255, 0.20);
-  --chrome-hi: #f3f7ff;
-  --chrome-mid: #b4c4df;
-  --chrome-lo: #6b7d9e;
-  --ink: #eef4ff;
-  --ink-secondary: #c0cde3;
-  --ink-muted: #8ea1c4;
-  --bevel-light: rgba(218, 232, 255, 0.44);
-  --bevel-dark: rgba(24, 38, 82, 0.92);
-  --surface-win: rgba(9, 14, 32, 0.84);
-  --surface-acrylic: rgba(12, 20, 48, 0.72);
-  --surface-recessed: rgba(4, 7, 18, 0.88);
-  --titlebar-grad: linear-gradient(90deg, #102464 0%, #4b24a8 58%, #1464b0 100%);
-  --titlebar-muted: linear-gradient(90deg, #0d183b 0%, #241954 58%, #103263 100%);
-  --btn-ocean-grad: linear-gradient(180deg, #dff7ff 0%, #61d4ff 44%, #1e8fe8 100%);
-  --btn-chrome-grad: linear-gradient(180deg, rgba(212, 228, 255, 0.16) 0%, rgba(16, 26, 58, 0.88) 52%, rgba(9, 15, 36, 0.94) 100%);
-  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  /* Noir PS2 Cover Palette (Project ZERO / DOA2 / Silent Hill 3) */
+  --black: #000000;
+  --void: #05070c;
+  --void-soft: #0a0f1a;
+  --cobalt-deep: #0e2356;
+  --cobalt: #2258d6;
+  --cobalt-mist: #7eb2ff;
+  --mint-mist: #7be9d8;
+  --mint-deep: #0c7267;
+  --pearl: #f3f6fa;
+  --silver: #c9d2df;
+  --ash: #8f9cad;
+  --crimson: #e03b2a;
+
+  /* Clinical Phase Paradox Light Spread Palette */
+  --phase-ground: #f3f6f7;
+  --phase-ink: #10161e;
+  --phase-body: #2c3746;
+  --phase-muted: #536274;
+  --phase-rule: rgba(16, 22, 30, 0.16);
+  --phase-mint-tint: rgba(91, 220, 200, 0.18);
+
+  /* Hairlines & Glass */
+  --hairline-dark: rgba(243, 246, 250, 0.2);
+  --hairline-strong: rgba(243, 246, 250, 0.42);
+  --glass-band: rgba(10, 18, 36, 0.54);
+  --glass-panel: rgba(8, 13, 24, 0.72);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 *, *::before, *::after {
@@ -47,46 +48,49 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: var(--void);
+  background: var(--void);
   color-scheme: dark;
 }
 
 body {
   background: var(--void);
-  color: var(--ink);
-  font-family: 'Exo 2', sans-serif;
+  color: var(--pearl);
+  font-family: 'Barlow', sans-serif;
   font-size: 16px;
   line-height: 1.62;
   overflow-x: hidden;
-  caret-color: var(--ocean);
+  caret-color: var(--mint-mist);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: rgba(38, 184, 255, 0.34);
+  background: rgba(123, 233, 216, 0.3);
   color: #ffffff;
 }
 
 ::-webkit-scrollbar {
-  width: 11px;
+  width: 9px;
 }
 ::-webkit-scrollbar-track {
-  background: var(--void-deep);
-  border-left: 1px solid rgba(180, 196, 223, 0.16);
+  background: var(--black);
 }
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #c7d9f7 0%, #48649e 50%, #7d96c7 100%);
-  border-top: 1px solid #ffffff;
-  border-left: 1px solid #ffffff;
-  border-right: 1px solid #16234a;
-  border-bottom: 1px solid #16234a;
+  background: #3d4b63;
+  border-left: 1px solid #000000;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #6c80a1;
 }
 
 :focus-visible {
-  outline: 2px solid var(--ocean);
-  outline-offset: 2px;
+  outline: 2px solid var(--mint-mist);
+  outline-offset: 3px;
+}
+
+.phase-section :focus-visible {
+  outline-color: var(--phase-ink);
 }
 
 button {
@@ -94,588 +98,465 @@ button {
   color: inherit;
 }
 
-/* ================= ATMOSPHERE & WEBGL BACKDROP ================= */
-#bg3d {
-  position: fixed;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  transition: opacity 0.25s linear;
-}
-#bg3d canvas {
-  display: block;
-}
-
-.crt-atmosphere {
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse 76% 52% at 76% 24%, rgba(38, 184, 255, 0.13), rgba(139, 77, 255, 0.08) 46%, transparent 74%),
-    radial-gradient(ellipse 66% 54% at 14% 78%, rgba(25, 68, 184, 0.19), transparent 72%),
-    repeating-linear-gradient(
-      to bottom,
-      rgba(255, 255, 255, 0.022) 0px,
-      rgba(255, 255, 255, 0.022) 1px,
-      transparent 1px,
-      transparent 3px
-    );
-}
-
-.halftone-veil {
-  position: fixed;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  opacity: 0.09;
-  background-image: radial-gradient(rgba(186, 224, 255, 0.7) 0.75px, transparent 0.75px);
-  background-size: 7px 7px;
-  mask-image: radial-gradient(ellipse 90% 80% at 72% 35%, #000 0%, transparent 78%);
-}
-
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 0 28px;
-  position: relative;
-  z-index: 2;
-}
-
 .tabular {
   font-variant-numeric: tabular-nums;
 }
 
-/* ================= TOP PLAYSTATION-2 HAIRLINE BAR ================= */
-.ps2-topbar {
+.container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 0 36px;
+  position: relative;
+  z-index: 3;
+}
+
+/* Subtle 35mm PS2 Cover Film Grain Overlay (Silent Hill 3 / Project ZERO) */
+.film-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  opacity: 0.055;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  mix-blend-mode: overlay;
+}
+
+/* ================= ICONIC SOLID-BLACK PLAYSTATION 2 TOP BANNER ================= */
+.ps2-banner {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
   z-index: 60;
-  height: 54px;
-  background: rgba(4, 6, 13, 0.92);
-  border-bottom: 1px solid rgba(206, 224, 255, 0.3);
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.62);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  height: 52px;
+  background: var(--black);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.86);
 }
 
-.ps2-topbar-inner {
-  max-width: 1200px;
+.ps2-banner-inner {
+  max-width: 1220px;
   height: 100%;
   margin: 0 auto;
-  padding: 0 28px;
+  padding: 0 36px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
 }
 
-.brand-btn {
+.ps2-brand {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 14px;
   background: transparent;
   border: none;
   cursor: pointer;
   padding: 4px 0;
 }
 
-.brand-star {
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
-  filter: drop-shadow(0 2px 5px rgba(38, 184, 255, 0.45));
+.ps2-wordmark {
+  font-family: 'Michroma', sans-serif;
+  font-size: 0.92rem;
+  letter-spacing: 0.22em;
+  color: #ffffff;
+  text-transform: uppercase;
 }
 
-.brand-wordmark {
-  font-family: 'Chakra Petch', sans-serif;
-  font-weight: 700;
-  font-size: 0.95rem;
+.ps2-wordmark .num {
+  color: var(--mint-mist);
+}
+
+.ps2-edition {
+  font-family: 'Jura', sans-serif;
+  font-weight: 400;
+  font-size: 0.78rem;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--chrome-hi);
+  color: var(--ash);
+  padding-left: 14px;
+  border-left: 1px solid rgba(255, 255, 255, 0.24);
 }
 
-.brand-wordmark .accent {
-  color: var(--ocean-bright);
-}
-
-.brand-disc {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  color: var(--ink-muted);
-  padding-left: 10px;
-  border-left: 1px solid rgba(180, 196, 223, 0.24);
-}
-
-.nav-links {
+.ps2-nav {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 28px;
 }
 
-.nav-links button {
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 0.78rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-secondary);
+.ps2-nav button {
+  position: relative;
   background: transparent;
-  border: 1px solid transparent;
-  padding: 6px 14px;
+  border: none;
+  padding: 6px 2px;
+  font-family: 'Jura', sans-serif;
+  font-weight: 500;
+  font-size: 0.82rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--silver);
   cursor: pointer;
-  transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+  transition: color 0.18s ease;
 }
 
-.nav-links button:hover {
+.ps2-nav button::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--mint-mist);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.24s var(--ease-expo);
+}
+
+.ps2-nav button:hover {
   color: #ffffff;
-  background: rgba(38, 184, 255, 0.1);
-  border-top-color: var(--bevel-light);
-  border-left-color: var(--bevel-light);
-  border-right-color: var(--ocean);
-  border-bottom-color: var(--ocean);
 }
 
-.topbar-telemetry {
+.ps2-nav button:hover::after {
+  transform: scaleX(1);
+}
+
+.ps2-region-group {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  padding: 5px 11px;
-  background: var(--surface-recessed);
-  border-top: 1px solid var(--bevel-dark);
-  border-left: 1px solid var(--bevel-dark);
-  border-right: 1px solid rgba(180, 196, 223, 0.28);
-  border-bottom: 1px solid rgba(180, 196, 223, 0.28);
+  gap: 14px;
+}
+
+.ps2-clock {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
   letter-spacing: 0.08em;
-  color: var(--ocean-bright);
+  color: var(--ash);
 }
 
-.signal-led {
-  width: 7px;
-  height: 7px;
-  background: var(--ocean);
-  border: 1px solid #d6f7ff;
-  animation: ledPulse 2.2s ease-in-out infinite;
+.pal-box {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #ffffff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  line-height: 1;
 }
 
-@keyframes ledPulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.42; }
+.pal-box .region {
+  background: #ffffff;
+  color: #000000;
+  padding: 4px 8px;
 }
 
-/* ================= HERO / FIRST VIEWPORT ================= */
+.pal-box .code {
+  color: #ffffff;
+  padding: 4px 7px;
+}
+
+/* ================= HERO: PS2 COVER-ART SPREAD (PROJECT ZERO + DOA2 + PHASE PARADOX) ================= */
 .hero {
+  position: relative;
   min-height: 100vh;
-  padding-top: 74px;
-  padding-bottom: 40px;
+  padding-top: 52px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  position: relative;
+  justify-content: space-between;
+  overflow: hidden;
+  background: var(--void);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
 }
 
-.hero-frame {
-  position: relative;
-  padding: 32px 34px 30px;
-  border: 1px solid rgba(180, 206, 245, 0.2);
-  background:
-    radial-gradient(ellipse 640px 500px at 18% 52%, rgba(5, 8, 18, 0.88), rgba(5, 8, 18, 0.62) 56%, rgba(9, 14, 34, 0.14) 100%);
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6);
-}
-
-/* Sharp PS2 / Cyber HUD Corner Brackets */
-.hud-corner {
+.hero-art-layer {
   position: absolute;
-  width: 18px;
-  height: 18px;
-  border-color: var(--chrome-mid);
-  border-style: solid;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
   pointer-events: none;
 }
-.hud-corner.tl { top: -1px; left: -1px; border-width: 2px 0 0 2px; border-color: var(--ocean-bright); }
-.hud-corner.tr { top: -1px; right: -1px; border-width: 2px 2px 0 0; }
-.hud-corner.bl { bottom: -1px; left: -1px; border-width: 0 0 2px 2px; }
-.hud-corner.br { bottom: -1px; right: -1px; border-width: 0 2px 2px 0; border-color: var(--violet-soft); }
 
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-  gap: 38px;
-  align-items: end;
+.hero-art-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 64% center;
+  transform: scale(1.03);
+  transition: transform 0.6s var(--ease-expo);
+  filter: contrast(1.06) brightness(0.92);
 }
 
-.hero-copy {
+/* Vertical fluted-glass motion-blur ribs inspired by DOA2 cover */
+.hero-fluted-glass {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(4, 6, 11, 0.90) 0%, rgba(4, 6, 11, 0.66) 36%, rgba(6, 12, 26, 0.28) 68%, rgba(4, 7, 14, 0.56) 100%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.032) 0px,
+      rgba(255, 255, 255, 0.032) 1px,
+      transparent 1px,
+      transparent 18px
+    );
+}
+
+.hero-stage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 56px 0 36px;
+}
+
+.hero-layout {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.68fr);
+  gap: 52px;
+  align-items: center;
+}
+
+.hero-editorial {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 18px;
+  gap: 24px;
+}
+
+/* DOA2 Frosted Glass Title Band + Project ZERO Spectral Cobalt Vertical Bloom */
+.doa-title-band {
+  width: 100%;
+  padding: 24px 0 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.34);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.34);
+  background: linear-gradient(90deg, rgba(14, 35, 86, 0.42) 0%, rgba(16, 40, 92, 0.24) 68%, transparent 100%);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 
 .hero-title {
-  font-family: 'Chakra Petch', sans-serif;
-  font-weight: 700;
-  font-size: clamp(2.55rem, 5.1vw, 4.35rem);
-  line-height: 0.98;
-  letter-spacing: -0.02em;
+  font-family: 'Michroma', sans-serif;
+  font-weight: 400;
+  font-size: clamp(2.1rem, 4.35vw, 3.65rem);
+  line-height: 1.12;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   text-wrap: balance;
-  color: var(--chrome-hi);
+  color: #f6f9ff;
   text-shadow:
-    0 1px 0 #ffffff,
-    0 2px 0 #7b93bf,
-    0 4px 0 #172a5c,
-    0 10px 28px rgba(31, 84, 214, 0.44);
+    0 -8px 24px rgba(34, 88, 214, 0.72),
+    0 10px 28px rgba(34, 88, 214, 0.78),
+    0 2px 6px rgba(0, 0, 0, 0.85);
 }
 
-.hero-title .surname {
+.hero-subtitle {
   display: block;
-  margin-top: 6px;
-  font-size: clamp(1.45rem, 2.75vw, 2.3rem);
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: var(--ocean-bright);
-  text-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.5),
-    0 3px 0 #0a2052,
-    0 8px 24px rgba(38, 184, 255, 0.34);
+  margin-top: 10px;
+  font-family: 'Jura', sans-serif;
+  font-weight: 400;
+  font-size: clamp(1rem, 1.85vw, 1.48rem);
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: #a9f5ea;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.92);
 }
 
-.type-visor {
+.role-visor {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  min-height: 42px;
-  padding: 8px 15px;
-  background: var(--surface-recessed);
-  border-top: 1px solid var(--bevel-dark);
-  border-left: 1px solid var(--bevel-dark);
-  border-right: 1px solid rgba(38, 184, 255, 0.55);
-  border-bottom: 1px solid rgba(139, 77, 255, 0.55);
-  box-shadow: inset 2px 2px 8px rgba(0, 0, 0, 0.75);
+  padding: 6px 0 6px 14px;
+  border-left: 2px solid var(--mint-mist);
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.94rem;
-  color: #f4f8ff;
-  max-width: 100%;
+  color: #eef4fa;
+  min-height: 34px;
 }
 
-.type-visor .prompt {
-  color: var(--violet-soft);
-  font-weight: 600;
+.role-visor .prompt {
+  color: var(--cobalt-mist);
 }
 
-.type-visor .cursor {
+.role-visor .cursor {
   display: inline-block;
-  width: 8px;
-  height: 1.1em;
-  background: var(--ocean);
+  width: 7px;
+  height: 1.05em;
+  background: var(--mint-mist);
   vertical-align: text-bottom;
-  animation: cursorBlink 0.85s step-end infinite;
+  animation: blinkCursor 0.9s step-end infinite;
 }
 
-@keyframes cursorBlink {
+@keyframes blinkCursor {
   50% { opacity: 0; }
 }
 
 .hero-desc {
   max-width: 58ch;
-  font-size: 1.02rem;
-  color: var(--ink-secondary);
+  font-size: 1.05rem;
+  font-weight: 400;
+  color: var(--silver);
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.9);
 }
 
 .hero-desc strong {
   color: #ffffff;
   font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: rgba(38, 184, 255, 0.65);
-  text-underline-offset: 4px;
 }
 
-/* Crisp Beveled Hardware Action Controls */
-.cta-row {
+/* Minimal Editorial Cover Actions */
+.hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 4px;
+  gap: 14px;
+  padding-top: 4px;
 }
 
 .btn {
-  position: relative;
-  overflow: hidden;
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  padding: 12px 22px;
-  border-radius: 1px;
-  font-family: 'Chakra Petch', sans-serif;
-  font-weight: 700;
-  font-size: 0.82rem;
-  letter-spacing: 0.12em;
+  gap: 10px;
+  padding: 13px 26px;
+  font-family: 'Jura', sans-serif;
+  font-weight: 600;
+  font-size: 0.84rem;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: transform 0.16s var(--ease-out-expo), box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-}
-
-.btn::after {
-  content: '';
-  position: absolute;
-  top: -15%;
-  left: -130%;
-  width: 48%;
-  height: 130%;
-  background: linear-gradient(108deg, transparent 0%, rgba(255, 255, 255, 0.5) 50%, transparent 100%);
-  transform: skewX(-20deg);
-  transition: left 0.45s var(--ease-out-expo);
-  pointer-events: none;
-}
-
-.btn:hover::after {
-  left: 150%;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-expo);
 }
 
 .btn.primary {
-  background: var(--btn-ocean-grad);
-  color: #040914;
-  border-top: 1px solid #ffffff;
-  border-left: 1px solid #ffffff;
-  border-right: 1px solid #0b3c7d;
-  border-bottom: 1px solid #0b3c7d;
-  box-shadow: 0 10px 26px rgba(38, 184, 255, 0.34);
+  background: var(--pearl);
+  color: var(--black);
+  border: 1px solid var(--pearl);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
 }
 
 .btn.primary:hover {
+  background: #ffffff;
+  border-color: var(--mint-mist);
   transform: translateY(-2px);
-  box-shadow: 0 14px 32px rgba(38, 184, 255, 0.5);
 }
 
-.btn.primary:active {
-  transform: translateY(1px);
-  border-top-color: #0b3c7d;
-  border-left-color: #0b3c7d;
-  border-right-color: #ffffff;
-  border-bottom-color: #ffffff;
+.btn.hairline {
+  background: rgba(5, 9, 18, 0.56);
+  color: var(--pearl);
+  border: 1px solid var(--hairline-strong);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
-.btn.bevel {
-  background: var(--btn-chrome-grad);
-  color: var(--chrome-hi);
-  border-top: 1px solid var(--bevel-light);
-  border-left: 1px solid var(--bevel-light);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48);
-}
-
-.btn.bevel:hover {
-  transform: translateY(-2px);
-  border-color: var(--ocean);
+.btn.hairline:hover {
+  background: rgba(243, 246, 250, 0.14);
+  border-color: #ffffff;
   color: #ffffff;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.62), inset 0 0 14px rgba(38, 184, 255, 0.16);
+  transform: translateY(-2px);
 }
 
-.btn.bevel:active {
-  transform: translateY(1px);
+/* Right Margin: Phase Paradox Monochrome Vertical Disc Index */
+.hero-index-rail {
+  background: var(--glass-panel);
+  border: 1px solid var(--hairline-dark);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
 }
 
-.hero-specs-strip {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  padding-top: 10px;
-  border-top: 1px solid rgba(180, 196, 223, 0.16);
-  width: 100%;
-}
-
-.spec-pill {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  padding: 5px 10px;
-  background: rgba(139, 77, 255, 0.14);
-  border: 1px solid rgba(176, 134, 255, 0.36);
-  color: #e4d5ff;
-}
-
-.spec-pill.cyan {
-  background: rgba(38, 184, 255, 0.13);
-  border-color: rgba(114, 214, 255, 0.38);
-  color: #d6f5ff;
-}
-
-/* ================= HERO RIGHT: 3D STAGE + WIN98 LIVE ARCHIVE WINDOW ================= */
-.hero-archive-wrap {
-  position: relative;
-  padding-top: 162px;
-}
-
-.stage-tag {
-  position: absolute;
-  top: 0;
-  right: 0;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
-  color: var(--ink-muted);
-  padding: 4px 10px;
-  background: rgba(5, 8, 18, 0.62);
-  border: 1px solid rgba(180, 206, 245, 0.22);
-}
-
-.win98-panel {
-  position: relative;
-  z-index: 2;
-  background: var(--surface-win);
-  border-top: 1px solid var(--bevel-light);
-  border-left: 1px solid var(--bevel-light);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
-  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.72);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-.win98-titlebar {
+.rail-head {
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--hairline-dark);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 7px 10px 7px 12px;
-  background: var(--titlebar-grad);
-  border-bottom: 1px solid rgba(218, 232, 255, 0.25);
-}
-
-.win98-titlebar.muted {
-  background: var(--titlebar-muted);
-}
-
-.win98-title {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #f6f9ff;
+  color: var(--silver);
 }
 
-.win98-controls {
-  display: inline-flex;
-  gap: 3px;
-  flex-shrink: 0;
+.rail-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--crimson);
+  display: inline-block;
 }
 
-.win98-controls span {
-  width: 15px;
-  height: 15px;
-  display: grid;
-  place-items: center;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.62rem;
-  font-weight: 700;
-  line-height: 1;
-  color: #071024;
-  background: linear-gradient(180deg, #eff5ff 0%, #9cb0d4 100%);
-  border-top: 1px solid #ffffff;
-  border-left: 1px solid #ffffff;
-  border-right: 1px solid #1b2d5c;
-  border-bottom: 1px solid #1b2d5c;
-}
-
-.archive-tracks {
-  padding: 12px;
+.rail-tracks {
   display: flex;
   flex-direction: column;
-  gap: 8px;
 }
 
-.track-btn {
+.rail-item {
   width: 100%;
   text-align: left;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(243, 246, 250, 0.12);
+  padding: 14px 18px;
   display: grid;
-  grid-template-columns: 52px minmax(0, 1fr) auto;
+  grid-template-columns: 36px minmax(0, 1fr) auto;
   gap: 12px;
   align-items: center;
-  padding: 11px 12px;
-  background: var(--surface-recessed);
-  border: 1px solid rgba(154, 180, 224, 0.2);
   cursor: pointer;
-  transition: border-color 0.16s ease, background 0.16s ease, transform 0.16s var(--ease-out-expo);
+  transition: background 0.18s ease, padding-left 0.2s var(--ease-expo);
 }
 
-.track-btn:hover,
-.track-btn.active {
-  background: linear-gradient(90deg, rgba(22, 52, 122, 0.52) 0%, rgba(56, 26, 118, 0.36) 100%);
-  border-color: var(--ocean);
-  transform: translateX(2px);
+.rail-item:hover,
+.rail-item.active {
+  background: linear-gradient(90deg, rgba(34, 88, 214, 0.28) 0%, rgba(123, 233, 216, 0.08) 100%);
+  padding-left: 22px;
 }
 
-.track-num {
+.rail-num {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--ocean-bright);
-  letter-spacing: 0.05em;
+  color: var(--mint-mist);
   white-space: nowrap;
 }
 
-.track-name {
+.rail-name {
   display: block;
-  font-family: 'Chakra Petch', sans-serif;
-  font-weight: 700;
-  font-size: 1rem;
-  letter-spacing: 0.03em;
-  color: #f6f9ff;
+  font-family: 'Michroma', sans-serif;
+  font-size: 0.86rem;
+  letter-spacing: 0.08em;
+  color: #ffffff;
 }
 
-.track-sub {
+.rail-sub {
   display: block;
-  font-size: 0.82rem;
-  color: var(--ink-muted);
   margin-top: 2px;
+  font-size: 0.82rem;
+  color: var(--ash);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
-.track-meta {
+.rail-tag {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  color: var(--violet-soft);
-  text-align: right;
+  color: var(--silver);
   white-space: nowrap;
 }
 
-.archive-preview {
-  margin: 0 12px 12px;
-  padding: 12px 13px;
-  background: rgba(4, 7, 16, 0.92);
-  border-top: 1px solid var(--bevel-dark);
-  border-left: 1px solid var(--bevel-dark);
-  border-right: 1px solid rgba(180, 196, 223, 0.22);
-  border-bottom: 1px solid rgba(180, 196, 223, 0.22);
+.rail-preview {
+  padding: 16px 18px 18px;
+  background: rgba(3, 5, 10, 0.76);
 }
 
-.archive-preview-desc {
-  font-size: 0.84rem;
-  line-height: 1.5;
-  color: var(--ink-secondary);
+.rail-preview-desc {
+  font-size: 0.88rem;
+  line-height: 1.54;
+  color: var(--silver);
   min-height: 3.1em;
 }
 
-.archive-preview-bar {
-  margin-top: 10px;
-  padding-top: 9px;
-  border-top: 1px dashed rgba(180, 196, 223, 0.18);
+.rail-preview-foot {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(243, 246, 250, 0.12);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -683,411 +564,398 @@ button {
   flex-wrap: wrap;
 }
 
-.archive-preview-status {
+.rail-preview-meta {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  color: var(--ink-muted);
+  color: var(--ash);
 }
 
-.archive-preview-actions {
+.rail-preview-actions {
   display: inline-flex;
   gap: 8px;
 }
 
-.mini-action {
+.mini-btn {
   padding: 6px 12px;
-  font-family: 'Chakra Petch', sans-serif;
+  font-family: 'Jura', sans-serif;
+  font-weight: 600;
   font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
+  background: transparent;
+  color: var(--pearl);
+  border: 1px solid var(--hairline-strong);
   cursor: pointer;
-  background: var(--btn-chrome-grad);
-  color: var(--chrome-hi);
-  border-top: 1px solid var(--bevel-light);
-  border-left: 1px solid var(--bevel-light);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
-  transition: border-color 0.15s ease, color 0.15s ease;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
-.mini-action:hover {
-  border-color: var(--ocean);
-  color: #ffffff;
+.mini-btn:hover {
+  background: var(--pearl);
+  color: var(--black);
+  border-color: var(--pearl);
 }
 
-.mini-action.demo {
-  background: var(--btn-ocean-grad);
-  color: #040914;
-  border-top-color: #ffffff;
-  border-left-color: #ffffff;
+.mini-btn.live {
+  background: var(--pearl);
+  color: var(--black);
+  border-color: var(--pearl);
 }
 
-/* ================= STATIC PS2 HARDWARE SPEC STRIP ================= */
-.disc-spec-strip {
+.mini-btn.live:hover {
+  background: var(--mint-mist);
+  border-color: var(--mint-mist);
+}
+
+/* Bottom PS2 Cover-Art Colophon Strip inside Hero */
+.hero-colophon {
   position: relative;
-  z-index: 2;
-  background: rgba(6, 10, 24, 0.94);
-  border-top: 1px solid rgba(196, 216, 250, 0.26);
-  border-bottom: 1px solid rgba(196, 216, 250, 0.26);
-  padding: 14px 28px;
+  z-index: 3;
+  border-top: 1px solid rgba(243, 246, 250, 0.16);
+  background: rgba(0, 0, 0, 0.62);
+  backdrop-filter: blur(8px);
 }
 
-.disc-spec-inner {
-  max-width: 1144px;
+.hero-colophon-inner {
+  max-width: 1220px;
   margin: 0 auto;
+  padding: 13px 36px;
   display: flex;
-  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-}
-
-.disc-spec-inner span {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
+  flex-wrap: wrap;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.11em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--chrome-mid);
-  white-space: nowrap;
+  color: var(--silver);
 }
 
-.spec-mark {
-  width: 10px;
-  height: 10px;
-  flex-shrink: 0;
+.colophon-stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
 
-/* ================= SECTIONS & RHYTHM ================= */
-section {
-  padding: 92px 0;
+.crimson-mark {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--crimson);
+}
+
+/* ================= SECTION 1: SOBRE MIM — PHASE PARADOX CLINICAL LIGHT SPREAD ================= */
+.phase-section {
   position: relative;
-  z-index: 2;
+  background: var(--phase-ground);
+  color: var(--phase-ink);
+  padding: 108px 0;
+  overflow: hidden;
+  border-bottom: 1px solid #000000;
 }
 
-.section-header {
+.phase-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
+  pointer-events: none;
+  opacity: 0.92;
+}
+
+.phase-head {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
-  padding-bottom: 16px;
-  margin-bottom: 36px;
-  border-bottom: 1px solid rgba(180, 206, 245, 0.24);
-  position: relative;
+  padding-bottom: 20px;
+  margin-bottom: 48px;
+  border-bottom: 1px solid var(--phase-ink);
 }
 
-.section-header::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  bottom: -1px;
-  width: 132px;
-  height: 2px;
-  background: linear-gradient(90deg, var(--ocean), var(--violet));
-}
-
-.section-header h2 {
-  font-family: 'Chakra Petch', sans-serif;
-  font-weight: 700;
-  font-size: clamp(1.95rem, 3.8vw, 2.75rem);
-  letter-spacing: 0.02em;
+.phase-head h2 {
+  font-family: 'Jura', sans-serif;
+  font-weight: 300;
+  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
+  letter-spacing: 0.28em;
   text-transform: uppercase;
   text-wrap: balance;
-  color: var(--chrome-hi);
-  text-shadow: 0 2px 0 #182b60, 0 8px 20px rgba(0, 0, 0, 0.75);
+  color: var(--phase-ink);
 }
 
-.section-status {
+.phase-meta {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--phase-muted);
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 6px 12px;
-  background: var(--surface-recessed);
-  border: 1px solid rgba(180, 206, 245, 0.22);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  color: var(--ink-muted);
 }
 
-.section-status .dot-c {
-  width: 6px;
-  height: 6px;
-  background: var(--ocean);
-}
-
-/* ================= SOBRE: ASYMMETRIC SPEC SHEET (NO 2x2 CARD GRID) ================= */
-.profile-sheet {
+.phase-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.68fr);
-  gap: 24px;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: 64px;
   align-items: start;
 }
 
-.manifest-body {
-  padding: 26px 28px 28px;
+.phase-bio-col {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 36px;
 }
 
-.manifest-lead {
+.phase-lead-split {
   display: grid;
   grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 24px;
-  padding-bottom: 22px;
-  border-bottom: 1px solid rgba(180, 206, 245, 0.16);
+  gap: 36px;
 }
 
-.manifest-block h3 {
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 1rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+.phase-block h3 {
+  font-family: 'Jura', sans-serif;
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--ocean-bright);
-  margin-bottom: 10px;
-}
-
-.manifest-block p {
-  font-size: 0.96rem;
-  color: var(--ink-secondary);
-  max-width: 66ch;
-}
-
-.status-callout {
-  padding: 16px 18px;
-  background: linear-gradient(160deg, rgba(20, 44, 108, 0.34), rgba(52, 24, 114, 0.26));
-  border: 1px solid rgba(139, 77, 255, 0.42);
-}
-
-.status-callout h3 {
-  color: var(--chrome-hi);
-}
-
-.focus-log-title {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  color: var(--phase-ink);
   margin-bottom: 12px;
-}
-
-.focus-log-title h3 {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 0.98rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  gap: 10px;
+}
+
+.phase-block p {
+  font-size: 1.02rem;
+  color: var(--phase-body);
+  max-width: 62ch;
+}
+
+.phase-status-note {
+  padding-left: 18px;
+  border-left: 2px solid var(--mint-deep);
+}
+
+.phase-focus {
+  padding-top: 28px;
+  border-top: 1px solid var(--phase-rule);
+}
+
+.phase-focus h3 {
+  font-family: 'Jura', sans-serif;
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--chrome-hi);
+  color: var(--phase-ink);
+  margin-bottom: 16px;
 }
 
-.focus-log-title span {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--ink-muted);
-}
-
-.focus-list {
+.phase-list {
   list-style: none;
-  border-top: 1px solid rgba(180, 206, 245, 0.18);
 }
 
-.focus-list li {
+.phase-list li {
   display: grid;
-  grid-template-columns: 42px minmax(0, 1fr);
-  gap: 12px;
-  padding: 11px 6px;
-  border-bottom: 1px dashed rgba(180, 206, 245, 0.15);
-  color: var(--ink-secondary);
-  font-size: 0.94rem;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 14px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--phase-rule);
+  color: var(--phase-body);
+  font-size: 0.98rem;
 }
 
-.focus-list li:last-child {
+.phase-list li:last-child {
   border-bottom: none;
 }
 
-.focus-code {
+.phase-idx {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--ocean);
+  font-size: 0.78rem;
+  color: var(--mint-deep);
+  font-weight: 500;
   padding-top: 2px;
 }
 
-/* Smoked Translucent Acrylic Stack Plate (Atomic Purple + Ocean Blue Shell) */
-.acrylic-plate {
-  position: relative;
-  overflow: hidden;
-  background:
-    linear-gradient(155deg, rgba(24, 54, 130, 0.56) 0%, rgba(16, 18, 48, 0.84) 54%, rgba(56, 24, 116, 0.62) 100%);
-  border-top: 1px solid rgba(186, 224, 255, 0.52);
-  border-left: 1px solid rgba(186, 224, 255, 0.42);
-  border-right: 1px solid rgba(38, 184, 255, 0.32);
-  border-bottom: 1px solid rgba(139, 77, 255, 0.44);
-  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.66), inset 0 1px 0 rgba(255, 255, 255, 0.25);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+/* Right Stack Column — Pure Editorial Typographic Matrix */
+.phase-stack-col {
+  padding-left: 36px;
+  border-left: 1px solid var(--phase-rule);
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
 }
 
-/* Internal etched PCB/wireframe lines visible through translucent acrylic shell */
-.acrylic-plate::before {
+.phase-stack-col h3 {
+  font-family: 'Jura', sans-serif;
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--phase-ink);
+}
+
+.stack-group-label {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--phase-muted);
+  margin-bottom: 10px;
+}
+
+.phase-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.phase-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  padding: 5px 11px;
+  color: var(--phase-ink);
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(16, 22, 30, 0.24);
+  transition: border-color 0.16s ease, background 0.16s ease;
+}
+
+.phase-tag:hover {
+  border-color: var(--phase-ink);
+  background: #ffffff;
+}
+
+.phase-tag.core {
+  background: var(--phase-mint-tint);
+  border-color: rgba(12, 114, 103, 0.45);
+  color: #083d37;
+  font-weight: 500;
+}
+
+/* ================= SECTION 2: PROJETOS — DOA2 / SILENT HILL 3 NOIR ARCHIVE ================= */
+.noir-projects {
+  position: relative;
+  padding: 108px 0;
+  background:
+    radial-gradient(ellipse 68% 42% at 78% 12%, rgba(34, 88, 214, 0.22), transparent 70%),
+    radial-gradient(ellipse 56% 40% at 14% 72%, rgba(123, 233, 216, 0.08), transparent 68%),
+    var(--void);
+  overflow: hidden;
+}
+
+/* Subtle vertical fluted-glass skyscraper streaks (DOA2 atmosphere) */
+.noir-projects::before {
   content: '';
   position: absolute;
   inset: 0;
   pointer-events: none;
-  opacity: 0.16;
-  background-image:
-    linear-gradient(rgba(142, 234, 255, 0.45) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(201, 168, 255, 0.4) 1px, transparent 1px);
-  background-size: 24px 24px;
+  opacity: 0.32;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.025) 0px,
+    rgba(255, 255, 255, 0.025) 1px,
+    transparent 1px,
+    transparent 28px
+  );
 }
 
-.acrylic-inner {
-  position: relative;
-  z-index: 2;
-  padding: 22px 22px 24px;
+.noir-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  margin-bottom: 34px;
+  border-bottom: 1px solid var(--hairline-strong);
 }
 
-.acrylic-inner h3 {
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 1rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+.noir-head h2 {
+  font-family: 'Michroma', sans-serif;
+  font-weight: 400;
+  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
+  letter-spacing: 0.18em;
   text-transform: uppercase;
+  text-wrap: balance;
   color: #ffffff;
-  margin-bottom: 16px;
+  text-shadow: 0 6px 24px rgba(34, 88, 214, 0.45);
 }
 
-.skill-group {
-  margin-bottom: 16px;
-}
-.skill-group:last-child {
-  margin-bottom: 0;
-}
-
-.skill-group-label {
+.noir-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--ocean-bright);
-  margin-bottom: 8px;
+  color: var(--silver);
 }
 
-.skills-wrap {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-}
-
-.skill {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.76rem;
-  font-weight: 500;
-  padding: 5px 10px;
-  color: #eef5ff;
-  background: rgba(5, 9, 24, 0.78);
-  border-top: 1px solid rgba(196, 218, 255, 0.36);
-  border-left: 1px solid rgba(196, 218, 255, 0.36);
-  border-right: 1px solid rgba(18, 32, 74, 0.9);
-  border-bottom: 1px solid rgba(18, 32, 74, 0.9);
-  transition: border-color 0.15s ease, transform 0.15s ease;
-}
-
-.skill:hover {
-  border-color: var(--ocean);
-  transform: translateY(-1px);
-}
-
-.skill.hl {
-  background: linear-gradient(180deg, rgba(38, 184, 255, 0.24) 0%, rgba(14, 34, 86, 0.84) 100%);
-  border-color: rgba(114, 218, 255, 0.56);
-  color: #ffffff;
-}
-
-/* ================= PROJETOS: DISC CATALOG & LIVE SYNC ================= */
-.projects-toolbar {
+.noir-toolbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
+  gap: 16px;
   flex-wrap: wrap;
-  margin-bottom: 26px;
-  padding: 10px 12px;
-  background: var(--surface-win);
-  border-top: 1px solid var(--bevel-light);
-  border-left: 1px solid var(--bevel-light);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
+  margin-bottom: 34px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(243, 246, 250, 0.14);
 }
 
 .filter-tabs {
   display: inline-flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
 }
 
 .filter-pill {
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 0.74rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
+  padding: 8px 16px;
+  background: transparent;
+  color: var(--ash);
+  border: 1px solid rgba(243, 246, 250, 0.18);
+  font-family: 'Jura', sans-serif;
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  padding: 8px 15px;
-  background: var(--surface-recessed);
-  color: var(--ink-secondary);
-  border-top: 1px solid rgba(180, 196, 223, 0.24);
-  border-left: 1px solid rgba(180, 196, 223, 0.24);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
   cursor: pointer;
-  transition: all 0.16s ease;
+  transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease;
 }
 
 .filter-pill:hover {
   color: #ffffff;
-  border-color: var(--ocean);
+  border-color: var(--hairline-strong);
 }
 
 .filter-pill.active {
-  color: #040914;
-  background: var(--btn-ocean-grad);
-  border-top-color: #ffffff;
-  border-left-color: #ffffff;
-  border-right-color: #0c3d7c;
-  border-bottom-color: #0c3d7c;
+  background: var(--pearl);
+  color: var(--black);
+  border-color: var(--pearl);
 }
 
 .sync-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 9px;
   padding: 8px 14px;
+  background: transparent;
+  color: var(--mint-mist);
+  border: 1px solid rgba(123, 233, 216, 0.38);
   font-family: 'JetBrains Mono', monospace;
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: var(--ocean-bright);
-  background: var(--surface-recessed);
-  border-top: 1px solid rgba(142, 234, 255, 0.42);
-  border-left: 1px solid rgba(142, 234, 255, 0.42);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
   cursor: pointer;
-  transition: border-color 0.16s ease, color 0.16s ease;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
 .sync-btn:hover {
-  border-color: var(--ocean);
+  background: rgba(123, 233, 216, 0.12);
+  border-color: var(--mint-mist);
   color: #ffffff;
 }
 
@@ -1102,365 +970,306 @@ section {
 .projects-stack {
   display: flex;
   flex-direction: column;
+  gap: 44px;
+}
+
+/* 3 Featured PS2 Disc-Sleeve Editorial Plates */
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
 }
 
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-/* Tabular Disc-Track Directory for Secondary Synced Repositories */
-.repo-directory {
-  background: var(--surface-win);
-  border-top: 1px solid var(--bevel-light);
-  border-left: 1px solid var(--bevel-light);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.56);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-.directory-list {
+.disc-plate {
+  position: relative;
   display: flex;
   flex-direction: column;
+  background: rgba(9, 14, 26, 0.84);
+  border: 1px solid rgba(243, 246, 250, 0.22);
+  overflow: hidden;
+  transition: transform 0.24s var(--ease-expo), border-color 0.2s ease, box-shadow 0.24s ease;
 }
 
-.directory-row {
-  display: grid;
-  grid-template-columns: 78px minmax(0, 1.35fr) 120px 104px auto;
-  gap: 16px;
+.disc-plate:hover {
+  transform: translateY(-4px);
+  border-color: rgba(243, 246, 250, 0.65);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.68);
+}
+
+/* Atmospheric PS2 Cover Strip at Top of Featured Plate */
+.disc-plate-banner {
+  position: relative;
+  padding: 16px 20px;
+  display: flex;
   align-items: center;
-  padding: 15px 18px;
-  border-bottom: 1px solid rgba(180, 206, 245, 0.14);
-  transition: background 0.16s ease;
+  justify-content: space-between;
+  background:
+    linear-gradient(125deg, rgba(14, 35, 86, 0.86) 0%, rgba(7, 14, 30, 0.94) 62%, rgba(18, 66, 72, 0.54) 100%);
+  border-bottom: 1px solid rgba(243, 246, 250, 0.18);
 }
 
-.directory-row:last-child {
-  border-bottom: none;
-}
-
-.directory-row:hover {
-  background: rgba(20, 44, 108, 0.28);
-}
-
-.dir-track {
+.disc-plate-id {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--ocean-bright);
-  white-space: nowrap;
+  letter-spacing: 0.14em;
+  color: var(--pearl);
 }
 
-.dir-main {
-  min-width: 0;
+.disc-plate-icon {
+  color: var(--mint-mist);
+  display: inline-flex;
+  align-items: center;
 }
 
-.dir-name {
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 1.06rem;
-  font-weight: 700;
-  color: #f4f8ff;
+.disc-plate-body {
+  padding: 22px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex-grow: 1;
+}
+
+.disc-plate h3 {
+  font-family: 'Michroma', sans-serif;
+  font-weight: 400;
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+  color: #ffffff;
   overflow-wrap: anywhere;
 }
 
-.dir-desc {
-  margin-top: 3px;
-  font-size: 0.88rem;
-  color: var(--ink-secondary);
+.disc-plate h3 .sub {
+  display: block;
+  margin-top: 6px;
+  font-family: 'Jura', sans-serif;
+  font-weight: 500;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--mint-mist);
+}
+
+.disc-meta-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 0;
+  border-top: 1px solid rgba(243, 246, 250, 0.12);
+  border-bottom: 1px solid rgba(243, 246, 250, 0.12);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  color: var(--ash);
+}
+
+.disc-meta-line .star-val {
+  color: var(--pearl);
+}
+
+.disc-plate p {
+  font-size: 0.94rem;
+  color: var(--silver);
+  flex-grow: 1;
+}
+
+.disc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.disc-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  padding: 3px 9px;
+  color: var(--silver);
+  border: 1px solid rgba(243, 246, 250, 0.2);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.disc-tag.accent {
+  color: var(--mint-mist);
+  border-color: rgba(123, 233, 216, 0.34);
+}
+
+.disc-actions {
+  display: flex;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+/* Hairline PS2 Manual Tracklist Table for Secondary Repositories */
+.manual-index {
+  border-top: 1px solid var(--hairline-strong);
+}
+
+.manual-index-head {
+  padding: 14px 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ash);
+  border-bottom: 1px solid rgba(243, 246, 250, 0.14);
+}
+
+.manual-row {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1.45fr) 136px 104px auto;
+  gap: 18px;
+  align-items: center;
+  padding: 18px 8px;
+  border-bottom: 1px solid rgba(243, 246, 250, 0.13);
+  transition: background 0.18s ease, padding-left 0.2s var(--ease-expo);
+}
+
+.manual-row:hover {
+  background: rgba(34, 88, 214, 0.14);
+  padding-left: 14px;
+}
+
+.manual-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--mint-mist);
+  white-space: nowrap;
+}
+
+.manual-main {
+  min-width: 0;
+}
+
+.manual-name {
+  font-family: 'Michroma', sans-serif;
+  font-size: 0.96rem;
+  letter-spacing: 0.06em;
+  color: #ffffff;
+  overflow-wrap: anywhere;
+}
+
+.manual-desc {
+  margin-top: 4px;
+  font-size: 0.9rem;
+  color: var(--silver);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
 
-.dir-lang {
+.manual-lang {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  color: #e4d4ff;
-  background: rgba(139, 77, 255, 0.14);
-  border: 1px solid rgba(176, 134, 255, 0.34);
-  padding: 4px 8px;
+  color: var(--silver);
+  border: 1px solid rgba(243, 246, 250, 0.22);
+  padding: 4px 10px;
   text-align: center;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
-.dir-date {
+.manual-date {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  color: var(--ink-muted);
+  color: var(--ash);
   text-align: right;
   white-space: nowrap;
 }
 
-.dir-actions {
+.manual-actions {
   display: inline-flex;
   justify-content: flex-end;
-  gap: 7px;
-  flex-wrap: nowrap;
-}
-
-.project-module {
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  background: var(--surface-win);
-  border-top: 1px solid var(--bevel-light);
-  border-left: 1px solid var(--bevel-light);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.56);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  transition: transform 0.22s var(--ease-out-expo), border-color 0.2s ease, box-shadow 0.22s ease;
-}
-
-/* Pointer-reactive spectral acrylic sheen */
-.project-module::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.22s ease;
-  background: radial-gradient(
-    280px circle at var(--mx, 50%) var(--my, 50%),
-    rgba(38, 184, 255, 0.15),
-    rgba(139, 77, 255, 0.10) 45%,
-    transparent 74%
-  );
-}
-
-.project-module:hover::after {
-  opacity: 1;
-}
-
-.project-module:hover {
-  transform: translateY(-5px);
-  border-color: var(--ocean);
-  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(38, 184, 255, 0.35);
-}
-
-.project-module.is-featured {
-  background: linear-gradient(165deg, rgba(16, 28, 66, 0.86) 0%, rgba(10, 14, 34, 0.92) 60%, rgba(28, 16, 62, 0.84) 100%);
-}
-
-.project-body {
-  padding: 20px 20px 22px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  flex-grow: 1;
-  position: relative;
-  z-index: 2;
-}
-
-.project-head-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-.project-emblem {
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(145deg, rgba(24, 52, 120, 0.7), rgba(8, 13, 32, 0.94));
-  border-top: 1px solid rgba(206, 224, 255, 0.45);
-  border-left: 1px solid rgba(206, 224, 255, 0.45);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
-  color: var(--ocean-bright);
-  flex-shrink: 0;
-}
-
-.project-actions {
-  display: inline-flex;
-  gap: 7px;
-  flex-wrap: wrap;
-}
-
-.project-actions button {
-  padding: 6px 11px;
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  cursor: pointer;
-  color: var(--chrome-hi);
-  background: var(--btn-chrome-grad);
-  border-top: 1px solid var(--bevel-light);
-  border-left: 1px solid var(--bevel-light);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
-  transition: all 0.16s ease;
-}
-
-.project-actions button.demo-btn {
-  background: var(--btn-ocean-grad);
-  color: #040914;
-  border-top-color: #ffffff;
-  border-left-color: #ffffff;
-}
-
-.project-actions button:hover {
-  border-color: var(--ocean);
-  color: #040914;
-  background: var(--btn-ocean-grad);
-}
-
-.project-module h3 {
-  font-family: 'Chakra Petch', sans-serif;
-  font-size: 1.32rem;
-  font-weight: 700;
-  line-height: 1.15;
-  overflow-wrap: anywhere;
-  color: #f4f8ff;
-}
-
-.project-module h3 .sub {
-  display: block;
-  margin-top: 4px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  color: var(--ocean-bright);
-}
-
-.repo-meta-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 7px 10px;
-  background: rgba(4, 7, 16, 0.72);
-  border: 1px solid rgba(180, 206, 245, 0.14);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--ink-muted);
-}
-
-.repo-meta-strip .star-pill {
-  color: var(--violet-soft);
-  font-weight: 600;
-}
-
-.project-module p {
-  font-size: 0.92rem;
-  color: var(--ink-secondary);
-  flex-grow: 1;
-}
-
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  padding-top: 10px;
-  border-top: 1px dashed rgba(180, 206, 245, 0.18);
-}
-
-.tag {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  font-weight: 500;
-  padding: 4px 9px;
-  color: #d6f4ff;
-  background: rgba(38, 184, 255, 0.12);
-  border: 1px solid rgba(38, 184, 255, 0.34);
-}
-
-.tag.v {
-  color: #e4d4ff;
-  background: rgba(139, 77, 255, 0.14);
-  border-color: rgba(176, 134, 255, 0.38);
-}
-
-.tag.s {
-  color: #e6eefc;
-  background: rgba(180, 196, 223, 0.12);
-  border-color: rgba(180, 196, 223, 0.32);
+  gap: 8px;
 }
 
 .projects-empty {
-  grid-column: 1 / -1;
-  padding: 36px 24px;
+  padding: 42px 24px;
   text-align: center;
-  background: var(--surface-win);
-  border: 1px solid rgba(180, 206, 245, 0.24);
-  color: var(--ink-secondary);
+  border: 1px solid var(--hairline-dark);
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.85rem;
+  color: var(--silver);
 }
 
 .projects-more-wrap {
   display: flex;
   justify-content: center;
-  margin-top: 28px;
+  margin-top: 34px;
 }
 
-/* ================= CONTATO: SIGNAL TRANSMISSION CLOSE ================= */
-.contact-panel {
+/* ================= SECTION 3: CONTATO — SILENT HILL 3 / PROJECT ZERO NOIR CLOSE ================= */
+.contact-section {
   position: relative;
+  padding: 112px 0;
+  background: var(--black);
+  border-top: 1px solid rgba(243, 246, 250, 0.22);
   overflow: hidden;
-  padding: 56px 36px;
-  background:
-    radial-gradient(ellipse 64% 85% at 50% 0%, rgba(31, 84, 214, 0.34), rgba(75, 36, 168, 0.22) 45%, rgba(6, 10, 24, 0.96) 80%),
-    var(--surface-win);
-  border-top: 1px solid var(--bevel-light);
-  border-left: 1px solid var(--bevel-light);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.68);
-  text-align: center;
 }
 
-.contact-watermark {
+.contact-bg-img {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 440px;
-  height: 440px;
-  opacity: 0.11;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transform: scaleX(-1);
+  opacity: 0.26;
+  filter: grayscale(0.25) contrast(1.1);
   pointer-events: none;
 }
 
-.contact-inner {
-  position: relative;
-  z-index: 2;
-  max-width: 600px;
-  margin: 0 auto;
+.contact-scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 75% 75% at 50% 50%, rgba(14, 35, 86, 0.34), rgba(0, 0, 0, 0.9) 76%);
+  pointer-events: none;
 }
 
-.contact-inner h2 {
-  font-family: 'Chakra Petch', sans-serif;
-  font-weight: 700;
-  font-size: clamp(2rem, 4.2vw, 3rem);
+.contact-box {
+  position: relative;
+  z-index: 3;
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 52px 40px;
+  border-top: 1px solid var(--hairline-strong);
+  border-bottom: 1px solid var(--hairline-strong);
+  background: rgba(5, 8, 16, 0.62);
+  backdrop-filter: blur(8px);
+}
+
+.contact-box h2 {
+  font-family: 'Michroma', sans-serif;
+  font-weight: 400;
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   text-wrap: balance;
-  color: var(--chrome-hi);
-  text-shadow: 0 2px 0 #16295c, 0 10px 24px rgba(0, 0, 0, 0.78);
+  color: #ffffff;
+  text-shadow:
+    -14px 0 28px rgba(243, 246, 250, 0.32),
+    14px 0 28px rgba(34, 88, 214, 0.48);
 }
 
-.contact-inner p {
-  margin: 14px auto 0;
-  max-width: 52ch;
-  color: var(--ink-secondary);
-  font-size: 1rem;
+.contact-box p {
+  margin: 18px auto 0;
+  max-width: 50ch;
+  font-size: 1.04rem;
+  color: var(--silver);
 }
 
 .contact-links {
-  margin-top: 32px;
+  margin-top: 34px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -1469,50 +1278,38 @@ section {
 }
 
 .contact-btn {
-  position: relative;
-  overflow: hidden;
   display: inline-flex;
   align-items: center;
-  gap: 11px;
-  padding: 13px 22px;
-  min-width: 158px;
   justify-content: center;
-  background: var(--btn-chrome-grad);
-  color: var(--chrome-hi);
-  border-top: 1px solid var(--bevel-light);
-  border-left: 1px solid var(--bevel-light);
-  border-right: 1px solid var(--bevel-dark);
-  border-bottom: 1px solid var(--bevel-dark);
-  font-family: 'Chakra Petch', sans-serif;
-  font-weight: 700;
-  font-size: 0.82rem;
-  letter-spacing: 0.12em;
+  gap: 11px;
+  min-width: 164px;
+  padding: 13px 24px;
+  background: rgba(5, 8, 16, 0.72);
+  color: var(--pearl);
+  border: 1px solid var(--hairline-strong);
+  font-family: 'Jura', sans-serif;
+  font-weight: 600;
+  font-size: 0.84rem;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
   cursor: pointer;
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.52);
-  transition: transform 0.18s var(--ease-out-expo), border-color 0.18s ease, background 0.18s ease, color 0.18s ease;
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.2s var(--ease-expo);
 }
 
 .contact-btn:hover {
-  transform: translateY(-3px);
-  background: var(--btn-ocean-grad);
-  color: #040914;
-  border-top-color: #ffffff;
-  border-left-color: #ffffff;
-  box-shadow: 0 14px 34px rgba(38, 184, 255, 0.42);
+  background: var(--pearl);
+  color: var(--black);
+  border-color: var(--pearl);
+  transform: translateY(-2px);
 }
 
-.contact-btn:active {
-  transform: translateY(1px);
-}
-
-/* ================= FOOTER: PS2 SPEC COLOPHON ================= */
+/* ================= FOOTER: PS2 BACK-COVER COLOPHON ================= */
 footer {
+  background: var(--black);
+  border-top: 1px solid rgba(255, 255, 255, 0.24);
+  padding: 26px 0;
   position: relative;
-  z-index: 2;
-  background: rgba(4, 6, 13, 0.95);
-  border-top: 1px solid rgba(196, 216, 250, 0.24);
-  padding: 24px 0;
+  z-index: 3;
 }
 
 .footer-inner {
@@ -1526,10 +1323,11 @@ footer {
 .mono-chip {
   font-family: 'JetBrains Mono', monospace;
   font-size: 0.75rem;
-  color: var(--ink-muted);
+  letter-spacing: 0.1em;
+  color: var(--ash);
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .mono-chip .link-btn {
@@ -1537,133 +1335,130 @@ footer {
   border: none;
   padding: 0;
   font: inherit;
-  color: var(--ocean-bright);
-  font-weight: 600;
+  color: var(--pearl);
   cursor: pointer;
   text-decoration: underline;
-  text-underline-offset: 3px;
+  text-underline-offset: 4px;
 }
 
 .mono-chip .link-btn:hover {
-  color: #ffffff;
+  color: var(--mint-mist);
 }
 
 .barcode {
   display: inline-flex;
   align-items: center;
   gap: 2px;
-  height: 16px;
-  opacity: 0.7;
+  height: 15px;
+  opacity: 0.72;
 }
 
 .barcode span {
   display: block;
   height: 100%;
-  background: var(--chrome-mid);
+  background: var(--pearl);
 }
 
 /* ================= RESPONSIVE ================= */
 @media (max-width: 1024px) {
-  .hero-grid {
+  .hero-layout {
     grid-template-columns: 1fr;
-    gap: 28px;
-    align-items: start;
+    gap: 36px;
   }
-  .hero-archive-wrap {
-    padding-top: 0;
-  }
-  .stage-tag {
-    display: none;
-  }
-  .disc-spec-inner {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .profile-sheet {
+  .phase-grid {
     grid-template-columns: 1fr;
+    gap: 44px;
   }
-  .projects-grid {
+  .phase-stack-col {
+    padding-left: 0;
+    padding-top: 32px;
+    border-left: none;
+    border-top: 1px solid var(--phase-rule);
+  }
+  .featured-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .directory-row {
-    grid-template-columns: 72px minmax(0, 1fr) auto;
-    gap: 10px 14px;
+  .manual-row {
+    grid-template-columns: 56px minmax(0, 1fr) auto;
+    gap: 12px;
   }
-  .dir-lang,
-  .dir-date {
+  .manual-lang,
+  .manual-date {
     display: none;
   }
-  .topbar-telemetry,
-  .brand-disc {
+  .ps2-edition,
+  .ps2-clock {
     display: none;
   }
 }
 
 @media (max-width: 700px) {
   .container,
-  .ps2-topbar-inner {
-    padding: 0 16px;
+  .ps2-banner-inner,
+  .hero-colophon-inner {
+    padding-left: 18px;
+    padding-right: 18px;
   }
-  .ps2-topbar {
+  .ps2-banner {
     height: 50px;
   }
-  .brand-wordmark {
-    font-size: 0.84rem;
-    letter-spacing: 0.16em;
+  .ps2-wordmark {
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
   }
-  .nav-links button {
-    padding: 5px 8px;
-    font-size: 0.72rem;
-    letter-spacing: 0.08em;
+  .ps2-nav {
+    gap: 14px;
   }
-  .hero {
-    padding-top: 70px;
-    padding-bottom: 36px;
+  .ps2-nav button {
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
   }
-  .hero-frame {
-    padding: 22px 16px 20px;
-    background: rgba(5, 7, 16, 0.84);
-  }
-  .disc-spec-strip {
-    padding: 14px 16px;
-  }
-  .disc-spec-inner {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px 12px;
-  }
-  .type-visor {
-    font-size: 0.82rem;
-    width: 100%;
-  }
-  .manifest-body {
-    padding: 18px 16px 20px;
-  }
-  .manifest-lead {
-    grid-template-columns: 1fr;
-  }
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
-  .directory-row {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 8px;
-    padding: 14px 14px;
-  }
-  .dir-actions {
-    justify-content: flex-start;
-  }
-  .track-btn {
-    grid-template-columns: max-content minmax(0, 1fr);
-  }
-  .track-meta {
+  .pal-box {
     display: none;
   }
-  section {
-    padding: 64px 0;
+  .hero {
+    padding-top: 50px;
   }
-  .contact-panel {
-    padding: 40px 18px;
+  .hero-stage {
+    padding: 34px 0 28px;
+  }
+  .hero-title {
+    letter-spacing: 0.08em;
+  }
+  .hero-subtitle {
+    letter-spacing: 0.2em;
+  }
+  .phase-section,
+  .noir-projects,
+  .contact-section {
+    padding: 72px 0;
+  }
+  .phase-head h2 {
+    letter-spacing: 0.16em;
+  }
+  .phase-lead-split {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+  .manual-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    padding: 16px 4px;
+  }
+  .manual-actions {
+    justify-content: flex-start;
+  }
+  .rail-item {
+    grid-template-columns: max-content minmax(0, 1fr);
+  }
+  .rail-tag {
+    display: none;
+  }
+  .contact-box {
+    padding: 36px 20px;
   }
   .contact-btn {
     width: 100%;
@@ -1672,232 +1467,176 @@ footer {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .signal-led, .type-visor .cursor { animation: none; }
+  .role-visor .cursor { animation: none; }
+  .hero-art-img { transition: none; }
 }
 </style>
 </head>
 <body>
 
-<div id="bg3d" aria-hidden="true"></div>
-<div class="crt-atmosphere" aria-hidden="true"></div>
-<div class="halftone-veil" aria-hidden="true"></div>
+<div class="film-grain" aria-hidden="true"></div>
 
-<!-- Top PlayStation-2 Style Hairline Bar -->
-<header class="ps2-topbar">
-  <div class="ps2-topbar-inner">
-    <button class="brand-btn" type="button" data-scroll="top" aria-label="Voltar ao topo">
-      <svg class="brand-star" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-        <defs>
-          <linearGradient id="brandChrome" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#ffffff"/>
-            <stop offset="48%" stop-color="#8eeaff"/>
-            <stop offset="78%" stop-color="#8b4dff"/>
-            <stop offset="100%" stop-color="#e8f1ff"/>
-          </linearGradient>
-        </defs>
-        <path d="M50 3 L60 37 L97 37 L67 57 L79 95 L50 71 L21 95 L33 57 L3 37 L40 37 Z" fill="url(#brandChrome)" stroke="#ffffff" stroke-width="2"/>
-      </svg>
-      <span class="brand-wordmark">PRK<span class="accent">-071</span></span>
-      <span class="brand-disc">DISC 01 // PAL-BR</span>
+<!-- ICONIC SOLID-BLACK PLAYSTATION 2 HEADER BANNER -->
+<header class="ps2-banner">
+  <div class="ps2-banner-inner">
+    <button class="ps2-brand" type="button" data-scroll="top" aria-label="Voltar ao topo">
+      <span class="ps2-wordmark">PRK<span class="num">071</span></span>
+      <span class="ps2-edition">PORTFOLIO EDITION</span>
     </button>
 
-    <nav class="nav-links" aria-label="Navegação principal">
+    <nav class="ps2-nav" aria-label="Navegação principal">
       <button type="button" data-scroll="#sobre">Sobre</button>
       <button type="button" data-scroll="#projetos">Projetos</button>
       <button type="button" data-scroll="#contato">Contato</button>
     </nav>
 
-    <div class="topbar-telemetry tabular" aria-live="off">
-      <span class="signal-led" aria-hidden="true"></span>
-      <span id="y2k-clock">ONLINE // 00:00:00</span>
+    <div class="ps2-region-group">
+      <span class="ps2-clock tabular" id="y2k-clock">00:00:00</span>
+      <span class="pal-box" aria-hidden="true"><span class="region">PAL</span><span class="code">BR</span></span>
     </div>
   </div>
 </header>
 
 <main>
-  <!-- FIRST VIEWPORT: PS2 DISC ARCHIVE STAGE -->
-  <section class="hero container" aria-label="Apresentação">
-    <div class="hero-frame">
-      <span class="hud-corner tl" aria-hidden="true"></span>
-      <span class="hud-corner tr" aria-hidden="true"></span>
-      <span class="hud-corner bl" aria-hidden="true"></span>
-      <span class="hud-corner br" aria-hidden="true"></span>
+  <!-- HERO: PS2 COVER-ART SPREAD -->
+  <section class="hero" aria-label="Apresentação">
+    <div class="hero-art-layer">
+      <img class="hero-art-img" id="hero-art-img" src="./assets/ps2-hero-bg.jpg" alt="" aria-hidden="true">
+    </div>
+    <div class="hero-fluted-glass" aria-hidden="true"></div>
 
-      <div class="hero-grid">
-        <div class="hero-copy">
-          <h1 class="hero-title">
-            Luiz Gabriel
-            <span class="surname">de Andrade Souza</span>
-          </h1>
-
-          <div class="type-visor" aria-label="Especialidade">
-            <span class="prompt" aria-hidden="true">&gt;_</span>
-            <span id="typed">desenvolvedor python</span><span class="cursor" aria-hidden="true"></span>
-          </div>
-
-          <p class="hero-desc">
-            Desenvolvedor focado em <strong>IA, web e automação</strong>: assistentes de IA locais, aplicações fullstack e ferramentas completas — do backend à interface.
-          </p>
-
-          <div class="cta-row">
-            <button class="btn primary" id="hero-primary-cta" type="button" data-scroll="#projetos">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-              Ver projetos
-            </button>
-            <button class="btn bevel" type="button" data-url="https://github.com/PrK071">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
-              GitHub
-            </button>
-            <button class="btn bevel" type="button" data-url="https://www.linkedin.com/in/luiz-gabriel-de-andrade-souza-0a1388302/">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.25h4.52V23H.24V8.25zM8.34 8.25h4.33v2.01h.06c.6-1.14 2.07-2.34 4.27-2.34 4.57 0 5.41 3 5.41 6.91V23h-4.52v-7.09c0-1.69-.03-3.86-2.35-3.86-2.36 0-2.72 1.84-2.72 3.74V23H8.34V8.25z"/></svg>
-              LinkedIn
-            </button>
-          </div>
-
-          <div class="hero-specs-strip" aria-label="Principais tecnologias">
-            <span class="spec-pill cyan">Python</span>
-            <span class="spec-pill cyan">FastAPI</span>
-            <span class="spec-pill cyan">React / Vite</span>
-            <span class="spec-pill">LLMs Locais</span>
-            <span class="spec-pill">WebAssembly</span>
-            <span class="spec-pill">Playwright CDP</span>
-          </div>
-        </div>
-
-        <!-- Interactive First-Viewport Spotlight Archive Window (paired with live 3D star above) -->
-        <aside class="hero-archive-wrap" aria-label="Projetos em destaque">
-          <div class="stage-tag tabular" aria-hidden="true">3D_CHROME // LIVE RENDER</div>
-
-          <div class="win98-panel">
-            <div class="win98-titlebar">
-              <span class="win98-title">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/></svg>
-                ARCHIVE.EXE — DESTAQUES GITHUB
-              </span>
-              <span class="win98-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
+    <div class="hero-stage">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-editorial">
+            <div class="doa-title-band">
+              <h1 class="hero-title">
+                Luiz Gabriel
+                <span class="hero-subtitle">de Andrade Souza</span>
+              </h1>
             </div>
 
-            <div class="archive-tracks" id="hero-spotlight-list" role="listbox" aria-label="Selecionar destaque">
-              <!-- Populated synchronously by JS with live synced featured repos -->
+            <div class="role-visor" aria-label="Especialidade">
+              <span class="prompt" aria-hidden="true">&gt;_</span>
+              <span id="typed">desenvolvedor python</span><span class="cursor" aria-hidden="true"></span>
             </div>
 
-            <div class="archive-preview" id="hero-spotlight-preview">
-              <p class="archive-preview-desc" id="hero-preview-desc">Carregando índice de destaques...</p>
-              <div class="archive-preview-bar">
-                <span class="archive-preview-status tabular" id="hero-preview-meta">PRK-071 // GITHUB SYNC</span>
-                <div class="archive-preview-actions" id="hero-preview-actions"></div>
+            <p class="hero-desc">
+              Desenvolvedor focado em <strong>IA, web e automação</strong>: assistentes de IA locais, aplicações fullstack e ferramentas completas — do backend à interface.
+            </p>
+
+            <div class="hero-actions">
+              <button class="btn primary" id="hero-primary-cta" type="button" data-scroll="#projetos">
+                Ver projetos
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+              <button class="btn hairline" type="button" data-url="https://github.com/PrK071">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+                GitHub
+              </button>
+              <button class="btn hairline" type="button" data-url="https://www.linkedin.com/in/luiz-gabriel-de-andrade-souza-0a1388302/">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.25h4.52V23H.24V8.25zM8.34 8.25h4.33v2.01h.06c.6-1.14 2.07-2.34 4.27-2.34 4.57 0 5.41 3 5.41 6.91V23h-4.52v-7.09c0-1.69-.03-3.86-2.35-3.86-2.36 0-2.72 1.84-2.72 3.74V23H8.34V8.25z"/></svg>
+                LinkedIn
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Margin: Phase Paradox Stacked Monochrome Disc Index -->
+          <aside class="hero-index-rail" aria-label="Projetos em destaque">
+            <div class="rail-head">
+              <span>DISC INDEX // DESTAQUES</span>
+              <span class="rail-dot" aria-hidden="true"></span>
+            </div>
+            <div class="rail-tracks" id="hero-spotlight-list" role="listbox" aria-label="Selecionar projeto em destaque"></div>
+            <div class="rail-preview">
+              <p class="rail-preview-desc" id="hero-preview-desc">Carregando destaques do GitHub...</p>
+              <div class="rail-preview-foot">
+                <span class="rail-preview-meta tabular" id="hero-preview-meta">PRK-071 // GITHUB</span>
+                <div class="rail-preview-actions" id="hero-preview-actions"></div>
               </div>
             </div>
-          </div>
-        </aside>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-colophon">
+      <div class="hero-colophon-inner tabular">
+        <span class="colophon-stamp"><span class="crimson-mark" aria-hidden="true"></span>PYTHON · LOCAL AI · FASTAPI · REACT · WEBASSEMBLY</span>
+        <span id="hero-repo-counter">GITHUB LIVE SYNC</span>
       </div>
     </div>
   </section>
 
-  <!-- STATIC PS2 HARDWARE SPEC STRIP -->
-  <div class="disc-spec-strip" aria-label="Competências principais">
-    <div class="disc-spec-inner">
-      <span><svg class="spec-mark" viewBox="0 0 12 12" fill="#26b8ff" aria-hidden="true"><polygon points="6,1 11,6 6,11 1,6"/></svg>PYTHON</span>
-      <span><svg class="spec-mark" viewBox="0 0 12 12" fill="#c9a8ff" aria-hidden="true"><path d="M6 0L7.5 4.5L12 6L7.5 7.5L6 12L4.5 7.5L0 6L4.5 4.5Z"/></svg>LOCAL AI &amp; LLMS</span>
-      <span><svg class="spec-mark" viewBox="0 0 12 12" fill="#26b8ff" aria-hidden="true"><polygon points="6,1 11,6 6,11 1,6"/></svg>FASTAPI</span>
-      <span><svg class="spec-mark" viewBox="0 0 12 12" fill="#c9a8ff" aria-hidden="true"><path d="M6 0L7.5 4.5L12 6L7.5 7.5L6 12L4.5 7.5L0 6L4.5 4.5Z"/></svg>REACT // VITE</span>
-      <span><svg class="spec-mark" viewBox="0 0 12 12" fill="#26b8ff" aria-hidden="true"><polygon points="6,1 11,6 6,11 1,6"/></svg>WEBASSEMBLY</span>
-      <span><svg class="spec-mark" viewBox="0 0 12 12" fill="#c9a8ff" aria-hidden="true"><path d="M6 0L7.5 4.5L12 6L7.5 7.5L6 12L4.5 7.5L0 6L4.5 4.5Z"/></svg>PLAYWRIGHT &amp; CDP</span>
-    </div>
-  </div>
-
-  <!-- SOBRE: TECHNICAL SPEC SHEET + TRANSLUCENT ACRYLIC STACK PLATE -->
-  <section id="sobre">
+  <!-- SECTION 1: SOBRE MIM — PHASE PARADOX CLINICAL WHITE & GLACIAL MINT SPREAD -->
+  <section id="sobre" class="phase-section">
+    <img class="phase-bg-img" src="./assets/ps2-phase-mist.jpg" alt="" aria-hidden="true">
     <div class="container">
-      <div class="section-header">
+      <div class="phase-head">
         <h2>Sobre mim</h2>
-        <div class="section-status tabular">
-          <span>PROFILE.SYS // FULLSTACK &amp; AI</span>
-          <span class="dot-c" aria-hidden="true"></span>
-          <span>REV.2026</span>
+        <div class="phase-meta tabular">
+          <span>PROFILE // FULLSTACK &amp; AI</span>
+          <span>·</span>
+          <span>REV. 2026</span>
         </div>
       </div>
 
-      <div class="profile-sheet">
-        <div class="win98-panel">
-          <div class="win98-titlebar">
-            <span class="win98-title">BIO_MANIFEST.DAT — LUIZ GABRIEL</span>
-            <span class="win98-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
+      <div class="phase-grid">
+        <div class="phase-bio-col">
+          <div class="phase-lead-split">
+            <div class="phase-block">
+              <h3>Quem sou eu</h3>
+              <p>Desenvolvedor focado em criar software completo e funcional. Do backend à interface, trabalho com IA, web e automação — sempre com código aberto, documentado e testável.</p>
+            </div>
+
+            <div class="phase-block phase-status-note">
+              <h3><span class="crimson-mark" aria-hidden="true"></span>Status</h3>
+              <p>Sempre com um projeto pessoal em andamento no GitHub. Aberto a oportunidades de estágio e colaborações em projetos de IA e web.</p>
+            </div>
           </div>
-          <div class="manifest-body">
-            <div class="manifest-lead">
-              <div class="manifest-block">
-                <h3>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="9" ry="3.8"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
-                  Quem sou eu
-                </h3>
-                <p>Desenvolvedor focado em criar software completo e funcional. Do backend à interface, trabalho com IA, web e automação — sempre com código aberto, documentado e testável.</p>
-              </div>
 
-              <div class="manifest-block status-callout">
-                <h3>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/></svg>
-                  Status
-                </h3>
-                <p>Sempre com um projeto pessoal em andamento no GitHub. Aberto a oportunidades de estágio e colaborações em projetos de IA e web.</p>
-              </div>
-            </div>
-
-            <div>
-              <div class="focus-log-title">
-                <h3>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
-                  Foco técnico
-                </h3>
-                <span class="tabular">SPECS.LOG // 04 ENTRIES</span>
-              </div>
-              <ul class="focus-list">
-                <li><span class="focus-code tabular">[01]</span><span>Aplicações completas: frontend, backend e IA integrados</span></li>
-                <li><span class="focus-code tabular">[02]</span><span>Execução local de LLMs e modelos de voz (Qwen3.5, Whisper, Piper)</span></li>
-                <li><span class="focus-code tabular">[03]</span><span>Integrações com APIs externas e OAuth2</span></li>
-                <li><span class="focus-code tabular">[04]</span><span>Open source: projetos públicos e documentados no GitHub</span></li>
-              </ul>
-            </div>
+          <div class="phase-focus">
+            <h3>Foco técnico</h3>
+            <ul class="phase-list">
+              <li><span class="phase-idx tabular">01</span><span>Aplicações completas: frontend, backend e IA integrados</span></li>
+              <li><span class="phase-idx tabular">02</span><span>Execução local de LLMs e modelos de voz (Qwen3.5, Whisper, Piper)</span></li>
+              <li><span class="phase-idx tabular">03</span><span>Integrações com APIs externas e OAuth2</span></li>
+              <li><span class="phase-idx tabular">04</span><span>Open source: projetos públicos e documentados no GitHub</span></li>
+            </ul>
           </div>
         </div>
 
-        <aside class="acrylic-plate" aria-label="Stack e habilidades">
-          <div class="win98-titlebar muted">
-            <span class="win98-title">STACK_SHELL.CFG</span>
-            <span class="win98-controls" aria-hidden="true"><span>_</span><span>□</span><span>×</span></span>
+        <aside class="phase-stack-col" aria-label="Stack e habilidades">
+          <h3>Stack &amp; habilidades</h3>
+
+          <div>
+            <div class="stack-group-label">Core &amp; Web</div>
+            <div class="phase-tags">
+              <span class="phase-tag core">Python</span>
+              <span class="phase-tag core">FastAPI</span>
+              <span class="phase-tag core">React / Vite</span>
+              <span class="phase-tag">JavaScript</span>
+              <span class="phase-tag">WebAssembly</span>
+            </div>
           </div>
-          <div class="acrylic-inner">
-            <h3>Stack &amp; habilidades</h3>
 
-            <div class="skill-group">
-              <div class="skill-group-label">Core &amp; Web</div>
-              <div class="skills-wrap">
-                <span class="skill hl">Python</span>
-                <span class="skill hl">FastAPI</span>
-                <span class="skill hl">React / Vite</span>
-                <span class="skill">JavaScript</span>
-                <span class="skill">WebAssembly</span>
-              </div>
+          <div>
+            <div class="stack-group-label">IA Local &amp; Voz</div>
+            <div class="phase-tags">
+              <span class="phase-tag">LLMs / IA local</span>
+              <span class="phase-tag">STT · Whisper</span>
+              <span class="phase-tag">TTS · Piper</span>
             </div>
+          </div>
 
-            <div class="skill-group">
-              <div class="skill-group-label">IA Local &amp; Voz</div>
-              <div class="skills-wrap">
-                <span class="skill">LLMs / IA local</span>
-                <span class="skill">STT · Whisper</span>
-                <span class="skill">TTS · Piper</span>
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <div class="skill-group-label">Automação &amp; Infra</div>
-              <div class="skills-wrap">
-                <span class="skill">Playwright</span>
-                <span class="skill">Chromium CDP</span>
-                <span class="skill">OAuth2</span>
-                <span class="skill">Scraping</span>
-                <span class="skill">Git</span>
-              </div>
+          <div>
+            <div class="stack-group-label">Automação &amp; Infra</div>
+            <div class="phase-tags">
+              <span class="phase-tag">Playwright</span>
+              <span class="phase-tag">Chromium CDP</span>
+              <span class="phase-tag">OAuth2</span>
+              <span class="phase-tag">Scraping</span>
+              <span class="phase-tag">Git</span>
             </div>
           </div>
         </aside>
@@ -1905,19 +1644,20 @@ footer {
     </div>
   </section>
 
-  <!-- PROJETOS: LIVE GITHUB DISC ARCHIVE -->
-  <section id="projetos">
+  <!-- SECTION 2: PROJETOS — DOA2 / SILENT HILL 3 NOIR ARCHIVE -->
+  <section id="projetos" class="noir-projects">
     <div class="container">
-      <div class="section-header">
+      <div class="noir-head">
         <h2>Projetos</h2>
-        <div class="section-status tabular" id="sync-status-meta">
+        <div class="noir-status tabular" id="sync-status-meta">
+          <span class="crimson-mark" aria-hidden="true"></span>
           <span id="repo-count-label">SINCRONIZANDO GITHUB...</span>
-          <span class="dot-c" aria-hidden="true"></span>
+          <span>/</span>
           <span id="sync-source-label">AUTO-SYNC</span>
         </div>
       </div>
 
-      <div class="projects-toolbar">
+      <div class="noir-toolbar">
         <div class="filter-tabs" role="tablist" aria-label="Filtrar projetos">
           <button class="filter-pill active" data-filter="all" type="button" role="tab" aria-selected="true">Todos</button>
           <button class="filter-pill" data-filter="featured" type="button" role="tab" aria-selected="false">Destaques</button>
@@ -1925,7 +1665,7 @@ footer {
         </div>
 
         <button class="sync-btn" id="force-sync-btn" type="button" aria-label="Atualizar repositórios do GitHub">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
           <span id="sync-btn-text">GITHUB LIVE SYNC</span>
         </button>
       </div>
@@ -1933,51 +1673,39 @@ footer {
       <div class="projects-stack" id="projects-grid"></div>
 
       <div class="projects-more-wrap" id="projects-more-wrap" style="display:none;">
-        <button class="btn bevel" id="toggle-more-btn" type="button">Ver todos os repositórios</button>
+        <button class="btn hairline" id="toggle-more-btn" type="button">Ver todos os repositórios</button>
       </div>
     </div>
   </section>
 
-  <!-- CONTATO: SIGNAL TRANSMISSION CLOSE -->
-  <section id="contato">
+  <!-- SECTION 3: CONTATO — SILENT HILL 3 / PROJECT ZERO NOIR CLOSE -->
+  <section id="contato" class="contact-section">
+    <img class="contact-bg-img" src="./assets/ps2-hero-bg.jpg" alt="" aria-hidden="true">
+    <div class="contact-scrim" aria-hidden="true"></div>
     <div class="container">
-      <div class="contact-panel">
-        <span class="hud-corner tl" aria-hidden="true"></span>
-        <span class="hud-corner tr" aria-hidden="true"></span>
-        <span class="hud-corner bl" aria-hidden="true"></span>
-        <span class="hud-corner br" aria-hidden="true"></span>
-
-        <svg class="contact-watermark" viewBox="0 0 400 400" fill="none" stroke="#8eeaff" stroke-width="1.2" aria-hidden="true">
-          <circle cx="200" cy="200" r="145"/>
-          <ellipse cx="200" cy="200" rx="185" ry="62" transform="rotate(-24 200 200)"/>
-          <ellipse cx="200" cy="200" rx="185" ry="62" transform="rotate(24 200 200)"/>
-          <path d="M200 32 L228 148 L348 148 L250 218 L286 336 L200 264 L114 336 L150 218 L52 148 L172 148 Z" stroke="#c9a8ff"/>
-        </svg>
-
-        <div class="contact-inner">
-          <h2>Bora trocar uma ideia?</h2>
-          <p>Aberto a estágio, projetos novos e colaborações. Me chama em qualquer uma dessas redes:</p>
-          <div class="contact-links">
-            <button class="contact-btn" type="button" data-url="https://github.com/PrK071" aria-label="GitHub">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
-              GitHub
-            </button>
-            <button class="contact-btn" type="button" data-url="https://www.linkedin.com/in/luiz-gabriel-de-andrade-souza-0a1388302/" aria-label="LinkedIn">
-              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.25h4.52V23H.24V8.25zM8.34 8.25h4.33v2.01h.06c.6-1.14 2.07-2.34 4.27-2.34 4.57 0 5.41 3 5.41 6.91V23h-4.52v-7.09c0-1.69-.03-3.86-2.35-3.86-2.36 0-2.72 1.84-2.72 3.74V23H8.34V8.25z"/></svg>
-              LinkedIn
-            </button>
-            <button class="contact-btn" type="button" data-email="lg1286547@gmail.com" aria-label="Email">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="2" y="4" width="20" height="16"/><path d="m22 7-10 6L2 7"/></svg>
-              Email
-            </button>
-          </div>
+      <div class="contact-box">
+        <h2>Bora trocar uma ideia?</h2>
+        <p>Aberto a estágio, projetos novos e colaborações. Me chama em qualquer uma dessas redes:</p>
+        <div class="contact-links">
+          <button class="contact-btn" type="button" data-url="https://github.com/PrK071" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
+            GitHub
+          </button>
+          <button class="contact-btn" type="button" data-url="https://www.linkedin.com/in/luiz-gabriel-de-andrade-souza-0a1388302/" aria-label="LinkedIn">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.25h4.52V23H.24V8.25zM8.34 8.25h4.33v2.01h.06c.6-1.14 2.07-2.34 4.27-2.34 4.57 0 5.41 3 5.41 6.91V23h-4.52v-7.09c0-1.69-.03-3.86-2.35-3.86-2.36 0-2.72 1.84-2.72 3.74V23H8.34V8.25z"/></svg>
+            LinkedIn
+          </button>
+          <button class="contact-btn" type="button" data-email="lg1286547@gmail.com" aria-label="Email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16"/><path d="m22 7-10 6L2 7"/></svg>
+            Email
+          </button>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<!-- FOOTER -->
+<!-- FOOTER: PS2 BACK-COVER COLOPHON -->
 <footer>
   <div class="container footer-inner">
     <span class="mono-chip">
@@ -1987,301 +1715,27 @@ footer {
         <span style="width:1px"></span><span style="width:2px"></span><span style="width:1px"></span>
         <span style="width:3px"></span><span style="width:2px"></span>
       </span>
-      LUIZ GABRIEL // PRK-071 DISC ARCHIVE
+      LUIZ GABRIEL // PRK-071
     </span>
-    <span class="mono-chip tabular">© 2026 · <button class="link-btn" type="button" data-url="https://github.com/PrK071">PrK071</button> · ALL SYSTEMS NOMINAL</span>
+    <span class="mono-chip tabular">
+      <span class="crimson-mark" aria-hidden="true"></span>
+      © 2026 · <button class="link-btn" type="button" data-url="https://github.com/PrK071">PrK071</button> · PAL-BR
+    </span>
   </div>
 </footer>
 
-<script type="importmap">
-{
-  "imports": {
-    "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
-    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
-  }
-}
-</script>
-<script type="module">
-import * as THREE from 'three';
-import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
-import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
-import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
-import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
-
-const container = document.getElementById('bg3d');
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.toneMappingExposure = 1.15;
-container.appendChild(renderer.domElement);
-
-const scene = new THREE.Scene();
-scene.fog = new THREE.FogExp2(0x05060b, 0.052);
-
-const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
-camera.position.set(0, 0.35, 8.6);
-
-/* Procedural Obsidian-Cobalt-Cyan-Violet Studio EnvMap for Liquid Chrome */
-function createStudioEnvMap() {
-  const cnv = document.createElement('canvas');
-  cnv.width = 512;
-  cnv.height = 256;
-  const ctx = cnv.getContext('2d');
-
-  const g = ctx.createLinearGradient(0, 0, 0, 256);
-  g.addColorStop(0.0, '#050814');
-  g.addColorStop(0.26, '#142f7a');
-  g.addColorStop(0.45, '#d6f2ff');
-  g.addColorStop(0.50, '#ffffff');
-  g.addColorStop(0.56, '#26b8ff');
-  g.addColorStop(0.72, '#4c229e');
-  g.addColorStop(0.86, '#8b4dff');
-  g.addColorStop(1.0, '#05060b');
-  ctx.fillStyle = g;
-  ctx.fillRect(0, 0, 512, 256);
-
-  const strips = [
-    { x: 36, y: 20, w: 140, h: 28, col: 'rgba(255,255,255,0.95)' },
-    { x: 250, y: 18, w: 185, h: 22, col: 'rgba(142,234,255,0.92)' },
-    { x: 80, y: 148, w: 150, h: 22, col: 'rgba(38,184,255,0.82)' },
-    { x: 300, y: 162, w: 165, h: 24, col: 'rgba(182,126,255,0.78)' },
-    { x: 170, y: 92, w: 230, h: 14, col: 'rgba(255,255,255,0.88)' }
-  ];
-  strips.forEach((s) => {
-    ctx.fillStyle = s.col;
-    ctx.fillRect(s.x, s.y, s.w, s.h);
-  });
-
-  const tex = new THREE.CanvasTexture(cnv);
-  tex.mapping = THREE.EquirectangularReflectionMapping;
-  tex.colorSpace = THREE.SRGBColorSpace;
-  const pmrem = new THREE.PMREMGenerator(renderer);
-  const env = pmrem.fromEquirectangular(tex).texture;
-  tex.dispose();
-  pmrem.dispose();
-  return env;
-}
-
-scene.environment = createStudioEnvMap();
-
-/* Materials: Liquid Chrome + Translucent Ocean-Blue & Atomic-Purple Acrylic */
-const chromeMat = new THREE.MeshPhysicalMaterial({
-  color: 0xeaf2ff,
-  metalness: 1.0,
-  roughness: 0.06,
-  clearcoat: 1.0,
-  clearcoatRoughness: 0.05,
-  iridescence: 0.55,
-  iridescenceIOR: 1.38,
-  envMapIntensity: 1.85
-});
-
-const oceanAcrylicMat = new THREE.MeshPhysicalMaterial({
-  color: 0x26b8ff,
-  metalness: 0.12,
-  roughness: 0.14,
-  transparent: true,
-  opacity: 0.38,
-  clearcoat: 1.0,
-  emissive: 0x0b3a78,
-  emissiveIntensity: 0.45,
-  envMapIntensity: 1.5
-});
-
-const atomicPurpleMat = new THREE.MeshPhysicalMaterial({
-  color: 0x8b4dff,
-  metalness: 0.14,
-  roughness: 0.16,
-  transparent: true,
-  opacity: 0.36,
-  clearcoat: 1.0,
-  emissive: 0x2c116b,
-  emissiveIntensity: 0.5,
-  envMapIntensity: 1.45
-});
-
-const wireCyanMat = new THREE.LineBasicMaterial({
-  color: 0x6ce3ff,
-  transparent: true,
-  opacity: 0.34
-});
-
-const wireVioletMat = new THREE.LineBasicMaterial({
-  color: 0xb78cff,
-  transparent: true,
-  opacity: 0.32
-});
-
-/* Extruded Sharp 5-Point Y2K Chrome Star */
-function createFivePointStar(scale, depth) {
-  const shape = new THREE.Shape();
-  const outer = 1.0;
-  const inner = 0.36;
-  for (let i = 0; i < 10; i++) {
-    const r = i % 2 === 0 ? outer : inner;
-    const angle = (i / 10) * Math.PI * 2 - Math.PI / 2;
-    const x = Math.cos(angle) * r;
-    const y = Math.sin(angle) * r;
-    if (i === 0) shape.moveTo(x, y);
-    else shape.lineTo(x, y);
-  }
-  shape.closePath();
-  const geo = new THREE.ExtrudeGeometry(shape, {
-    depth: depth || 0.18,
-    bevelEnabled: true,
-    bevelThickness: 0.09,
-    bevelSize: 0.06,
-    bevelSegments: 3
-  });
-  geo.center();
-  const mesh = new THREE.Mesh(geo, chromeMat);
-  mesh.scale.setScalar(scale);
-  return mesh;
-}
-
-const rig = new THREE.Group();
-scene.add(rig);
-
-/* 1. Sculptural Liquid Chrome 5-Point Star Core */
-const mainStar = createFivePointStar(1.38, 0.24);
-rig.add(mainStar);
-
-/* 2. Dual Tilted Metallic Orbital Rings */
-const ringOuter = new THREE.Mesh(new THREE.TorusGeometry(2.42, 0.036, 20, 140), chromeMat);
-ringOuter.rotation.set(1.14, 0.32, 0.2);
-rig.add(ringOuter);
-
-const ringInner = new THREE.Mesh(new THREE.TorusGeometry(2.82, 0.022, 16, 140), oceanAcrylicMat);
-ringInner.rotation.set(-0.88, 0.52, -0.35);
-rig.add(ringInner);
-
-/* 3. Floating Translucent PS2 Crystal Monoliths (Ocean Blue & Atomic Purple) */
-const monoliths = [];
-const monoSpecs = [
-  { pos: [-2.65, 1.15, -1.2], size: [0.46, 2.35, 0.46], mat: oceanAcrylicMat, wire: wireCyanMat, speed: 0.55 },
-  { pos: [2.75, -0.55, -0.8], size: [0.52, 2.65, 0.52], mat: atomicPurpleMat, wire: wireVioletMat, speed: -0.48 },
-  { pos: [2.1, 1.95, -2.0], size: [0.36, 1.65, 0.36], mat: oceanAcrylicMat, wire: wireCyanMat, speed: 0.7 },
-  { pos: [-2.2, -1.75, -1.6], size: [0.42, 1.85, 0.42], mat: atomicPurpleMat, wire: wireVioletMat, speed: -0.62 }
-];
-monoSpecs.forEach((m, idx) => {
-  const grp = new THREE.Group();
-  const boxGeo = new THREE.BoxGeometry(m.size[0], m.size[1], m.size[2]);
-  grp.add(new THREE.Mesh(boxGeo, m.mat));
-  grp.add(new THREE.LineSegments(new THREE.EdgesGeometry(boxGeo), m.wire));
-  grp.position.set(m.pos[0], m.pos[1], m.pos[2]);
-  grp.rotation.set(0.22 * (idx % 2 ? 1 : -1), idx * 0.7, 0.14);
-  grp.userData = { baseY: m.pos[1], speed: m.speed, phase: idx * 1.5 };
-  rig.add(grp);
-  monoliths.push(grp);
-});
-
-/* 4. Atomic-Purple & Ocean-Cyan Perspective Horizon Grid */
-const gridPlane = new THREE.GridHelper(52, 46, 0x26b8ff, 0x6b32d6);
-gridPlane.position.set(0, -3.15, -6);
-gridPlane.material.transparent = true;
-gridPlane.material.opacity = 0.28;
-scene.add(gridPlane);
-
-/* 5. Atmospheric Cobalt/Silver Phosphor Dust */
-const COUNT = 220;
-const pGeo = new THREE.BufferGeometry();
-const pPos = new Float32Array(COUNT * 3);
-for (let i = 0; i < COUNT; i++) {
-  pPos[i * 3] = (Math.random() - 0.5) * 19;
-  pPos[i * 3 + 1] = (Math.random() - 0.5) * 11;
-  pPos[i * 3 + 2] = (Math.random() - 0.5) * 10 - 2;
-}
-pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
-const particles = new THREE.Points(
-  pGeo,
-  new THREE.PointsMaterial({
-    color: 0x9bdcff,
-    size: 0.04,
-    transparent: true,
-    opacity: 0.58,
-    blending: THREE.AdditiveBlending
-  })
-);
-scene.add(particles);
-
-/* Studio Lights */
-scene.add(new THREE.AmbientLight(0x7aa4f0, 0.65));
-const keyLight = new THREE.DirectionalLight(0xffffff, 2.2);
-keyLight.position.set(5, 6, 6);
-scene.add(keyLight);
-
-const oceanRim = new THREE.PointLight(0x26b8ff, 12, 24, 1.5);
-oceanRim.position.set(-4, 2.5, 4);
-scene.add(oceanRim);
-
-const violetRim = new THREE.PointLight(0x8b4dff, 13, 24, 1.5);
-violetRim.position.set(4.5, -2.5, 3.5);
-scene.add(violetRim);
-
-/* Bloom Composer */
-const composer = new EffectComposer(renderer);
-composer.addPass(new RenderPass(scene, camera));
-const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.30, 0.45, 0.80);
-composer.addPass(bloom);
-composer.addPass(new OutputPass());
-
-function layout() {
-  const w = window.innerWidth;
-  const h = window.innerHeight;
-  const narrow = w < 1024;
-  camera.aspect = w / h;
-  camera.fov = narrow ? 50 : 42;
-  camera.updateProjectionMatrix();
-  rig.position.set(narrow ? 0 : 2.15, narrow ? 0.55 : 1.48, narrow ? -1.8 : 0.15);
-  rig.scale.setScalar(narrow ? 0.68 : 0.72);
-  renderer.setSize(w, h);
-  composer.setSize(w, h);
-  bloom.setSize(w, h);
-}
-window.addEventListener('resize', layout);
-layout();
-
-let mouseX = 0;
-let mouseY = 0;
-window.addEventListener('mousemove', (e) => {
-  mouseX = (e.clientX / window.innerWidth - 0.5) * 2;
-  mouseY = (e.clientY / window.innerHeight - 0.5) * 2;
-});
-
-const clock = new THREE.Clock();
-
-function animate() {
-  requestAnimationFrame(animate);
-  const t = reduceMotion ? 0 : clock.getElapsedTime();
-
-  const scrollRatio = Math.min(1, (window.scrollY || 0) / 1000);
-  container.style.opacity = String(Math.max(0.28, 1 - scrollRatio * 0.72));
-
-  mainStar.rotation.y = t * 0.42 + mouseX * 0.45;
-  mainStar.rotation.x = Math.sin(t * 0.35) * 0.16 + mouseY * 0.25;
-  ringOuter.rotation.z = t * 0.24;
-  ringInner.rotation.z = -t * 0.18;
-
-  monoliths.forEach((m) => {
-    m.rotation.y += reduceMotion ? 0 : m.userData.speed * 0.004;
-    m.position.y = m.userData.baseY + Math.sin(t * 0.9 + m.userData.phase) * 0.16;
-  });
-
-  gridPlane.position.z = -6 + ((t * 0.72) % 1.13);
-  particles.rotation.y = t * 0.025;
-
-  camera.position.x += (mouseX * 0.34 - camera.position.x) * 0.04;
-  camera.position.y += (0.35 - mouseY * 0.22 - camera.position.y) * 0.04;
-  camera.lookAt(0, 0, 0);
-
-  composer.render();
-}
-animate();
-</script>
-
 <script>
+// Subtle parallax drift on hero cover art (respects prefers-reduced-motion)
+(function () {
+  var img = document.getElementById('hero-art-img');
+  if (!img || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  window.addEventListener('mousemove', function (e) {
+    var nx = (e.clientX / window.innerWidth - 0.5) * -14;
+    var ny = (e.clientY / window.innerHeight - 0.5) * -10;
+    img.style.transform = 'scale(1.05) translate3d(' + nx.toFixed(1) + 'px,' + ny.toFixed(1) + 'px,0)';
+  }, { passive: true });
+})();
+
 // Typing Visor (preserving Luiz's exact phrases)
 (function () {
   var words = [
@@ -2316,7 +1770,7 @@ animate();
   setTimeout(tick, 1800);
 })();
 
-// Live Console Clock in Top Bar
+// Live Topbar Clock
 (function () {
   var clockEl = document.getElementById('y2k-clock');
   if (!clockEl) return;
@@ -2325,20 +1779,20 @@ animate();
     var hh = String(now.getHours()).padStart(2, '0');
     var mm = String(now.getMinutes()).padStart(2, '0');
     var ss = String(now.getSeconds()).padStart(2, '0');
-    clockEl.textContent = 'ONLINE // ' + hh + ':' + mm + ':' + ss;
+    clockEl.textContent = hh + ':' + mm + ':' + ss;
   }
   updateClock();
   setInterval(updateClock, 1000);
 })();
 
-// Auto-Sync GitHub Projects Engine + First-Viewport Spotlight Selector
+// Auto-Sync GitHub Projects Engine + First-Viewport Disc Index Rail
 (function () {
   var CONFIG = {
     username: 'PrK071',
     ignoredRepos: ['PrK071', 'PrK071.github.io'],
     hideForks: true,
     initialVisible: 6,
-    cacheKey: 'prk071_repos_cache_v2',
+    cacheKey: 'prk071_repos_cache_v3',
     cacheTtlMs: 5 * 60 * 1000
   };
 
@@ -2347,31 +1801,28 @@ animate();
       featured: true,
       order: 1,
       ext: 'AI',
-      color: '#8eeaff',
       sub: 'assistente de IA local',
       desc: 'Assistente Windows que roda Qwen3.5-4B na GPU local: voz em pt-BR (STT faster-whisper + TTS Piper/Microsoft Daniel), pesquisa web com fontes citadas, Codex integrado e interface HUD web + desktop. Projeto feito em dupla.',
       tags: ['Python', 'Qwen3.5', 'Whisper STT', 'Piper TTS', 'Interface Web'],
-      icon: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square" stroke-linejoin="miter"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="9" stroke-dasharray="4 3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>'
+      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="9" stroke-dasharray="4 3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>'
     },
     Kari: {
       featured: true,
       order: 2,
       ext: 'APP',
-      color: '#c9a8ff',
       sub: 'leitor de mangás fullstack',
       desc: 'Catálogo e leitor de mangás/manhwas/HQs/web novels com FastAPI + React. Agrega 8+ fontes, plugins de importação (CBZ, EPUB, PDF), OAuth2 (Google, Discord, AniList, MAL) e scraping avançado com Playwright/CDP para sites protegidos.',
       tags: ['FastAPI', 'React', 'Playwright', 'OAuth2', 'Scraping'],
-      icon: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square" stroke-linejoin="miter"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="16" y2="7"/><line x1="9" y1="11" x2="14" y2="11"/></svg>'
+      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="16" y2="7"/><line x1="9" y1="11" x2="14" y2="11"/></svg>'
     },
     Ichthus: {
       featured: true,
       order: 3,
       ext: 'WAV',
-      color: '#67d4ff',
       sub: 'reconhecedor de músicas',
       desc: 'Shazam open source gratuito: app desktop em Python (ShazamIO) e extensão de navegador que identifica músicas 100% no browser usando WebAssembly — sem precisar do app rodando.',
       tags: ['Python', 'ShazamIO', 'WebAssembly', 'Extensão Chrome', 'GUI Desktop'],
-      icon: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square" stroke-linejoin="miter"><path d="M2 12h3l2.5-6 4 12 3-8 2.5 4H22"/></svg>'
+      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h3l2.5-6 4 12 3-8 2.5 4H22"/></svg>'
     }
   };
 
@@ -2381,22 +1832,11 @@ animate();
     { name: 'Ichthus', html_url: 'https://github.com/PrK071/Ichthus', homepage: null, language: 'Python', stargazers_count: 0, fork: false, topics: [], pushed_at: '2026-06-11T03:13:28Z', description: null }
   ];
 
-  var LANG_STYLES = {
-    Python:     { ext: 'PY',  color: '#8eeaff', icon: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>' },
-    JavaScript: { ext: 'JS',  color: '#c9a8ff', icon: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>' },
-    TypeScript: { ext: 'TS',  color: '#5ccaff', icon: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"><rect x="3" y="3" width="18" height="18"/><path d="M8 9h8M12 9v8"/></svg>' },
-    'C#':       { ext: 'CS',  color: '#b78cff', icon: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>' },
-    HTML:       { ext: 'WEB', color: '#9edbff', icon: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="9" ry="3.8"/><line x1="12" y1="3" x2="12" y2="21"/></svg>' }
-  };
-
-  var DEFAULT_STYLE = {
-    ext: 'GIT',
-    color: '#b4c4df',
-    icon: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="square"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>'
-  };
+  var DEFAULT_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>';
 
   var grid = document.getElementById('projects-grid');
   var countLabel = document.getElementById('repo-count-label');
+  var heroRepoCounter = document.getElementById('hero-repo-counter');
   var sourceLabel = document.getElementById('sync-source-label');
   var moreWrap = document.getElementById('projects-more-wrap');
   var moreBtn = document.getElementById('toggle-more-btn');
@@ -2448,7 +1888,6 @@ animate();
       return true;
     }).map(function (r) {
       var meta = FEATURED_META[r.name] || null;
-      var style = meta || LANG_STYLES[r.language] || DEFAULT_STYLE;
       var demo = safeUrl(r.homepage);
       var topics = Array.isArray(r.topics) ? r.topics : [];
       var isFeatured = !!(meta && meta.featured) || topics.indexOf('featured') !== -1 || topics.indexOf('portfolio') !== -1;
@@ -2476,9 +1915,8 @@ animate();
         pushedAt: r.pushed_at || r.updated_at || '',
         featured: isFeatured,
         order: meta ? meta.order : 99,
-        ext: style.ext || 'GIT',
-        color: style.color || '#8eeaff',
-        icon: style.icon || DEFAULT_STYLE.icon,
+        ext: (meta && meta.ext) || (r.language ? r.language.slice(0, 3).toUpperCase() : 'GIT'),
+        icon: (meta && meta.icon) || DEFAULT_ICON,
         sub: sub,
         desc: desc,
         tags: tags
@@ -2502,13 +1940,13 @@ animate();
 
     spotlightList.innerHTML = featured.map(function (repo, idx) {
       var isSel = idx === selectedSpotlightIndex;
-      var trk = 'TRK ' + String(idx + 1).padStart(2, '0');
-      var badge = repo.demo ? 'DEMO ↗' : (repo.stars > 0 ? ('★ ' + repo.stars + ' · ' + repo.ext) : repo.ext);
+      var num = String(idx + 1).padStart(2, '0');
+      var badge = repo.demo ? 'DEMO' : (repo.stars > 0 ? ('★ ' + repo.stars) : repo.ext);
       return (
-        '<button type="button" class="track-btn' + (isSel ? ' active' : '') + '" role="option" aria-selected="' + (isSel ? 'true' : 'false') + '" data-spotlight-idx="' + idx + '">' +
-          '<span class="track-num tabular">' + trk + '</span>' +
-          '<span><span class="track-name">' + esc(repo.name) + '</span><span class="track-sub">' + esc(repo.sub) + '</span></span>' +
-          '<span class="track-meta tabular">' + esc(badge) + '</span>' +
+        '<button type="button" class="rail-item' + (isSel ? ' active' : '') + '" role="option" aria-selected="' + (isSel ? 'true' : 'false') + '" data-spotlight-idx="' + idx + '">' +
+          '<span class="rail-num tabular">' + num + '</span>' +
+          '<span><span class="rail-name">' + esc(repo.name) + '</span><span class="rail-sub">' + esc(repo.sub) + '</span></span>' +
+          '<span class="rail-tag tabular">' + esc(badge) + '</span>' +
         '</button>'
       );
     }).join('');
@@ -2516,10 +1954,10 @@ animate();
     var activeRepo = featured[selectedSpotlightIndex];
     if (activeRepo && previewDesc && previewMeta && previewActions) {
       previewDesc.textContent = activeRepo.desc;
-      previewMeta.textContent = (activeRepo.stars > 0 ? ('★ ' + activeRepo.stars + ' · ') : '') + 'UPD ' + formatDate(activeRepo.pushedAt) + ' · ' + activeRepo.ext;
+      previewMeta.textContent = (activeRepo.stars > 0 ? ('★ ' + activeRepo.stars + ' · ') : '') + 'UPD ' + formatDate(activeRepo.pushedAt);
       previewActions.innerHTML =
-        (activeRepo.demo ? '<button class="mini-action demo" type="button" data-url="' + esc(activeRepo.demo) + '">DEMO ↗</button>' : '') +
-        '<button class="mini-action" type="button" data-url="' + esc(activeRepo.url) + '">REPO ↗</button>';
+        (activeRepo.demo ? '<button class="mini-btn live" type="button" data-url="' + esc(activeRepo.demo) + '">DEMO ↗</button>' : '') +
+        '<button class="mini-btn" type="button" data-url="' + esc(activeRepo.url) + '">REPO ↗</button>';
     }
 
     spotlightList.querySelectorAll('[data-spotlight-idx]').forEach(function (btn) {
@@ -2530,65 +1968,62 @@ animate();
     });
   }
 
-  function renderCardHtml(repo, modNum) {
-    var cleanBase = repo.name.toUpperCase().replace(/[^A-Z0-9_-]/g, '').replace(/^[-_]+|[-_]+$/g, '');
-    var codeName = (cleanBase || 'REPO') + '.' + repo.ext;
+  function renderPlateHtml(repo, num) {
     var tagsHtml = repo.tags.slice(0, 5).map(function (t, ti) {
-      var cls = ti < 2 ? 'tag' : ti < 4 ? 'tag v' : 'tag s';
-      return '<span class="' + cls + '">' + esc(t) + '</span>';
+      return '<span class="disc-tag' + (ti < 2 ? ' accent' : '') + '">' + esc(t) + '</span>';
     }).join('');
 
     var demoBtn = repo.demo
-      ? '<button class="demo-btn" type="button" data-url="' + esc(repo.demo) + '" aria-label="Abrir demo de ' + esc(repo.name) + '">DEMO ↗</button>'
+      ? '<button class="mini-btn live" type="button" data-url="' + esc(repo.demo) + '" aria-label="Abrir demo de ' + esc(repo.name) + '">DEMO ↗</button>'
       : '';
 
     var starsText = repo.stars > 0
-      ? ('<span class="star-pill">★ ' + repo.stars + '</span>')
+      ? ('<span class="star-val">★ ' + repo.stars + '</span>')
       : '<span>OPEN SOURCE</span>';
 
     return (
-      '<article class="project-module' + (repo.featured ? ' is-featured' : '') + '">' +
-        '<div class="win98-titlebar' + (repo.featured ? '' : ' muted') + '">' +
-          '<span class="win98-title tabular">DISC_' + modNum + ' // ' + esc(codeName) + '</span>' +
-          '<span class="win98-controls" aria-hidden="true"><span>_</span><span>□</span></span>' +
+      '<article class="disc-plate">' +
+        '<div class="disc-plate-banner">' +
+          '<span class="disc-plate-id tabular">' +
+            '<span class="disc-plate-icon" aria-hidden="true">' + repo.icon + '</span>' +
+            'DISC ' + num + ' // ' + esc(repo.ext) +
+          '</span>' +
+          '<span class="disc-plate-id tabular">' + esc(formatDate(repo.pushedAt)) + '</span>' +
         '</div>' +
-        '<div class="project-body">' +
-          '<div class="project-head-row">' +
-            '<div class="project-emblem" style="color:' + esc(repo.color) + ';" aria-hidden="true">' + repo.icon + '</div>' +
-            '<div class="project-actions">' +
-              demoBtn +
-              '<button type="button" data-url="' + esc(repo.url) + '" aria-label="' + esc(repo.name) + ' no GitHub">REPO ↗</button>' +
-            '</div>' +
-          '</div>' +
+        '<div class="disc-plate-body">' +
           '<h3>' + esc(repo.name) + '<span class="sub">' + esc(repo.sub) + '</span></h3>' +
-          '<div class="repo-meta-strip tabular">' +
+          '<div class="disc-meta-line tabular">' +
             starsText +
-            '<span>UPD // ' + esc(formatDate(repo.pushedAt)) + '</span>' +
+            '<span>' + esc(repo.language || 'MULTI-STACK') + '</span>' +
           '</div>' +
           '<p>' + esc(repo.desc) + '</p>' +
-          '<div class="tags">' + tagsHtml + '</div>' +
+          '<div class="disc-tags">' + tagsHtml + '</div>' +
+          '<div class="disc-actions">' +
+            demoBtn +
+            '<button class="mini-btn" type="button" data-url="' + esc(repo.url) + '" aria-label="' + esc(repo.name) + ' no GitHub">REPO ↗</button>' +
+          '</div>' +
         '</div>' +
       '</article>'
     );
   }
 
-  function renderDirectoryRowHtml(repo, modNum) {
+  function renderManualRowHtml(repo, num) {
     var langLabel = repo.language || 'Open Source';
     var demoBtn = repo.demo
-      ? '<button class="mini-action demo" type="button" data-url="' + esc(repo.demo) + '" aria-label="Abrir demo de ' + esc(repo.name) + '">DEMO ↗</button>'
+      ? '<button class="mini-btn live" type="button" data-url="' + esc(repo.demo) + '" aria-label="Abrir demo de ' + esc(repo.name) + '">DEMO ↗</button>'
       : '';
     return (
-      '<article class="directory-row">' +
-        '<span class="dir-track tabular">TRK ' + modNum + '</span>' +
-        '<div class="dir-main">' +
-          '<div class="dir-name">' + esc(repo.name) + '</div>' +
-          '<p class="dir-desc">' + esc(repo.desc) + '</p>' +
+      '<article class="manual-row">' +
+        '<span class="manual-num tabular">' + num + '</span>' +
+        '<div class="manual-main">' +
+          '<div class="manual-name">' + esc(repo.name) + '</div>' +
+          '<p class="manual-desc">' + esc(repo.desc) + '</p>' +
         '</div>' +
-        '<span class="dir-lang">' + esc(langLabel) + '</span>' +
-        '<span class="dir-date tabular">' + esc(formatDate(repo.pushedAt)) + '</span>' +
-        '<div class="dir-actions">' +
+        '<span class="manual-lang">' + esc(langLabel) + '</span>' +
+        '<span class="manual-date tabular">' + esc(formatDate(repo.pushedAt)) + '</span>' +
+        '<div class="manual-actions">' +
           demoBtn +
-          '<button class="mini-action" type="button" data-url="' + esc(repo.url) + '" aria-label="' + esc(repo.name) + ' no GitHub">REPO ↗</button>' +
+          '<button class="mini-btn" type="button" data-url="' + esc(repo.url) + '" aria-label="' + esc(repo.name) + ' no GitHub">REPO ↗</button>' +
         '</div>' +
       '</article>'
     );
@@ -2620,45 +2055,35 @@ animate();
     if (activeFilter === 'all') {
       var featuredItems = visibleList.filter(function (r) { return r.featured; });
       var secondaryItems = visibleList.filter(function (r) { return !r.featured; });
-
       var html = '';
+
       if (featuredItems.length) {
-        html += '<div class="projects-grid">' + featuredItems.map(function (repo, idx) {
-          return renderCardHtml(repo, String(idx + 1).padStart(2, '0'));
+        html += '<div class="featured-grid">' + featuredItems.map(function (repo, idx) {
+          return renderPlateHtml(repo, String(idx + 1).padStart(2, '0'));
         }).join('') + '</div>';
       }
 
       if (secondaryItems.length) {
         var offset = featuredItems.length;
         html += (
-          '<div class="repo-directory">' +
-            '<div class="win98-titlebar muted">' +
-              '<span class="win98-title tabular">DIRECTORY.IDX // OUTROS REPOSITÓRIOS PÚBLICOS (' + secondaryItems.length + ')</span>' +
-              '<span class="win98-controls" aria-hidden="true"><span>_</span><span>□</span></span>' +
+          '<div class="manual-index">' +
+            '<div class="manual-index-head tabular">' +
+              '<span>OUTROS REPOSITÓRIOS PÚBLICOS</span>' +
+              '<span>' + secondaryItems.length + ' EXIBIDOS</span>' +
             '</div>' +
-            '<div class="directory-list">' +
-              secondaryItems.map(function (repo, idx) {
-                return renderDirectoryRowHtml(repo, String(offset + idx + 1).padStart(2, '0'));
-              }).join('') +
-            '</div>' +
+            secondaryItems.map(function (repo, idx) {
+              return renderManualRowHtml(repo, String(offset + idx + 1).padStart(2, '0'));
+            }).join('') +
           '</div>'
         );
       }
 
       grid.innerHTML = html;
     } else {
-      grid.innerHTML = '<div class="projects-grid">' + visibleList.map(function (repo, idx) {
-        return renderCardHtml(repo, String(idx + 1).padStart(2, '0'));
+      grid.innerHTML = '<div class="featured-grid">' + visibleList.map(function (repo, idx) {
+        return renderPlateHtml(repo, String(idx + 1).padStart(2, '0'));
       }).join('') + '</div>';
     }
-
-    grid.querySelectorAll('.project-module').forEach(function (card) {
-      card.addEventListener('mousemove', function (e) {
-        var rect = card.getBoundingClientRect();
-        card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
-        card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
-      });
-    });
   }
 
   async function fetchLiveGitHub() {
@@ -2715,6 +2140,7 @@ animate();
 
       allRepos = normalizeRepos(raw);
       countLabel.textContent = allRepos.length + ' REPOSITÓRIOS';
+      if (heroRepoCounter) heroRepoCounter.textContent = 'LIVE SYNC · ' + allRepos.length + ' REPOSITÓRIOS';
       sourceLabel.textContent = source;
       renderHeroSpotlight();
       renderProjects();
@@ -2726,7 +2152,7 @@ animate();
     }
   }
 
-  // Render fallback synchronously so first paint is never blank
+  // Immediate sync-free initial paint
   allRepos = normalizeRepos(FALLBACK_REPOS);
   renderHeroSpotlight();
   renderProjects();
