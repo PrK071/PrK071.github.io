@@ -1,445 +1,473 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-27T07:02:00Z",
+  "generatedAt": "2026-12-27T07:15:00Z",
   "title": "Design System: Luiz Gabriel — PRK-071",
   "extensions": {
     "colorMeta": {
-      "cobalt-deep": {
+      "rust-dark": {
         "role": "primary",
-        "displayName": "Cobalt Deep",
-        "canonical": "#0e2356",
+        "displayName": "Oxidized Rust Dark",
+        "canonical": "#3a1f12",
         "tonalRamp": [
-          "#081533",
-          "#0e2356",
-          "#173882",
-          "#2450b0",
-          "#406fd1",
-          "#7397e6",
-          "#b0c6f5",
-          "#e6eefc"
+          "#24120a",
+          "#3a1f12",
+          "#59321f",
+          "#7a4830",
+          "#9e654a",
+          "#bf8d75",
+          "#dec0b1",
+          "#f5eae5"
         ]
       },
-      "cobalt": {
+      "rust": {
         "role": "primary",
-        "displayName": "Spectral Cobalt",
-        "canonical": "#2258d6",
+        "displayName": "Oxidized Rust",
+        "canonical": "#6c351a",
         "tonalRamp": [
-          "#0b1d4a",
-          "#123078",
-          "#1943a8",
-          "#2258d6",
-          "#4b7be8",
-          "#82a5f2",
-          "#bdd1fa",
-          "#ebf1fe"
+          "#2b1409",
+          "#4a2311",
+          "#6c351a",
+          "#8f4a28",
+          "#b36742",
+          "#d19171",
+          "#e8c2ae",
+          "#f7ece6"
         ]
       },
-      "cobalt-mist": {
+      "sepia": {
         "role": "primary",
-        "displayName": "Cobalt Mist",
-        "canonical": "#7eb2ff",
+        "displayName": "Corroded Sepia",
+        "canonical": "#523b26",
         "tonalRamp": [
-          "#0e2240",
-          "#18396b",
-          "#24549c",
-          "#3674cf",
-          "#5894f0",
-          "#7eb2ff",
-          "#bad6ff",
-          "#ebf3ff"
+          "#241910",
+          "#3b2a1b",
+          "#523b26",
+          "#705338",
+          "#947354",
+          "#b89b80",
+          "#d9c7b6",
+          "#f4eee8"
         ]
       },
-      "mint-mist": {
+      "ochre": {
+        "role": "primary",
+        "displayName": "Weathered Ochre",
+        "canonical": "#9c7a40",
+        "tonalRamp": [
+          "#2b2110",
+          "#47371b",
+          "#665028",
+          "#826634",
+          "#9c7a40",
+          "#c2a46d",
+          "#e0cea8",
+          "#f6f0e2"
+        ]
+      },
+      "gold-dirty": {
+        "role": "primary",
+        "displayName": "Dirty Gold",
+        "canonical": "#c8a45c",
+        "tonalRamp": [
+          "#2e2412",
+          "#4d3c1e",
+          "#6e572c",
+          "#94763d",
+          "#b5924f",
+          "#c8a45c",
+          "#e3cca0",
+          "#f7f0e1"
+        ]
+      },
+      "sh2-olive-acid": {
         "role": "secondary",
-        "displayName": "Glacial Mint Mist",
-        "canonical": "#7be9d8",
+        "displayName": "Sickly Acid Olive",
+        "canonical": "#9ca578",
         "tonalRamp": [
-          "#0b2e29",
-          "#134d44",
-          "#1c7063",
-          "#289987",
-          "#47c4b0",
-          "#7be9d8",
-          "#baf5ec",
-          "#e8fcf9"
+          "#212418",
+          "#363b28",
+          "#4e543a",
+          "#69704f",
+          "#848c64",
+          "#9ca578",
+          "#c9cfb3",
+          "#eef0e4"
         ]
       },
-      "mint-deep": {
+      "sh2-moss": {
         "role": "secondary",
-        "displayName": "Clinical Mint Deep",
-        "canonical": "#0c7267",
+        "displayName": "Fog World Moss",
+        "canonical": "#5d6a49",
         "tonalRamp": [
-          "#062b27",
-          "#094a43",
-          "#0c7267",
-          "#179688",
-          "#3bb8aa",
-          "#76d4c9",
-          "#b7ebe5",
-          "#e8f9f7"
+          "#1b2015",
+          "#2d3523",
+          "#434d34",
+          "#5d6a49",
+          "#7a8a63",
+          "#9fae8a",
+          "#cad3bc",
+          "#edf0e8"
         ]
       },
-      "phase-mint-tint": {
+      "sh2-moss-dark": {
         "role": "secondary",
-        "displayName": "Phase Mint Tint",
-        "canonical": "rgba(91, 220, 200, 0.18)",
+        "displayName": "Deep Fog Moss",
+        "canonical": "#343d29",
         "tonalRamp": [
-          "#0a2e28",
-          "#124c43",
-          "#1b6e61",
-          "#299686",
-          "#42bfa9",
-          "#5bdcc8",
-          "#a8efe4",
-          "#e5faf6"
+          "#191e13",
+          "#343d29",
+          "#4b573c",
+          "#667554",
+          "#869673",
+          "#aab89a",
+          "#d0d9c6",
+          "#eff2eb"
         ]
       },
-      "crimson": {
+      "blood-oxidized": {
         "role": "tertiary",
-        "displayName": "Silent Hill Crimson",
-        "canonical": "#e03b2a",
+        "displayName": "Oxidized Blood",
+        "canonical": "#8c2318",
         "tonalRamp": [
-          "#3d0d08",
-          "#66170f",
-          "#942216",
-          "#c22e1f",
-          "#e03b2a",
-          "#ed7468",
-          "#f7b2ab",
-          "#fde9e7"
+          "#330c08",
+          "#5c160f",
+          "#8c2318",
+          "#b03528",
+          "#cf574a",
+          "#e3887f",
+          "#f2bfb9",
+          "#faeae8"
         ]
       },
       "black": {
         "role": "neutral",
-        "displayName": "Pure Banner Black",
-        "canonical": "#000000",
+        "displayName": "Crushed Black",
+        "canonical": "#040302",
         "tonalRamp": [
-          "#000000",
-          "#171717",
-          "#303030",
-          "#4f4f4f",
-          "#737373",
-          "#9e9e9e",
-          "#cccccc",
-          "#f2f2f2"
+          "#040302",
+          "#1c1916",
+          "#36312c",
+          "#544d46",
+          "#786f66",
+          "#a1988f",
+          "#cfc8c0",
+          "#f2efe9"
         ]
       },
       "void": {
         "role": "neutral",
-        "displayName": "Noir Void",
-        "canonical": "#05070c",
+        "displayName": "Otherworld Void",
+        "canonical": "#070605",
         "tonalRamp": [
-          "#05070c",
-          "#131724",
-          "#242b3d",
-          "#3a435c",
-          "#5a6582",
-          "#8691ad",
-          "#bcc3d6",
-          "#edeff5"
+          "#070605",
+          "#1f1c19",
+          "#38332e",
+          "#575049",
+          "#7a7269",
+          "#a39b91",
+          "#d1cbc2",
+          "#f3f0eb"
         ]
       },
-      "pearl": {
+      "soot": {
         "role": "neutral",
-        "displayName": "Pearl Ink",
-        "canonical": "#f3f6fa",
+        "displayName": "Charred Soot",
+        "canonical": "#120e0b",
         "tonalRamp": [
-          "#171d26",
-          "#283240",
-          "#3f4d61",
-          "#5c6e87",
-          "#8496b0",
-          "#b2c0d4",
-          "#dbe3ee",
-          "#f3f6fa"
+          "#120e0b",
+          "#261f19",
+          "#40352c",
+          "#5e5044",
+          "#827264",
+          "#aa9b8e",
+          "#d4cabf",
+          "#f4f0ec"
         ]
       },
-      "pure-white": {
+      "bone-hi": {
         "role": "neutral",
-        "displayName": "Pure White",
-        "canonical": "#ffffff",
+        "displayName": "Bone Highlight",
+        "canonical": "#f0e9da",
         "tonalRamp": [
-          "#1a1a1a",
-          "#2e2e2e",
-          "#474747",
-          "#666666",
-          "#8c8c8c",
-          "#b5b5b5",
-          "#dedede",
-          "#ffffff"
+          "#242019",
+          "#3b352a",
+          "#544d3f",
+          "#736a58",
+          "#968c78",
+          "#bdb39e",
+          "#dfd7c5",
+          "#f0e9da"
         ]
       },
-      "silver": {
+      "bone": {
         "role": "neutral",
-        "displayName": "Silver Copy",
-        "canonical": "#c9d2df",
+        "displayName": "Desaturated Bone",
+        "canonical": "#d4cab7",
         "tonalRamp": [
-          "#181e26",
-          "#293240",
-          "#404d61",
-          "#5e6f87",
-          "#8799b2",
-          "#b3c0d4",
-          "#c9d2df",
-          "#f1f4f8"
+          "#24211b",
+          "#3b362d",
+          "#544e41",
+          "#736b5b",
+          "#948b78",
+          "#b8ae9a",
+          "#d4cab7",
+          "#f3efe8"
         ]
       },
-      "ash": {
+      "bone-ash": {
         "role": "neutral",
-        "displayName": "Ash Metadata",
-        "canonical": "#8f9cad",
+        "displayName": "Bone Ash",
+        "canonical": "#9a8f7d",
         "tonalRamp": [
-          "#171d24",
-          "#29323d",
-          "#404c5c",
-          "#5d6d82",
-          "#8f9cad",
-          "#b0bac7",
-          "#d5dce5",
-          "#f0f3f7"
+          "#24201b",
+          "#3b352d",
+          "#544d42",
+          "#736a5c",
+          "#9a8f7d",
+          "#b8ae9e",
+          "#dad3c8",
+          "#f3f0eb"
         ]
       },
-      "glass-panel": {
+      "rule-rust": {
         "role": "neutral",
-        "displayName": "Frosted Panel Glass",
-        "canonical": "rgba(8, 13, 24, 0.72)",
+        "displayName": "Rust Hairline Rule",
+        "canonical": "rgba(200, 164, 92, 0.24)",
         "tonalRamp": [
-          "#080d18",
-          "#131d33",
-          "#223152",
-          "#364a75",
-          "#556c9e",
-          "#8297c4",
-          "#bac7e3",
-          "#ebeef7"
+          "#2e2412",
+          "#4d3c1e",
+          "#6e572c",
+          "#94763d",
+          "#b5924f",
+          "#c8a45c",
+          "#e3cca0",
+          "#f7f0e1"
         ]
       },
-      "hairline-dark": {
+      "rule-bone": {
         "role": "neutral",
-        "displayName": "Hairline Dark",
-        "canonical": "rgba(243, 246, 250, 0.2)",
+        "displayName": "Bone Hairline Rule",
+        "canonical": "rgba(240, 233, 218, 0.34)",
         "tonalRamp": [
-          "#171d26",
-          "#283240",
-          "#3f4d61",
-          "#5c6e87",
-          "#8496b0",
-          "#b2c0d4",
-          "#dbe3ee",
-          "#f3f6fa"
+          "#242019",
+          "#3b352a",
+          "#544d3f",
+          "#736a58",
+          "#968c78",
+          "#bdb39e",
+          "#dfd7c5",
+          "#f0e9da"
         ]
       },
-      "hairline-strong": {
+      "sh2-bloom": {
         "role": "neutral",
-        "displayName": "Hairline Strong",
-        "canonical": "rgba(243, 246, 250, 0.42)",
+        "displayName": "Fog High-Key Bloom",
+        "canonical": "#e6ebd7",
         "tonalRamp": [
-          "#171d26",
-          "#283240",
-          "#3f4d61",
-          "#5c6e87",
-          "#8496b0",
-          "#b2c0d4",
-          "#dbe3ee",
-          "#f3f6fa"
+          "#1f2219",
+          "#34382a",
+          "#4c523e",
+          "#697057",
+          "#8b9477",
+          "#b3bca0",
+          "#d7dec6",
+          "#e6ebd7"
         ]
       },
-      "phase-ground": {
+      "sh2-cream": {
         "role": "neutral",
-        "displayName": "Clinical Phase Ground",
-        "canonical": "#f3f6f7",
+        "displayName": "Fog Greenish Cream",
+        "canonical": "#d7dec3",
         "tonalRamp": [
-          "#192024",
-          "#2b363b",
-          "#425159",
-          "#5f727d",
-          "#859aa6",
-          "#b1c1c9",
-          "#dae2e6",
-          "#f3f6f7"
+          "#1f2218",
+          "#343829",
+          "#4c523d",
+          "#687055",
+          "#899373",
+          "#b0ba9a",
+          "#d7dec3",
+          "#eef1e4"
         ]
       },
-      "phase-ink": {
+      "sh2-ink": {
         "role": "neutral",
-        "displayName": "Clinical Phase Ink",
-        "canonical": "#10161e",
+        "displayName": "Fog Charcoal Ink",
+        "canonical": "#11150e",
         "tonalRamp": [
-          "#10161e",
-          "#1d2736",
-          "#303e54",
-          "#485b78",
-          "#6c809e",
-          "#9aa9c2",
-          "#cbd4e3",
-          "#eff2f7"
+          "#11150e",
+          "#22291c",
+          "#37422e",
+          "#505e44",
+          "#6f8061",
+          "#97a68a",
+          "#c5cfc0",
+          "#eef2eb"
         ]
       },
-      "phase-body": {
+      "sh2-body": {
         "role": "neutral",
-        "displayName": "Clinical Phase Body",
-        "canonical": "#2c3746",
+        "displayName": "Fog Olive Charcoal",
+        "canonical": "#252c1f",
         "tonalRamp": [
-          "#141a21",
-          "#2c3746",
-          "#415066",
-          "#5c6e8a",
-          "#8193b0",
-          "#aebbd1",
-          "#d5dde9",
-          "#f0f3f8"
+          "#161a12",
+          "#252c1f",
+          "#3b4532",
+          "#546348",
+          "#748565",
+          "#9cab8f",
+          "#c9d3c0",
+          "#eff3ec"
         ]
       },
-      "phase-muted": {
+      "sh2-rule": {
         "role": "neutral",
-        "displayName": "Clinical Phase Muted",
-        "canonical": "#536274",
+        "displayName": "Fog Hairline Rule",
+        "canonical": "rgba(17, 21, 14, 0.26)",
         "tonalRamp": [
-          "#171d24",
-          "#29333f",
-          "#3e4b5c",
-          "#536274",
-          "#77879c",
-          "#a4b1c2",
-          "#cfd7e2",
-          "#eef1f6"
-        ]
-      },
-      "phase-rule": {
-        "role": "neutral",
-        "displayName": "Clinical Phase Rule",
-        "canonical": "rgba(16, 22, 30, 0.16)",
-        "tonalRamp": [
-          "#10161e",
-          "#1f2938",
-          "#334257",
-          "#4d607a",
-          "#7185a1",
-          "#9eafc7",
-          "#cdd7e5",
-          "#eff3f8"
+          "#11150e",
+          "#22291c",
+          "#37422e",
+          "#505e44",
+          "#6f8061",
+          "#97a68a",
+          "#c5cfc0",
+          "#eef2eb"
         ]
       }
     },
     "typographyMeta": {
-      "display": {
-        "displayName": "Display",
-        "purpose": "Hero primary title in Michroma with Project ZERO vertical spectral cobalt bloom."
+      "display-otherworld": {
+        "displayName": "Display — Otherworld",
+        "purpose": "Condensed Antonio hero title with horizontal dirty-gold/rust camera-shake smear and subtle stepped tremor."
       },
-      "display-sub": {
-        "displayName": "Display Subtitle",
-        "purpose": "Wide-tracked Jura surname lockup set in pale glacial mint directly under the hero title."
+      "display-surname": {
+        "displayName": "Display Surname",
+        "purpose": "Distressed Special Elite typewriter surname lockup in dirty gold beneath the hero display name."
       },
-      "headline-phase": {
-        "displayName": "Headline — Clinical Phase",
-        "purpose": "Light-weight wide-tracked Jura heading for the clinical Phase Paradox light spread."
+      "headline-fog": {
+        "displayName": "Headline — Fog World",
+        "purpose": "Condensed charcoal Antonio heading for the high-key Silent Hill 2 profile spread overlaid with chaotic wire hairlines."
       },
-      "headline-noir": {
-        "displayName": "Headline — Noir",
-        "purpose": "Uppercase Michroma section heading for the noir Projects archive and Contact close."
+      "headline-otherworld": {
+        "displayName": "Headline — Otherworld",
+        "purpose": "Condensed uppercase Antonio section titles for the Projects archive and Contact close with dirty-gold lateral smears."
       },
-      "title": {
-        "displayName": "Title",
-        "purpose": "Featured project disc-plate headings in Michroma with safe wrapping for repository names."
+      "title-plate": {
+        "displayName": "Plate Title",
+        "purpose": "Featured Evidence Plate repository titles in Antonio with subtle ochre smear and safe wrapping."
       },
       "subhead": {
         "displayName": "Subhead",
-        "purpose": "Wide-tracked uppercase Jura block headings inside the clinical profile spread."
+        "purpose": "Condensed uppercase Antonio block headings across Fog World bio blocks, dossier tracks, and ledger entries."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Portuguese reading prose in Barlow across dark and clinical spreads."
+        "purpose": "Literary Portuguese reading prose in Spectral across both Otherworld and Fog World sections."
       },
-      "nav-action": {
-        "displayName": "Nav & Action Label",
-        "purpose": "Wide-tracked uppercase Jura labels for primary, hairline, contact, and navigation controls."
+      "action-display": {
+        "displayName": "Action Display",
+        "purpose": "Bold condensed uppercase Antonio labels for primary bone, weathered iron, contact, filter, and mini buttons."
       },
-      "mono-visor": {
-        "displayName": "Mono Visor",
-        "purpose": "Interactive CLI typing visor displaying rotating engineering specialties in JetBrains Mono."
+      "typewriter-visor": {
+        "displayName": "Typewriter Visor",
+        "purpose": "Interactive analog role readout cycling engineering specialties in Special Elite."
+      },
+      "typewriter-meta": {
+        "displayName": "Typewriter Meta",
+        "purpose": "Distressed Special Elite archive labels, memo headers, numbered index prefixes, and featured subtitles."
+      },
+      "mono-nav": {
+        "displayName": "Mono Navigation",
+        "purpose": "Wide-tracked uppercase Courier Prime links inside the fixed PS2 top banner."
       },
       "mono-meta": {
         "displayName": "Mono Meta",
-        "purpose": "Tabular JetBrains Mono metadata for the live clock, [PAL|BR] box, disc indices, tags, and colophons."
+        "purpose": "Tabular Courier Prime metadata for the live clock, [PAL|BR] stamp, stack chips, star counts, dates, and colophons."
       }
     },
     "shadows": [
       {
-        "name": "rail-grounding",
-        "value": "0 24px 60px rgba(0, 0, 0, 0.65)",
-        "purpose": "Floats the frosted right-margin Disc Index rail over the full-bleed hero photography."
+        "name": "dossier-frame",
+        "value": "inset 0 0 38px rgba(0, 0, 0, 0.92), 0 24px 56px rgba(0, 0, 0, 0.85)",
+        "purpose": "Hollows the hero Evidence Dossier interior while anchoring it over the corroded steel plate."
       },
       {
-        "name": "disc-plate-hover",
-        "value": "0 22px 48px rgba(0, 0, 0, 0.68)",
-        "purpose": "Elevates featured disc-sleeve project plates on hover alongside a -4px vertical lift."
+        "name": "evidence-plate-rest",
+        "value": "inset 0 0 42px rgba(0, 0, 0, 0.88), 0 18px 44px rgba(0, 0, 0, 0.76)",
+        "purpose": "Darkens featured project Evidence Plates with a deep vignette well and grounded drop shadow."
       },
       {
-        "name": "btn-primary-rest",
-        "value": "0 10px 28px rgba(0, 0, 0, 0.55)",
-        "purpose": "Separates the solid pearl primary CTA button cleanly over dark cover art."
+        "name": "contact-well",
+        "value": "inset 0 0 48px rgba(0, 0, 0, 0.92)",
+        "purpose": "Recesses the closing Contact frame into the crushed-black Otherworld ground."
       },
       {
-        "name": "hero-cobalt-bloom",
-        "value": "0 -8px 24px rgba(34, 88, 214, 0.72), 0 10px 28px rgba(34, 88, 214, 0.78), 0 2px 6px rgba(0, 0, 0, 0.85)",
-        "purpose": "Vertical Project ZERO spectral cobalt text-shadow bloom behind the Michroma hero display name."
+        "name": "button-iron-well",
+        "value": "inset 0 0 18px rgba(0, 0, 0, 0.85), 0 8px 22px rgba(0, 0, 0, 0.7)",
+        "purpose": "Gives weathered iron secondary buttons a hollowed dark-metal interior over hero photography."
       },
       {
-        "name": "noir-headline-glow",
-        "value": "0 6px 24px rgba(34, 88, 214, 0.45)",
-        "purpose": "Subtle spectral cobalt text-shadow bleed beneath the PROJETOS noir heading."
+        "name": "hero-camera-smear",
+        "value": "-20px 0 18px rgba(200, 164, 92, 0.56), 22px 0 22px rgba(156, 114, 46, 0.52), -5px 0 3px rgba(240, 233, 218, 0.36), 5px 0 4px rgba(108, 53, 26, 0.65), 0 3px 6px #000000",
+        "purpose": "Silent Hill 3 horizontal dirty-gold and oxidized-rust camera-shake text-shadow behind the hero title."
       },
       {
-        "name": "contact-split-halo",
-        "value": "-14px 0 28px rgba(243, 246, 250, 0.32), 14px 0 28px rgba(34, 88, 214, 0.48)",
-        "purpose": "Asymmetric pearl-left and cobalt-right lateral text-shadow on the closing contact headline."
+        "name": "otherworld-headline-smear",
+        "value": "-14px 0 16px rgba(200, 164, 92, 0.46), 14px 0 18px rgba(108, 53, 26, 0.55), 0 2px 6px #000000",
+        "purpose": "Horizontal dirty-gold and rust text-shadow smear across the PROJETOS heading (widened to -22px/22px on CONTATO)."
+      },
+      {
+        "name": "fog-bloom-halo",
+        "value": "0 0 18px rgba(242, 246, 232, 0.9)",
+        "purpose": "High-key greenish-cream text-shadow behind the Fog World charcoal heading so condensed letters stay legible over blurred fog."
       }
     ],
     "motion": [
       {
-        "name": "ease-expo",
-        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Primary deceleration curve for hero parallax, nav underline reveals, button lifts, rail/row indents, and plate elevation."
+        "name": "ease-raw",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Primary deceleration curve for hero background drift, nav underline reveals, button lifts, and Evidence Plate elevation."
       },
       {
         "name": "ui-snap",
         "value": "160ms–180ms ease",
-        "purpose": "Crisp editorial color, background, and border transitions on nav links, mini buttons, filter pills, sync controls, and phase tags."
+        "purpose": "Fast surface, ink, and border transitions on topbar links, filter pills, sync triggers, mini buttons, and Fog World stack tags."
       },
       {
-        "name": "nav-underline-reveal",
-        "value": "240ms cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Left-origin scaleX(0 -> 1) mint hairline reveal beneath hovered PS2 banner links."
+        "name": "sh3-tremor",
+        "value": "5.4s steps(2, end) infinite",
+        "purpose": "Subtle intermittent 1.5px horizontal/0.5px vertical camera tremor on the hero display title."
+      },
+      {
+        "name": "cursor-blink-raw",
+        "value": "0.88s step-end infinite",
+        "purpose": "Hard-step dirty-gold block cursor blink inside the Special Elite role visor."
+      },
+      {
+        "name": "hero-plate-drift",
+        "value": "700ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Pointer-driven translate3d drift (-12px X / -9px Y at scale 1.05) on the Otherworld hero steel plate."
       },
       {
         "name": "plate-lift",
-        "value": "240ms cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Smooth -4px elevation lift and hairline brighten on featured disc-sleeve project plates."
-      },
-      {
-        "name": "hero-parallax",
-        "value": "600ms cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Subtle pointer-driven translate3d drift (-14px X / -10px Y) on the hero cover artwork."
-      },
-      {
-        "name": "cursor-blink",
-        "value": "0.9s step-end infinite",
-        "purpose": "Hard-step mint block cursor blink inside the CLI role visor."
+        "value": "220ms cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Crisp -4px vertical lift and dirty-gold perimeter highlight on hovered featured Evidence Plates."
       },
       {
         "name": "sync-spin",
         "value": "0.85s linear infinite",
-        "purpose": "Continuous rotation of the refresh SVG icon while live GitHub sync is loading."
+        "purpose": "Continuous rotation on the refresh SVG icon while live GitHub API sync is running."
       },
       {
         "name": "reduced-motion-override",
         "value": "prefers-reduced-motion: reduce",
-        "purpose": "Disables smooth scrolling, hero parallax JS and transition, typing loop, and visor cursor blink."
+        "purpose": "Disables smooth scrolling, hero title tremor, visor cursor blink, typing loop, and hero background pointer drift."
       }
     ],
     "breakpoints": [
       {
         "name": "container-max",
-        "value": "1220px"
+        "value": "1180px"
       },
       {
         "name": "tablet",
@@ -453,127 +481,127 @@
   },
   "components": [
     {
-      "name": "PlayStation 2 Top Banner",
+      "name": "PS2 Survival-Horror Top Banner",
       "kind": "nav",
-      "refersTo": "ps2-banner",
-      "description": "Jet-black 52px console header sealed by a 1px white rule, wide-tracked Jura links with mint underline reveal, live clock, and [PAL|BR] box.",
-      "html": "<header class=\"ds-ps2-banner\"><div class=\"ds-ps2-inner\"><button class=\"ds-ps2-brand\" type=\"button\"><span class=\"ds-ps2-wordmark\">PRK<span class=\"ds-ps2-num\">071</span></span><span class=\"ds-ps2-edition\">PORTFOLIO EDITION</span></button><nav class=\"ds-ps2-nav\" aria-label=\"Navegação principal\"><button type=\"button\">Sobre</button><button type=\"button\">Projetos</button><button type=\"button\">Contato</button></nav><div class=\"ds-ps2-region\"><span class=\"ds-ps2-clock\">14:22:08</span><span class=\"ds-pal-box\" aria-hidden=\"true\"><span class=\"ds-pal-region\">PAL</span><span class=\"ds-pal-code\">BR</span></span></div></div></header>",
-      "css": ".ds-ps2-banner { height: 52px; background: var(--black, #000000); border-bottom: 1px solid rgba(255, 255, 255, 0.86); } .ds-ps2-inner { height: 100%; padding: 0 36px; display: flex; align-items: center; justify-content: space-between; gap: 20px; } .ds-ps2-brand { display: inline-flex; align-items: center; gap: 14px; background: transparent; border: none; cursor: pointer; padding: 4px 0; } .ds-ps2-brand:focus-visible, .ds-ps2-nav button:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-ps2-wordmark { font-family: 'Michroma', sans-serif; font-size: 0.92rem; letter-spacing: 0.22em; color: #ffffff; text-transform: uppercase; } .ds-ps2-num { color: var(--mint-mist, #7be9d8); } .ds-ps2-edition { font-family: 'Jura', sans-serif; font-weight: 400; font-size: 0.78rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ash, #8f9cad); padding-left: 14px; border-left: 1px solid rgba(255, 255, 255, 0.24); } .ds-ps2-nav { display: flex; align-items: center; gap: 28px; } .ds-ps2-nav button { position: relative; background: transparent; border: none; padding: 6px 2px; font-family: 'Jura', sans-serif; font-weight: 500; font-size: 0.82rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--silver, #c9d2df); cursor: pointer; transition: color 0.18s ease; } .ds-ps2-nav button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--mint-mist, #7be9d8); transform: scaleX(0); transform-origin: left; transition: transform 0.24s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-ps2-nav button:hover { color: #ffffff; } .ds-ps2-nav button:hover::after { transform: scaleX(1); } .ds-ps2-nav button:active { color: var(--mint-mist, #7be9d8); } .ds-ps2-region { display: inline-flex; align-items: center; gap: 14px; } .ds-ps2-clock { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; letter-spacing: 0.08em; color: var(--ash, #8f9cad); } .ds-pal-box { display: inline-flex; align-items: center; border: 1px solid #ffffff; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 500; letter-spacing: 0.14em; line-height: 1; } .ds-pal-region { background: #ffffff; color: #000000; padding: 4px 8px; } .ds-pal-code { color: #ffffff; padding: 4px 7px; }"
+      "refersTo": "ps2-top",
+      "description": "Fixed 52px crushed-black console header with smeared PRK·071 wordmark, Courier Prime nav links, tabular clock, [PAL|BR] stamp, and circular 18 blood rating dot.",
+      "html": "<header class=\"ds-ps2-top\"><div class=\"ds-ps2-inner\"><button class=\"ds-brand-btn\" type=\"button\"><span class=\"ds-brand-mark\">PRK·071</span><span class=\"ds-brand-sub\">ARCHIVE // 2001–2026</span></button><nav class=\"ds-top-nav\" aria-label=\"Navegação principal\"><button type=\"button\">Sobre</button><button type=\"button\">Projetos</button><button type=\"button\">Contato</button></nav><div class=\"ds-top-right\"><span class=\"ds-top-clock\">14:22:08</span><span class=\"ds-pal-stamp\" aria-hidden=\"true\"><span class=\"ds-pal-r\">PAL</span><span class=\"ds-pal-c\">BR</span></span><span class=\"ds-rating-dot\" aria-hidden=\"true\">18</span></div></div></header>",
+      "css": ".ds-ps2-top { height: 52px; background: var(--black, #040302); border-bottom: 1px solid rgba(212, 202, 183, 0.62); } .ds-ps2-inner { height: 100%; padding: 0 34px; display: flex; align-items: center; justify-content: space-between; gap: 20px; } .ds-brand-btn { display: inline-flex; align-items: center; gap: 14px; background: transparent; border: none; cursor: pointer; padding: 4px 0; } .ds-brand-btn:focus-visible, .ds-top-nav button:focus-visible { outline: 2px solid var(--gold-dirty, #c8a45c); outline-offset: 3px; } .ds-brand-mark { font-family: 'Antonio', sans-serif; font-weight: 700; font-size: 1.25rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--bone-hi, #f0e9da); text-shadow: -3px 0 6px rgba(200, 164, 92, 0.38), 3px 0 6px rgba(108, 53, 26, 0.45); } .ds-brand-sub { font-family: 'Special Elite', monospace; font-size: 0.78rem; letter-spacing: 0.12em; color: var(--bone-ash, #9a8f7d); padding-left: 14px; border-left: 1px solid rgba(212, 202, 183, 0.28); } .ds-top-nav { display: flex; align-items: center; gap: 28px; } .ds-top-nav button { position: relative; background: transparent; border: none; padding: 6px 2px; font-family: 'Courier Prime', monospace; font-size: 0.8rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--bone, #d4cab7); cursor: pointer; transition: color 0.18s ease; } .ds-top-nav button::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--gold-dirty, #c8a45c); transform: scaleX(0); transform-origin: left; transition: transform 0.22s var(--ease-raw, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-top-nav button:hover { color: var(--bone-hi, #f0e9da); } .ds-top-nav button:hover::after { transform: scaleX(1); } .ds-top-nav button:active { color: var(--gold-dirty, #c8a45c); } .ds-top-right { display: inline-flex; align-items: center; gap: 14px; } .ds-top-clock { font-family: 'Courier Prime', monospace; font-size: 0.76rem; font-variant-numeric: tabular-nums; letter-spacing: 0.08em; color: var(--bone-ash, #9a8f7d); } .ds-pal-stamp { display: inline-flex; align-items: center; border: 1px solid var(--bone, #d4cab7); font-family: 'Courier Prime', monospace; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; line-height: 1; } .ds-pal-r { background: var(--bone-hi, #f0e9da); color: var(--black, #040302); padding: 4px 7px; } .ds-pal-c { color: var(--bone-hi, #f0e9da); padding: 4px 7px; } .ds-rating-dot { width: 22px; height: 22px; border-radius: 50%; background: var(--blood-oxidized, #8c2318); border: 1px solid rgba(240, 233, 218, 0.55); color: var(--bone-hi, #f0e9da); font-family: 'Antonio', sans-serif; font-size: 0.75rem; font-weight: 700; display: inline-grid; place-items: center; line-height: 1; }"
     },
     {
-      "name": "Primary Pearl Button",
+      "name": "Primary Bone Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Solid zero-radius pearl CTA button with jet-black ink, mint border highlight, and subtle vertical lift on hover.",
-      "html": "<button class=\"ds-btn-primary\" type=\"button\">Ver projetos<svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><path d=\"M5 12h14M13 5l7 7-7 7\"/></svg></button>",
-      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; padding: 13px 26px; font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.84rem; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer; background: var(--pearl, #f3f6fa); color: var(--black, #000000); border: 1px solid var(--pearl, #f3f6fa); box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55); transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-btn-primary:hover { background: #ffffff; border-color: var(--mint-mist, #7be9d8); transform: translateY(-2px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-btn-primary:active { transform: translateY(0); }"
+      "description": "Zero-radius desaturated bone CTA button with crushed-black ink, dirty-gold perimeter, and ochre inversion on hover.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Ver projetos<svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" aria-hidden=\"true\"><path d=\"M5 12h14M13 5l7 7-7 7\"/></svg></button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; font-family: 'Antonio', sans-serif; font-weight: 700; font-size: 0.96rem; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; background: var(--bone-hi, #f0e9da); color: var(--black, #040302); border: 1px solid var(--gold-dirty, #c8a45c); box-shadow: 0 10px 26px rgba(0, 0, 0, 0.78); transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease-raw, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-btn-primary:hover { background: var(--gold-dirty, #c8a45c); color: var(--black, #040302); border-color: var(--bone-hi, #f0e9da); transform: translateY(-2px); } .ds-btn-primary:focus-visible { outline: 2px solid var(--gold-dirty, #c8a45c); outline-offset: 3px; } .ds-btn-primary:active { transform: translateY(0); }"
     },
     {
-      "name": "Hairline Glass Button",
+      "name": "Weathered Iron Button",
       "kind": "button",
-      "refersTo": "button-hairline",
-      "description": "Translucent dark hairline secondary button used for GitHub, LinkedIn, and repository expansion triggers.",
-      "html": "<button class=\"ds-btn-hairline\" type=\"button\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z\"/></svg>GitHub</button>",
-      "css": ".ds-btn-hairline { display: inline-flex; align-items: center; gap: 10px; padding: 13px 26px; font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.84rem; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer; background: rgba(5, 9, 18, 0.56); color: var(--pearl, #f3f6fa); border: 1px solid var(--hairline-strong, rgba(243, 246, 250, 0.42)); backdrop-filter: blur(8px); transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-btn-hairline:hover { background: rgba(243, 246, 250, 0.14); border-color: #ffffff; color: #ffffff; transform: translateY(-2px); } .ds-btn-hairline:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-btn-hairline:active { transform: translateY(0); }"
+      "refersTo": "button-iron",
+      "description": "Deep inset-shadowed dark iron button used for GitHub, LinkedIn, and repository expansion triggers.",
+      "html": "<button class=\"ds-btn-iron\" type=\"button\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z\"/></svg>GitHub</button>",
+      "css": ".ds-btn-iron { display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; font-family: 'Antonio', sans-serif; font-weight: 700; font-size: 0.96rem; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; background: rgba(12, 9, 7, 0.84); color: var(--bone-hi, #f0e9da); border: 1px solid rgba(212, 202, 183, 0.42); box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.85), 0 8px 22px rgba(0, 0, 0, 0.7); transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease-raw, cubic-bezier(0.22, 1, 0.36, 1)); } .ds-btn-iron:hover { background: rgba(108, 53, 26, 0.45); border-color: var(--gold-dirty, #c8a45c); color: #ffffff; transform: translateY(-2px); } .ds-btn-iron:focus-visible { outline: 2px solid var(--gold-dirty, #c8a45c); outline-offset: 3px; } .ds-btn-iron:active { transform: translateY(0); }"
     },
     {
-      "name": "CLI Role Visor",
+      "name": "Typewriter Role Visor",
       "kind": "input",
-      "refersTo": "role-visor",
-      "description": "Unboxed left-ruled terminal readout with glacial mint edge bar, cobalt-mist prompt, and blinking mint cursor.",
-      "html": "<div class=\"ds-role-visor\" aria-label=\"Especialidade\"><span class=\"ds-visor-prompt\" aria-hidden=\"true\">&gt;_</span><span>desenvolvedor python</span><span class=\"ds-visor-cursor\" aria-hidden=\"true\"></span></div>",
-      "css": ".ds-role-visor { display: inline-flex; align-items: center; gap: 10px; padding: 6px 0 6px 14px; border-left: 2px solid var(--mint-mist, #7be9d8); font-family: 'JetBrains Mono', monospace; font-size: 0.94rem; color: #eef4fa; min-height: 34px; } .ds-visor-prompt { color: var(--cobalt-mist, #7eb2ff); } .ds-visor-cursor { display: inline-block; width: 7px; height: 1.05em; background: var(--mint-mist, #7be9d8); vertical-align: text-bottom; }"
+      "refersTo": "type-visor",
+      "description": "Rust-anchored analog typewriter readout cycling engineering specialties in Special Elite with a dirty-gold prompt and cursor.",
+      "html": "<div class=\"ds-type-visor\" aria-label=\"Especialidade\"><span class=\"ds-visor-prompt\" aria-hidden=\"true\">&gt;_</span><span>desenvolvedor python</span><span class=\"ds-visor-cursor\" aria-hidden=\"true\"></span></div>",
+      "css": ".ds-type-visor { display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; background: rgba(6, 5, 4, 0.86); border-top: 1px solid rgba(200, 164, 92, 0.34); border-bottom: 1px solid rgba(200, 164, 92, 0.34); border-left: 2px solid var(--rust, #6c351a); border-right: 1px solid rgba(200, 164, 92, 0.16); font-family: 'Special Elite', monospace; font-size: 0.96rem; color: var(--bone-hi, #f0e9da); min-height: 40px; } .ds-visor-prompt { color: var(--gold-dirty, #c8a45c); } .ds-visor-cursor { display: inline-block; width: 8px; height: 1.05em; background: var(--gold-dirty, #c8a45c); vertical-align: text-bottom; }"
     },
     {
-      "name": "Monochrome Disc Index Rail",
+      "name": "Otherworld Evidence Dossier",
       "kind": "custom",
-      "refersTo": "hero-index-rail",
-      "description": "Signature Phase Paradox-inspired frosted spotlight index pairing a crimson square stamp, numbered tracks, and dark preview tray.",
-      "html": "<aside class=\"ds-rail\"><div class=\"ds-rail-head\"><span>DISC INDEX // DESTAQUES</span><span class=\"ds-rail-dot\" aria-hidden=\"true\"></span></div><div class=\"ds-rail-tracks\"><button type=\"button\" class=\"ds-rail-item ds-rail-active\"><span class=\"ds-rail-num\">01</span><span><span class=\"ds-rail-name\">JARVIS</span><span class=\"ds-rail-sub\">assistente de IA local</span></span><span class=\"ds-rail-tag\">★ 1</span></button><button type=\"button\" class=\"ds-rail-item\"><span class=\"ds-rail-num\">02</span><span><span class=\"ds-rail-name\">Kari</span><span class=\"ds-rail-sub\">leitor de mangás fullstack</span></span><span class=\"ds-rail-tag\">DEMO</span></button></div><div class=\"ds-rail-preview\"><p class=\"ds-rail-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local com voz em pt-BR e interface HUD web.</p><div class=\"ds-rail-foot\"><span class=\"ds-rail-meta\">★ 1 · UPD OUT 2026</span><div class=\"ds-rail-actions\"><button class=\"ds-mini-btn\" type=\"button\">REPO ↗</button></div></div></div></aside>",
-      "css": ".ds-rail { max-width: 420px; background: var(--glass-panel, rgba(8, 13, 24, 0.72)); border: 1px solid var(--hairline-dark, rgba(243, 246, 250, 0.2)); backdrop-filter: blur(12px); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65); } .ds-rail-head { padding: 12px 18px; border-bottom: 1px solid var(--hairline-dark, rgba(243, 246, 250, 0.2)); display: flex; align-items: center; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--silver, #c9d2df); } .ds-rail-dot { width: 7px; height: 7px; background: var(--crimson, #e03b2a); display: inline-block; } .ds-rail-tracks { display: flex; flex-direction: column; } .ds-rail-item { width: 100%; text-align: left; background: transparent; border: none; border-bottom: 1px solid rgba(243, 246, 250, 0.12); padding: 14px 18px; display: grid; grid-template-columns: 36px minmax(0, 1fr) auto; gap: 12px; align-items: center; cursor: pointer; transition: background 0.18s ease, padding-left 0.2s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-rail-item:hover, .ds-rail-active { background: linear-gradient(90deg, rgba(34, 88, 214, 0.28) 0%, rgba(123, 233, 216, 0.08) 100%); padding-left: 22px; } .ds-rail-item:focus-visible, .ds-mini-btn:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-rail-item:active { background: rgba(34, 88, 214, 0.36); } .ds-rail-num { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--mint-mist, #7be9d8); } .ds-rail-name { display: block; font-family: 'Michroma', sans-serif; font-size: 0.86rem; letter-spacing: 0.08em; color: #ffffff; } .ds-rail-sub { display: block; margin-top: 2px; font-family: 'Barlow', sans-serif; font-size: 0.82rem; color: var(--ash, #8f9cad); } .ds-rail-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--silver, #c9d2df); } .ds-rail-preview { padding: 16px 18px 18px; background: rgba(3, 5, 10, 0.76); } .ds-rail-desc { margin: 0; font-family: 'Barlow', sans-serif; font-size: 0.88rem; line-height: 1.54; color: var(--silver, #c9d2df); } .ds-rail-foot { margin-top: 14px; padding-top: 12px; border-top: 1px solid rgba(243, 246, 250, 0.12); display: flex; align-items: center; justify-content: space-between; gap: 10px; } .ds-rail-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--ash, #8f9cad); } .ds-mini-btn { padding: 6px 12px; font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; background: transparent; color: var(--pearl, #f3f6fa); border: 1px solid var(--hairline-strong, rgba(243, 246, 250, 0.42)); cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-mini-btn:hover { background: var(--pearl, #f3f6fa); color: var(--black, #000000); border-color: var(--pearl, #f3f6fa); } .ds-mini-btn:active { background: var(--mint-mist, #7be9d8); border-color: var(--mint-mist, #7be9d8); color: var(--black, #000000); }"
+      "refersTo": "sh3-dossier",
+      "description": "Signature Silent Hill 3 right-column spotlight memo box pairing a rust gradient header, oxidized-blood pip, numbered tracks, and dashed preview footer.",
+      "html": "<aside class=\"ds-dossier\"><div class=\"ds-dossier-head\"><span>MEMO // DESTAQUES GITHUB</span><span class=\"ds-blood-pip\" aria-hidden=\"true\"></span></div><div class=\"ds-dossier-tracks\"><button type=\"button\" class=\"ds-dossier-row ds-dossier-active\"><span class=\"ds-dossier-idx\">01.</span><span><span class=\"ds-dossier-name\">JARVIS</span><span class=\"ds-dossier-sub\">assistente de IA local</span></span><span class=\"ds-dossier-tag\">★ 1</span></button><button type=\"button\" class=\"ds-dossier-row\"><span class=\"ds-dossier-idx\">02.</span><span><span class=\"ds-dossier-name\">Kari</span><span class=\"ds-dossier-sub\">leitor de mangás fullstack</span></span><span class=\"ds-dossier-tag\">DEMO</span></button></div><div class=\"ds-dossier-preview\"><p class=\"ds-dossier-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local com voz em pt-BR e interface HUD web.</p><div class=\"ds-dossier-foot\"><span class=\"ds-dossier-meta\">★ 1 · UPD OUT 2026</span><div class=\"ds-dossier-actions\"><button class=\"ds-mini-btn\" type=\"button\">REPO ↗</button></div></div></div></aside>",
+      "css": ".ds-dossier { max-width: 430px; background: rgba(9, 7, 6, 0.88); border: 1px solid rgba(200, 164, 92, 0.34); box-shadow: inset 0 0 38px rgba(0, 0, 0, 0.92), 0 24px 56px rgba(0, 0, 0, 0.85); } .ds-dossier-head { padding: 12px 18px; background: linear-gradient(90deg, rgba(58, 31, 18, 0.65) 0%, rgba(16, 12, 9, 0.92) 100%); border-bottom: 1px solid rgba(200, 164, 92, 0.3); display: flex; align-items: center; justify-content: space-between; font-family: 'Special Elite', monospace; font-size: 0.8rem; letter-spacing: 0.1em; color: var(--bone-hi, #f0e9da); } .ds-blood-pip { width: 8px; height: 8px; background: var(--blood-oxidized, #8c2318); border: 1px solid rgba(240, 233, 218, 0.4); display: inline-block; } .ds-dossier-tracks { display: flex; flex-direction: column; } .ds-dossier-row { width: 100%; text-align: left; background: transparent; border: none; border-bottom: 1px solid rgba(200, 164, 92, 0.16); padding: 13px 18px; display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 12px; align-items: center; cursor: pointer; transition: background 0.16s ease; } .ds-dossier-row:hover, .ds-dossier-active { background: linear-gradient(90deg, rgba(108, 53, 26, 0.34) 0%, rgba(18, 14, 11, 0.85) 100%); } .ds-dossier-row:focus-visible, .ds-mini-btn:focus-visible { outline: 2px solid var(--gold-dirty, #c8a45c); outline-offset: 3px; } .ds-dossier-row:active { background: rgba(108, 53, 26, 0.48); } .ds-dossier-idx { font-family: 'Special Elite', monospace; font-size: 0.8rem; font-variant-numeric: tabular-nums; color: var(--gold-dirty, #c8a45c); } .ds-dossier-name { display: block; font-family: 'Antonio', sans-serif; font-weight: 700; font-size: 1.15rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bone-hi, #f0e9da); } .ds-dossier-sub { display: block; font-family: 'Spectral', Georgia, serif; font-style: italic; font-size: 0.86rem; color: var(--bone-ash, #9a8f7d); } .ds-dossier-tag { font-family: 'Courier Prime', monospace; font-size: 0.76rem; font-variant-numeric: tabular-nums; color: var(--gold-dirty, #c8a45c); } .ds-dossier-preview { padding: 16px 18px 18px; background: rgba(5, 4, 3, 0.92); } .ds-dossier-desc { margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 0.92rem; line-height: 1.54; color: var(--bone, #d4cab7); } .ds-dossier-foot { margin-top: 13px; padding-top: 11px; border-top: 1px dashed rgba(200, 164, 92, 0.25); display: flex; align-items: center; justify-content: space-between; gap: 10px; } .ds-dossier-meta { font-family: 'Courier Prime', monospace; font-size: 0.76rem; font-variant-numeric: tabular-nums; color: var(--bone-ash, #9a8f7d); } .ds-mini-btn { padding: 6px 12px; font-family: 'Antonio', sans-serif; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase; background: rgba(16, 12, 9, 0.9); color: var(--bone-hi, #f0e9da); border: 1px solid rgba(212, 202, 183, 0.38); cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-mini-btn:hover { background: var(--gold-dirty, #c8a45c); color: var(--black, #040302); border-color: var(--gold-dirty, #c8a45c); } .ds-mini-btn:active { background: var(--bone-hi, #f0e9da); color: var(--black, #040302); }"
     },
     {
-      "name": "Clinical Phase Stack Tags",
+      "name": "Fog World Stack Tags",
       "kind": "chip",
-      "refersTo": "phase-tag",
-      "description": "Sharp zero-radius mono skill tags on the #f3f6f7 Phase Paradox light spread with glacial seafoam-tinted core highlights.",
-      "html": "<div class=\"ds-phase-wrap\"><div class=\"ds-phase-label\">Core &amp; Web</div><div class=\"ds-phase-tags\"><span class=\"ds-phase-tag ds-phase-core\">Python</span><span class=\"ds-phase-tag ds-phase-core\">FastAPI</span><span class=\"ds-phase-tag ds-phase-core\">React / Vite</span><span class=\"ds-phase-tag\">JavaScript</span><span class=\"ds-phase-tag\">WebAssembly</span></div></div>",
-      "css": ".ds-phase-wrap { padding: 20px; background: var(--phase-ground, #f3f6f7); color: var(--phase-ink, #10161e); border-left: 1px solid var(--phase-rule, rgba(16, 22, 30, 0.16)); } .ds-phase-label { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--phase-muted, #536274); margin-bottom: 10px; } .ds-phase-tags { display: flex; flex-wrap: wrap; gap: 8px; } .ds-phase-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; padding: 5px 11px; color: var(--phase-ink, #10161e); background: rgba(255, 255, 255, 0.76); border: 1px solid rgba(16, 22, 30, 0.24); transition: border-color 0.16s ease, background 0.16s ease; } .ds-phase-tag:hover { border-color: var(--phase-ink, #10161e); background: #ffffff; } .ds-phase-core { background: var(--phase-mint-tint, rgba(91, 220, 200, 0.18)); border-color: rgba(12, 114, 103, 0.45); color: #083d37; font-weight: 500; }"
+      "refersTo": "sh2-tag",
+      "description": "Sharp zero-radius Courier Prime skill chips on the #d7dec3 Silent Hill 2 Fog World spread with sickly acid-olive core accents and ink inversion on hover.",
+      "html": "<div class=\"ds-fog-wrap\"><div class=\"ds-fog-label\">Core &amp; Web</div><div class=\"ds-fog-tags\"><span class=\"ds-sh2-tag ds-sh2-core\">Python</span><span class=\"ds-sh2-tag ds-sh2-core\">FastAPI</span><span class=\"ds-sh2-tag ds-sh2-core\">React / Vite</span><span class=\"ds-sh2-tag\">JavaScript</span><span class=\"ds-sh2-tag\">WebAssembly</span></div></div>",
+      "css": ".ds-fog-wrap { padding: 20px; background: var(--sh2-cream, #d7dec3); color: var(--sh2-ink, #11150e); border-left: 1px solid var(--sh2-rule, rgba(17, 21, 14, 0.26)); } .ds-fog-label { font-family: 'Special Elite', monospace; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sh2-body, #252c1f); margin-bottom: 9px; } .ds-fog-tags { display: flex; flex-wrap: wrap; gap: 7px; } .ds-sh2-tag { font-family: 'Courier Prime', monospace; font-size: 0.8rem; padding: 5px 10px; color: var(--sh2-ink, #11150e); background: rgba(242, 246, 232, 0.72); border: 1px solid rgba(17, 21, 14, 0.34); transition: background 0.16s ease, color 0.16s ease; } .ds-sh2-tag:hover { background: var(--sh2-ink, #11150e); color: var(--sh2-bloom, #e6ebd7); } .ds-sh2-tag:focus-visible { outline: 2px solid var(--sh2-ink, #11150e); outline-offset: 3px; } .ds-sh2-tag:active { opacity: 0.85; } .ds-sh2-core { background: rgba(156, 165, 120, 0.34); border-color: var(--sh2-ink, #11150e); font-weight: 700; }"
     },
     {
-      "name": "Noir Filter Tabs & Live Sync Bar",
+      "name": "Otherworld Filter Tabs & Live Sync Bar",
       "kind": "chip",
       "refersTo": "filter-pill",
-      "description": "Hairline noir repository filter controls paired with a mint-bordered GitHub Live Sync refresh button.",
-      "html": "<div class=\"ds-noir-toolbar\"><div class=\"ds-filter-tabs\" role=\"tablist\"><button class=\"ds-filter-pill ds-filter-active\" type=\"button\" role=\"tab\" aria-selected=\"true\">Todos</button><button class=\"ds-filter-pill\" type=\"button\" role=\"tab\" aria-selected=\"false\">Destaques</button><button class=\"ds-filter-pill\" type=\"button\" role=\"tab\" aria-selected=\"false\">Com Demo ao Vivo</button></div><button class=\"ds-sync-btn\" type=\"button\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><path d=\"M21 12a9 9 0 1 1-2.64-6.36\"/><polyline points=\"21 3 21 9 15 9\"/></svg><span>GITHUB LIVE SYNC</span></button></div>",
-      "css": ".ds-noir-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 12px 0 16px; background: var(--void, #05070c); border-bottom: 1px solid rgba(243, 246, 250, 0.14); } .ds-filter-tabs { display: inline-flex; flex-wrap: wrap; gap: 8px; } .ds-filter-pill { padding: 8px 16px; background: transparent; color: var(--ash, #8f9cad); border: 1px solid rgba(243, 246, 250, 0.18); font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer; transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease; } .ds-filter-pill:hover { color: #ffffff; border-color: var(--hairline-strong, rgba(243, 246, 250, 0.42)); } .ds-filter-pill:focus-visible, .ds-sync-btn:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-filter-pill:active, .ds-sync-btn:active { opacity: 0.85; } .ds-filter-active { background: var(--pearl, #f3f6fa); color: var(--black, #000000); border-color: var(--pearl, #f3f6fa); } .ds-filter-active:hover { color: var(--black, #000000); } .ds-sync-btn { display: inline-flex; align-items: center; gap: 9px; padding: 8px 14px; background: transparent; color: var(--mint-mist, #7be9d8); border: 1px solid rgba(123, 233, 216, 0.38); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.1em; cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-sync-btn:hover { background: rgba(123, 233, 216, 0.12); border-color: var(--mint-mist, #7be9d8); color: #ffffff; }"
+      "description": "Dashed-rule Otherworld toolbar pairing condensed Antonio filter buttons with a dirty-gold Courier Prime GitHub Live Sync button.",
+      "html": "<div class=\"ds-sh3-toolbar\"><div class=\"ds-filter-tabs\" role=\"tablist\"><button class=\"ds-filter-pill ds-filter-active\" type=\"button\" role=\"tab\" aria-selected=\"true\">Todos</button><button class=\"ds-filter-pill\" type=\"button\" role=\"tab\" aria-selected=\"false\">Destaques</button><button class=\"ds-filter-pill\" type=\"button\" role=\"tab\" aria-selected=\"false\">Com Demo ao Vivo</button></div><button class=\"ds-sync-btn\" type=\"button\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><path d=\"M21 12a9 9 0 1 1-2.64-6.36\"/><polyline points=\"21 3 21 9 15 9\"/></svg><span>GITHUB LIVE SYNC</span></button></div>",
+      "css": ".ds-sh3-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 12px 0 16px; background: var(--void, #070605); border-bottom: 1px dashed var(--rule-rust, rgba(200, 164, 92, 0.24)); } .ds-filter-tabs { display: inline-flex; flex-wrap: wrap; gap: 8px; } .ds-filter-pill { padding: 8px 16px; background: rgba(12, 9, 7, 0.82); color: var(--bone-ash, #9a8f7d); border: 1px solid rgba(200, 164, 92, 0.24); font-family: 'Antonio', sans-serif; font-weight: 700; font-size: 0.88rem; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-filter-pill:hover { color: var(--bone-hi, #f0e9da); border-color: var(--gold-dirty, #c8a45c); } .ds-filter-pill:focus-visible, .ds-sync-btn:focus-visible { outline: 2px solid var(--gold-dirty, #c8a45c); outline-offset: 3px; } .ds-filter-pill:active, .ds-sync-btn:active { opacity: 0.85; } .ds-filter-active { background: var(--bone-hi, #f0e9da); color: var(--black, #040302); border-color: var(--gold-dirty, #c8a45c); } .ds-filter-active:hover { color: var(--black, #040302); } .ds-sync-btn { display: inline-flex; align-items: center; gap: 9px; padding: 8px 14px; background: rgba(12, 9, 7, 0.85); color: var(--gold-dirty, #c8a45c); border: 1px solid rgba(200, 164, 92, 0.42); font-family: 'Courier Prime', monospace; font-size: 0.78rem; letter-spacing: 0.08em; cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-sync-btn:hover { background: rgba(108, 53, 26, 0.42); color: var(--bone-hi, #f0e9da); border-color: var(--bone-hi, #f0e9da); }"
     },
     {
-      "name": "Featured Disc-Sleeve Plate",
+      "name": "Corroded Evidence Plate",
       "kind": "card",
-      "refersTo": "disc-plate",
-      "description": "Atmospheric PS2 disc-sleeve spotlight card with cobalt-to-teal banner, Michroma heading, ruled metadata strip, and accent stack tags.",
-      "html": "<article class=\"ds-disc-plate\"><div class=\"ds-plate-banner\"><span class=\"ds-plate-id\"><svg class=\"ds-plate-icon\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"9\" stroke-dasharray=\"4 3\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3\"/></svg>DISC 01 // AI</span><span class=\"ds-plate-id\">OUT 2026</span></div><div class=\"ds-plate-body\"><h3 class=\"ds-plate-h3\">JARVIS<span class=\"ds-plate-sub\">assistente de IA local</span></h3><div class=\"ds-plate-meta\"><span class=\"ds-star-val\">★ 1</span><span>Python</span></div><p class=\"ds-plate-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local: voz em pt-BR, pesquisa web com fontes citadas e interface HUD web.</p><div class=\"ds-plate-tags\"><span class=\"ds-disc-tag ds-disc-accent\">Python</span><span class=\"ds-disc-tag ds-disc-accent\">Qwen3.5</span><span class=\"ds-disc-tag\">Whisper STT</span><span class=\"ds-disc-tag\">Piper TTS</span></div><div class=\"ds-plate-actions\"><button class=\"ds-plate-btn\" type=\"button\">REPO ↗</button></div></div></article>",
-      "css": ".ds-disc-plate { max-width: 380px; display: flex; flex-direction: column; background: rgba(9, 14, 26, 0.84); border: 1px solid rgba(243, 246, 250, 0.22); overflow: hidden; transition: transform 0.24s var(--ease-expo, cubic-bezier(0.16, 1, 0.3, 1)), border-color 0.2s ease, box-shadow 0.24s ease; } .ds-disc-plate:hover { transform: translateY(-4px); border-color: rgba(243, 246, 250, 0.65); box-shadow: 0 22px 48px rgba(0, 0, 0, 0.68); } .ds-plate-banner { padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(125deg, rgba(14, 35, 86, 0.86) 0%, rgba(7, 14, 30, 0.94) 62%, rgba(18, 66, 72, 0.54) 100%); border-bottom: 1px solid rgba(243, 246, 250, 0.18); } .ds-plate-id { display: inline-flex; align-items: center; gap: 10px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; letter-spacing: 0.14em; color: var(--pearl, #f3f6fa); } .ds-plate-icon { color: var(--mint-mist, #7be9d8); } .ds-plate-body { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 14px; } .ds-plate-h3 { margin: 0; font-family: 'Michroma', sans-serif; font-weight: 400; font-size: 1.25rem; letter-spacing: 0.08em; color: #ffffff; } .ds-plate-sub { display: block; margin-top: 6px; font-family: 'Jura', sans-serif; font-weight: 500; font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mint-mist, #7be9d8); } .ds-plate-meta { display: flex; align-items: center; justify-content: space-between; padding: 8px 0; border-top: 1px solid rgba(243, 246, 250, 0.12); border-bottom: 1px solid rgba(243, 246, 250, 0.12); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--ash, #8f9cad); } .ds-star-val { color: var(--pearl, #f3f6fa); } .ds-plate-desc { margin: 0; font-family: 'Barlow', sans-serif; font-size: 0.94rem; line-height: 1.62; color: var(--silver, #c9d2df); } .ds-plate-tags { display: flex; flex-wrap: wrap; gap: 6px; } .ds-disc-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; padding: 3px 9px; color: var(--silver, #c9d2df); border: 1px solid rgba(243, 246, 250, 0.2); background: rgba(255, 255, 255, 0.03); } .ds-disc-accent { color: var(--mint-mist, #7be9d8); border-color: rgba(123, 233, 216, 0.34); } .ds-plate-actions { display: flex; gap: 8px; padding-top: 8px; } .ds-plate-btn { padding: 6px 12px; font-family: 'Jura', sans-serif; font-weight: 600; font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; background: transparent; color: var(--pearl, #f3f6fa); border: 1px solid var(--hairline-strong, rgba(243, 246, 250, 0.42)); cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-plate-btn:hover { background: var(--pearl, #f3f6fa); color: var(--black, #000000); border-color: var(--pearl, #f3f6fa); } .ds-plate-btn:focus-visible { outline: 2px solid var(--mint-mist, #7be9d8); outline-offset: 3px; } .ds-plate-btn:active { background: var(--mint-mist, #7be9d8); border-color: var(--mint-mist, #7be9d8); color: var(--black, #000000); }"
+      "refersTo": "evidence-plate",
+      "description": "Featured Silent Hill 3 repository card with rust-to-sepia file header, smeared Antonio title, dashed metadata bar, ochre stack tags, and deep inset vignette.",
+      "html": "<article class=\"ds-evidence-plate\"><div class=\"ds-evidence-banner\"><span class=\"ds-evidence-id\"><svg class=\"ds-evidence-icon\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"9\" stroke-dasharray=\"4 3\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3\"/></svg>FILE 01 // AI</span><span>OUT 2026</span></div><div class=\"ds-evidence-body\"><h3 class=\"ds-evidence-h3\">JARVIS<span class=\"ds-evidence-sub\">assistente de IA local</span></h3><div class=\"ds-evidence-meta\"><span class=\"ds-star-val\">★ 1</span><span>Python</span></div><p class=\"ds-evidence-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local: voz em pt-BR, pesquisa web com fontes citadas e interface HUD web.</p><div class=\"ds-evidence-tags\"><span class=\"ds-evidence-tag ds-evidence-ochre\">Python</span><span class=\"ds-evidence-tag ds-evidence-ochre\">Qwen3.5</span><span class=\"ds-evidence-tag\">Whisper STT</span><span class=\"ds-evidence-tag\">Piper TTS</span></div><div class=\"ds-evidence-actions\"><button class=\"ds-plate-btn\" type=\"button\">REPO ↗</button></div></div></article>",
+      "css": ".ds-evidence-plate { max-width: 380px; display: flex; flex-direction: column; background: rgba(11, 8, 6, 0.90); border: 1px solid rgba(200, 164, 92, 0.30); box-shadow: inset 0 0 42px rgba(0, 0, 0, 0.88), 0 18px 44px rgba(0, 0, 0, 0.76); transition: transform 0.22s var(--ease-raw, cubic-bezier(0.22, 1, 0.36, 1)), border-color 0.18s ease; } .ds-evidence-plate:hover { transform: translateY(-4px); border-color: var(--gold-dirty, #c8a45c); } .ds-evidence-banner { padding: 13px 18px; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(125deg, rgba(64, 32, 16, 0.74) 0%, rgba(16, 11, 8, 0.95) 68%, rgba(82, 59, 38, 0.42) 100%); border-bottom: 1px solid rgba(200, 164, 92, 0.26); font-family: 'Special Elite', monospace; font-size: 0.78rem; font-variant-numeric: tabular-nums; letter-spacing: 0.08em; color: var(--bone-hi, #f0e9da); } .ds-evidence-id { display: inline-flex; align-items: center; gap: 9px; } .ds-evidence-icon { color: var(--gold-dirty, #c8a45c); } .ds-evidence-body { padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 13px; } .ds-evidence-h3 { margin: 0; font-family: 'Antonio', sans-serif; font-weight: 700; font-size: 1.65rem; line-height: 1.04; letter-spacing: 0.08em; text-transform: uppercase; color: var(--bone-hi, #f0e9da); text-shadow: -8px 0 12px rgba(200, 164, 92, 0.26), 0 2px 5px #000000; } .ds-evidence-sub { display: block; margin-top: 5px; font-family: 'Special Elite', monospace; font-weight: 400; font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold-dirty, #c8a45c); text-shadow: none; } .ds-evidence-meta { display: flex; align-items: center; justify-content: space-between; padding: 7px 0; border-top: 1px dashed rgba(200, 164, 92, 0.24); border-bottom: 1px dashed rgba(200, 164, 92, 0.24); font-family: 'Courier Prime', monospace; font-size: 0.76rem; font-variant-numeric: tabular-nums; color: var(--bone-ash, #9a8f7d); } .ds-star-val { color: var(--gold-dirty, #c8a45c); font-weight: 700; } .ds-evidence-desc { margin: 0; font-family: 'Spectral', Georgia, serif; font-size: 0.96rem; line-height: 1.62; color: var(--bone, #d4cab7); } .ds-evidence-tags { display: flex; flex-wrap: wrap; gap: 6px; } .ds-evidence-tag { font-family: 'Courier Prime', monospace; font-size: 0.76rem; padding: 3px 8px; color: var(--bone, #d4cab7); border: 1px solid rgba(212, 202, 183, 0.24); background: rgba(20, 15, 11, 0.75); } .ds-evidence-ochre { color: var(--gold-dirty, #c8a45c); border-color: rgba(200, 164, 92, 0.42); } .ds-evidence-actions { display: flex; gap: 8px; padding-top: 8px; } .ds-plate-btn { padding: 6px 12px; font-family: 'Antonio', sans-serif; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.14em; text-transform: uppercase; background: rgba(16, 12, 9, 0.9); color: var(--bone-hi, #f0e9da); border: 1px solid rgba(212, 202, 183, 0.38); cursor: pointer; transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease; } .ds-plate-btn:hover { background: var(--gold-dirty, #c8a45c); color: var(--black, #040302); border-color: var(--gold-dirty, #c8a45c); } .ds-plate-btn:focus-visible { outline: 2px solid var(--gold-dirty, #c8a45c); outline-offset: 3px; } .ds-plate-btn:active { background: var(--bone-hi, #f0e9da); color: var(--black, #040302); }"
     }
   ],
   "narrative": {
-    "northStar": "PS2 Cover Art Editorial (2000–2003)",
-    "overview": "Every section behaves like a high-craft physical PlayStation 2 PAL box sleeve and manual booklet from 2000–2003, anchored at the viewport top by a jet-black (`#000000`) console banner, a razor-sharp `1px` white separator, and a split `[PAL|BR]` region stamp. The page alternates intentionally between two photographic polarities drawn directly from four reference sleeves: nocturnal atmospheric spreads (`Project ZERO`, `Dead or Alive 2`, `Silent Hill 3`) bathed in spectral cobalt bloom, vertical fluted-glass ribs, and fine 35mm film grain, contrasted against a clinical, luminous `Phase Paradox` light spread (`#f3f6f7`) etched with glacial seafoam-mint wireframe mist and Swiss-strict hairline rules.\n\nThis system explicitly rejects the previously attempted Win98 beveled-window purple-gradient build, liquid-chrome 3D widgets, decorative `_ □ ×` chrome buttons, neon SaaS pill cards, and rounded container clichés. Print-editorial restraint replaces chrome ornament: sharp `0px` corners, wide-tracked `Michroma` and `Jura` titling, crisp `1px` hairline dividers, and a single `7px`–`8px` crimson micro-stamp (`#e03b2a`) guide recruiters cleanly from the hero Disc Index rail through live-synced GitHub projects and contact channels.",
+    "northStar": "Fog World & Otherworld (PS2 Survival Horror 2001–2003)",
+    "overview": "Every section behaves like a weathered early-2000s PlayStation 2 survival-horror sleeve, save-memo screen, and physical manual spread, deliberately splitting the portfolio into two opposing psychological realities. The Hero, Projects archive, and Contact close inhabit the visceral *Silent Hill 3* Otherworld: crushed ink blacks (`#040302`, `#070605`), oxidized rust (`#3a1f12`, `#6c351a`), sepia-ochre gold (`#9c7a40`, `#c8a45c`), corroded plaster-and-steel photography (`assets/sh3-otherworld.jpg`), aggressive edge vignettes, and horizontal camera-shake golden smears across distressed bone-white typography. Interrupting that darkness, the `#sobre` profile shifts abruptly into the eerie high-key *Silent Hill 2* Fog World: overexposed greenish-cream (`#e6ebd7`, `#d7dec3`), sickly olive-moss shadows (`#9ca578`, `#5d6a49`, `#343d29`), blurred double-exposure fog photography (`assets/sh2-fog.jpg`), scratched 16mm monitor lines, and condensed charcoal ink display type threaded with chaotic analog wire hairlines and a translucent blurred ghost echo.\n\nThis system explicitly rejects glossy cyber-noir cobalt/mint palettes, frosted glassmorphism cards, rounded SaaS pills, Win98 beveled-window chrome, and decorative 3D widgets. Raw analog degradation replaces polish: fixed coarse 35mm SVG fractal-noise grain (`0.11`), subtle vertical film scratches (`0.16`), sharp `0px` orthogonal boxes (broken only by a single `22px` circular `18` PS2 rating dot), dashed ochre ledger rules, and distressed typewriter memos guide recruiters cleanly from the live GitHub Evidence Dossier to featured repositories and direct contact channels.",
     "keyCharacteristics": [
-      "Iconic jet-black (`#000000`) fixed `52px` PlayStation 2 header banner sealed by a `1px` white bottom rule (`rgba(255, 255, 255, 0.86)`) and an inverted `[PAL|BR]` monochrome box.",
-      "Dual-polarity editorial rhythm: nocturnal cobalt-void spreads (`#05070c` with `#0e2356` / `#2258d6` spectral blooms) sandwiching a clinical `Phase Paradox` white-glacial spread (`#f3f6f7` with `#10161e` ink and `#0c7267` deep mint accents).",
-      "Atmospheric print finishes layered behind zero-radius hairline grids: DOA2 vertical fluted-glass ribs (`18px` hero, `28px` projects), frosted cobalt title bands (`backdrop-filter: blur(6px)`), translucent seafoam wireframe backdrop (`#sobre`), and fixed `5.5%` 35mm SVG fractal-noise film grain.",
-      "Four-font typographic discipline uniting `Michroma` extended display, wide-tracked `Jura` subheads and actions, `Barlow` reading prose, and `JetBrains Mono` tabular colophon metadata.",
-      "Singular `7px`–`8px` square crimson registration marks (`#e03b2a`) punctuating major editorial anchors without competing against the cobalt-and-mint spectrum."
+      "Fixed `52px` (`50px` mobile) crushed-black (`#040302`) PS2 survival-horror top banner sealed by a `1px` bone divider (`rgba(212, 202, 183, 0.62)`), a split monochrome `[PAL|BR]` box, and a circular `18` oxidized-blood rating dot (`#8c2318`).",
+      "Dual-world tonal polarity: dark visceral *Silent Hill 3* Otherworld spreads (`#040302` / `#070605` with rust `#6c351a`, dirty gold `#c8a45c`, and desaturated bone `#f0e9da`) framing a claustrophobic high-key *Silent Hill 2* Fog World spread (`#d7dec3` / `#e6ebd7` with charcoal `#11150e` and dark moss `#343d29`).",
+      "Authentic 35mm/16mm analog overlays layered globally and per-spread: fixed fractal-noise grain (`0.11` overlay), vertical film scratches and horizontal scanlines (`0.16`), corroded metal plates (`assets/sh3-otherworld.jpg`), blurred fog plates (`assets/sh2-fog.jpg`), and chaotic SVG wire threads across `#sobre`.",
+      "Four-font literary-and-analog voice uniting condensed `Antonio` display titles, distressed `Special Elite` typewriter memos, `Spectral` serif reading prose, and tabular `Courier Prime` navigation and archive metadata.",
+      "Surgical `8px × 8px` oxidized-blood square registration pips (`#8c2318`) marking the Evidence Dossier, Status memo, Projects sync header, and colophon footer without overwhelming the rust-and-ochre spectrum."
     ],
     "rules": [
       {
-        "name": "The Dual-Polarity Spread Rule",
-        "body": "Dark noir spreads (`#05070c` / `#000000`) use cool pearl-and-silver inks (`#f3f6fa`, `#c9d2df`) with luminous mint (`#7be9d8`) and spectral cobalt (`#2258d6`) accents, while the clinical `Phase Paradox` light spread (`#f3f6f7`) strictly switches to charcoal-slate inks (`#10161e`, `#2c3746`, `#536274`) and deep seafoam mint (`#0c7267`). Never place luminous `#7be9d8` text or dark-spread silver inks directly on `#f3f6f7`; audit by verifying every light-spread element uses `--phase-*` or `--mint-deep` tokens.",
+        "name": "The Dual-World Polarity Rule",
+        "body": "Otherworld sections (`.sh3-hero`, `.sh3-projects`, `.sh3-contact`, `.ps2-top`, `footer`) operate exclusively on crushed blacks (`#040302`, `#070605`), desaturated bone (`#f0e9da`, `#d4cab7`, `#9a8f7d`), oxidized rust (`#3a1f12`, `#6c351a`), and dirty ochre-gold (`#9c7a40`, `#c8a45c`), whereas the Fog World `#sobre` section (`.sh2-fog`) strictly switches to greenish-cream high-key surfaces (`#e6ebd7`, `#d7dec3`), sickly moss-olive accents (`#9ca578`, `#5d6a49`, `#343d29`), and charcoal-ink copy (`#11150e`, `#252c1f`). Audit by confirming no dirty-gold or pale-bone ink leaks onto `.sh2-fog` and no fog-cream fills appear inside Otherworld surfaces.",
         "section": "colors"
       },
       {
-        "name": "The Crimson Micro-Stamp Rule",
-        "body": "Reserve `#e03b2a` (`--crimson`) exclusively for `7px`–`8px` square editorial registration markers (`.rail-dot`, `.crimson-mark`) placed at most once per major header or colophon bar. Never apply crimson to button fills, large borders, or body typography so it retains its physical PS2 sleeve-stamp authority.",
+        "name": "The Oxidized Blood Registration Rule",
+        "body": "Confine `#8c2318` (`--blood-oxidized`) strictly to the `8px × 8px` `.blood-pip` square stamps (at most one per header, status memo, or colophon bar) and the single `22px` circular `18` `.rating-dot` in the top banner. Never use red for CTA fills, prose highlights, or broad borders so its dried-stamp restraint remains intact.",
         "section": "colors"
       },
       {
-        "name": "The Spectral Bloom Boundary Rule",
-        "body": "Confine soft `#2258d6` (`--cobalt`) luminous glows strictly to display headings (`.hero-title`, `.noir-head h2`, `.contact-box h2`) and background atmosphere (`.noir-projects`, `.contact-scrim`). Keep body prose, metadata tables, and interactive buttons completely free of colored outer box-glows.",
+        "name": "The Dirty-Gold Smear Boundary Rule",
+        "body": "Reserve horizontal dirty-ochre/rust `text-shadow` camera-shake smears (`-20px`/`22px` hero, `-14px`/`14px` projects, `-22px`/`22px` contact) exclusively for `Antonio` display titles, the topbar brand mark, and featured plate headings. Keep `Spectral` prose, `Special Elite` memos, and `Courier Prime` metadata crisp without horizontal bleed.",
         "section": "colors"
       },
       {
-        "name": "The Wide-Tracked Editorial Voice Rule",
-        "body": "Pair extended `Michroma` display titles (`0.08em`–`0.18em` tracking) exclusively with wide-tracked uppercase `Jura` subheads and controls (`0.14em`–`0.34em`), while keeping multi-sentence `Barlow` prose at natural `0em` tracking and `50ch`–`62ch` line measures.",
+        "name": "The Four-Voice Survival-Horror Cast Rule",
+        "body": "Assign each of the four fonts a non-overlapping narrative role: `Antonio` (700, uppercase) for condensed display headlines, buttons, and titles; `Special Elite` (400) for distressed typewriter memos, subtitles, and index prefixes; `Spectral` (400/600) for literary body prose; and `Courier Prime` (400/700, `tabular-nums`) for topbar navigation, timestamps, `[PAL|BR]` stamps, and repository metadata. Never set multi-sentence prose in `Antonio` or `Special Elite`.",
         "section": "typography"
       },
       {
-        "name": "The Tabular Colophon Rule",
-        "body": "Every ticking clock, disc number, repository total, star count, and push date (`00:00:00`, `DISC 01 // AI`, `01`–`04`, `UPD OUT 2026`) must use `JetBrains Mono` with `font-variant-numeric: tabular-nums` (`.tabular`) so live updates and sync refreshes never shift surrounding columns.",
+        "name": "The Tabular Archive Ledger Rule",
+        "body": "Pair every live clock reading, star count, file counter, repository total, and update date (`00:00:00`, `FILE 01 // AI`, `★ 1`, `OUT 2026`) with `.tabular` (`font-variant-numeric: tabular-nums`) so live ticks and GitHub API syncs never jitter column alignment.",
         "section": "typography"
       },
       {
-        "name": "The Atmosphere-Behind-Hairlines Rule",
-        "body": "Every photographic backdrop, fluted-glass streak, radial ambient glow, and 35mm film grain layer must stay strictly `pointer-events: none` beneath foreground hairlines and glass scrims so texture enriches mood without ever obscuring text contrast or intercepting clicks.",
+        "name": "The Analog Film-Behind-Content Rule",
+        "body": "Keep all full-bleed artwork plates (`sh3-otherworld.jpg`, `sh2-fog.jpg`), directional vignettes, the `.sh2-bloom-veil` scanline/scratch overlay, and global `.analog-grain` (`0.11`) / `.analog-scratches` (`0.16`) overlays strictly `pointer-events: none` so physical degradation enriches mood without blocking clicks or collapsing text contrast.",
         "section": "elevation"
       }
     ],
     "dos": [
-      "Do keep the fixed `52px` (`50px` mobile) PlayStation 2 top banner pure jet black (`#000000`) with a crisp `1px` white bottom border (`rgba(255, 255, 255, 0.86)`) and the inverted `[PAL|BR]` monochrome region box.",
-      "Do preserve strict `0px` orthogonal corners across every button, tag, plate, filter pill, rail, and registration mark, relying on `1px` hairlines and `2px` left accent rules for structure.",
-      "Do enforce strict dual-polarity color separation: use `--void` (`#05070c`), `--pearl` (`#f3f6fa`), `--silver` (`#c9d2df`), `--cobalt` (`#2258d6`), and `--mint-mist` (`#7be9d8`) on dark spreads, and switch exclusively to `--phase-ground` (`#f3f6f7`), `--phase-ink` (`#10161e`), `--phase-body` (`#2c3746`), and `--mint-deep` (`#0c7267`) on the clinical light spread.",
-      "Do pair `Michroma` display titles with wide-tracked uppercase `Jura` subheads/buttons, natural-tracking `Barlow` prose, and tabular `JetBrains Mono` (`font-variant-numeric: tabular-nums`) metadata.",
-      "Do limit `#e03b2a` (`--crimson`) exclusively to `7px`–`8px` square registration stamps (`.rail-dot`, `.crimson-mark`) placed sparingly at major editorial anchors.",
-      "Do keep all photographic backgrounds, fluted-glass streaks, scrims, and the `5.5%` 35mm SVG film grain strictly `pointer-events: none`, and honor `prefers-reduced-motion: reduce` for hero parallax, typing loops, cursor blinking, and smooth scrolling."
+      "Do preserve the fixed `52px` (`50px` mobile) crushed-black (`#040302`) PS2 top banner with its `1px` bone divider (`rgba(212, 202, 183, 0.62)`), zero-radius `[PAL|BR]` box, and single `22px` circular `18` oxidized-blood `.rating-dot` (`#8c2318`).",
+      "Do maintain strict dual-world palette separation: use `--black` (`#040302`), `--void` (`#070605`), `--rust` (`#6c351a`), `--gold-dirty` (`#c8a45c`), and `--bone-hi` (`#f0e9da`) on Otherworld spreads, and switch exclusively to `--sh2-cream` (`#d7dec3`), `--sh2-bloom` (`#e6ebd7`), `--sh2-olive-acid` (`#9ca578`), `--sh2-moss-dark` (`#343d29`), `--sh2-ink` (`#11150e`), and `--sh2-body` (`#252c1f`) inside `#sobre`.",
+      "Do enforce `0px` orthogonal corners across all buttons, plates, tags, visors, dossiers, and blood pips, keeping `border-radius: 50%` restricted solely to `.rating-dot`.",
+      "Do keep each font locked to its narrative voice: `Antonio` for condensed uppercase display/actions, `Special Elite` for distressed typewriter memos/visors, `Spectral` for Portuguese reading prose, and tabular `Courier Prime` (`font-variant-numeric: tabular-nums`) for navigation, clocks, tags, and archive counts.",
+      "Do confine `#8c2318` (`--blood-oxidized`) to `8px × 8px` `.blood-pip` registration marks and the `22px` `.rating-dot`, and confine horizontal dirty-gold/rust camera-shake `text-shadow` smears to display headings and plate titles.",
+      "Do keep all photographic plates (`assets/sh3-otherworld.jpg`, `assets/sh2-fog.jpg`), vignettes, `.sh2-bloom-veil`, `.sh2-wire-svg`, `.analog-grain` (`0.11`), and `.analog-scratches` (`0.16`) strictly `pointer-events: none`, and honor `prefers-reduced-motion: reduce` for hero drift, title tremor, typing loops, cursor blink, and smooth scroll."
     ],
     "donts": [
-      "Don't reintroduce rejected Win98 1px directional bevel windows, decorative `_ □ ×` chrome titlebars, purple/violet neon gradients, or spinning 3D WebGL chrome widgets.",
-      "Don't add `border-radius` pills, rounded cards, or heavy colored drop-shadow glows around buttons and project plates.",
-      "Don't place bright `--mint-mist` (`#7be9d8`) text, outlines, or low-contrast silver inks on top of the `#f3f6f7` clinical `Phase Paradox` light spread; use `--mint-deep` (`#0c7267`) and `--phase-ink` (`#10161e`) instead.",
-      "Don't use `Michroma` or `JetBrains Mono` for multi-sentence body paragraphs, or drop readable metadata labels below `0.75rem` (`12px`).",
-      "Don't animate layout-thrashing properties or `transition: all`; animate explicit properties (`transform`, `background`, `color`, `border-color`, `box-shadow`, `padding-left`) with `var(--ease-expo)` or fast `0.16s`–`0.24s` ease transitions.",
-      "Don't fabricate unverified project metrics, star counts, or demos; every repository plate, spotlight rail item, and manual tracklist row must bind to live GitHub sync, `repos.json`, or verified `FALLBACK_REPOS` data."
+      "Don't reintroduce rejected spectral-cobalt/glacial-mint palettes, frosted `backdrop-filter` glass cards, rounded SaaS pills, Win98 beveled windows, or spinning WebGL chrome widgets.",
+      "Don't leak dirty-gold (`#c8a45c`), rust (`#6c351a`), or bone-white (`#f0e9da`) text onto the `#d7dec3` Fog World spread, or drop `:focus-visible` contrast by omitting the `.sh2-fog :focus-visible` `--sh2-ink` override.",
+      "Don't use `Antonio` or `Special Elite` for multi-sentence body paragraphs, or set readable archive metadata below `0.75rem` (`12px`).",
+      "Don't apply `border-radius` to buttons, evidence plates, filter tabs, or stack chips, and don't add saturated outer neon glows around interactive controls.",
+      "Don't animate layout-reflowing properties (`padding-left`, `width`, `height`) or `transition: all`; prefer compositor-safe `transform`, `opacity`, `background`, `color`, and `border-color` transitions with `var(--ease-raw)` (`cubic-bezier(0.22, 1, 0.36, 1)`).",
+      "Don't fabricate project metrics, star counts, or demos; every Evidence Dossier option, Evidence Plate, and Ledger Row must bind to live GitHub REST sync, `repos.json`, or verified `FALLBACK_REPOS`."
     ]
   }
 }

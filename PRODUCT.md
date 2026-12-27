@@ -34,7 +34,7 @@ Hosted as a static GitHub Pages site (`https://prk071.github.io/`), kept fresh b
 ## Brand Commitments
 
 - Name / Handle: **Luiz Gabriel de Andrade Souza** / **PRK-071**.
-- Binding visual reference provided by user (4 PS2 cover-art references: *Phase Paradox*, *Project ZERO*, *Dead or Alive 2*, and *Silent Hill 3*): 2000–2003 Japanese PlayStation 2 editorial cover-art aesthetic — iconic jet-black PS2 top banner with 1px white rule and `PAL | BR` stamp, dark grainy obsidian-cobalt spreads with vertical fluted-glass refraction, frosted title band, glacial mint-cyan wireframe mist, tiny crimson publisher accent, and a contrasting stark clinical luminous-white *Phase Paradox* spread (zero purple dashboard bars or rounded SaaS pills).
+- Binding visual reference provided by user (early-2000s PS2 survival horror — combining *Silent Hill 2* & *Silent Hill 3*): raw, analog, imperfect survival-horror aesthetic pairing Direction 2 (*Silent Hill 3* visceral industrial: crushed blacks, oxidized rust brown, sepia, dirty ochre gold, pale bone, heavy grunge/grain, aggressive vignette, weathered white typography with dirty-gold horizontal camera-shake blur) on Hero/Projects/Contact with Direction 1 (*Silent Hill 2* psychological ethereal fog: sickly moss/olive greens, overexposed greenish-cream high-key bloom, scratched 16mm film lines, blurred double-exposure edges, condensed black typography with chaotic wire/cobweb threads and translucent ghost echo) on About.
 
 ## Evidence on Hand
 

@@ -1,343 +1,382 @@
 ---
 name: "Luiz Gabriel — PRK-071"
-description: "Dual-polarity 2000–2003 PlayStation 2 cover-art editorial system pairing a jet-black PAL banner and spectral-cobalt noir spreads with a clinical glacial-mint Phase Paradox light spread."
+description: "Dual-world 2001–2003 PS2 survival-horror portfolio system pairing visceral Silent Hill 3 Otherworld darkness (crushed blacks, oxidized rust, dirty ochre-gold smears) with an eerie high-key Silent Hill 2 Fog World spread."
 colors:
-  cobalt-deep: "#0e2356"
-  cobalt: "#2258d6"
-  cobalt-mist: "#7eb2ff"
-  mint-mist: "#7be9d8"
-  mint-deep: "#0c7267"
-  phase-mint-tint: "rgba(91, 220, 200, 0.18)"
-  crimson: "#e03b2a"
-  black: "#000000"
-  void: "#05070c"
-  pearl: "#f3f6fa"
-  pure-white: "#ffffff"
-  silver: "#c9d2df"
-  ash: "#8f9cad"
-  glass-panel: "rgba(8, 13, 24, 0.72)"
-  hairline-dark: "rgba(243, 246, 250, 0.2)"
-  hairline-strong: "rgba(243, 246, 250, 0.42)"
-  phase-ground: "#f3f6f7"
-  phase-ink: "#10161e"
-  phase-body: "#2c3746"
-  phase-muted: "#536274"
-  phase-rule: "rgba(16, 22, 30, 0.16)"
+  rust-dark: "#3a1f12"
+  rust: "#6c351a"
+  sepia: "#523b26"
+  ochre: "#9c7a40"
+  gold-dirty: "#c8a45c"
+  sh2-olive-acid: "#9ca578"
+  sh2-moss: "#5d6a49"
+  sh2-moss-dark: "#343d29"
+  blood-oxidized: "#8c2318"
+  black: "#040302"
+  void: "#070605"
+  soot: "#120e0b"
+  bone-hi: "#f0e9da"
+  bone: "#d4cab7"
+  bone-ash: "#9a8f7d"
+  rule-rust: "rgba(200, 164, 92, 0.24)"
+  rule-bone: "rgba(240, 233, 218, 0.34)"
+  sh2-bloom: "#e6ebd7"
+  sh2-cream: "#d7dec3"
+  sh2-ink: "#11150e"
+  sh2-body: "#252c1f"
+  sh2-rule: "rgba(17, 21, 14, 0.26)"
 typography:
-  display:
-    fontFamily: "'Michroma', sans-serif"
-    fontSize: "clamp(2.1rem, 4.35vw, 3.65rem)"
+  display-otherworld:
+    fontFamily: "'Antonio', sans-serif"
+    fontSize: "clamp(2.9rem, 6vw, 5.15rem)"
+    fontWeight: 700
+    lineHeight: 0.96
+    letterSpacing: "0.12em"
+  display-surname:
+    fontFamily: "'Special Elite', monospace"
+    fontSize: "clamp(1rem, 1.9vw, 1.42rem)"
     fontWeight: 400
-    lineHeight: 1.12
-    letterSpacing: "0.14em"
-  display-sub:
-    fontFamily: "'Jura', sans-serif"
-    fontSize: "clamp(1rem, 1.85vw, 1.48rem)"
-    fontWeight: 400
-    letterSpacing: "0.34em"
-  headline-phase:
-    fontFamily: "'Jura', sans-serif"
-    fontSize: "clamp(2.1rem, 4.2vw, 3.25rem)"
-    fontWeight: 300
-    letterSpacing: "0.28em"
-  headline-noir:
-    fontFamily: "'Michroma', sans-serif"
-    fontSize: "clamp(1.85rem, 3.6vw, 2.75rem)"
-    fontWeight: 400
-    letterSpacing: "0.18em"
-  title:
-    fontFamily: "'Michroma', sans-serif"
-    fontSize: "1.25rem"
-    fontWeight: 400
+    letterSpacing: "0.22em"
+  headline-fog:
+    fontFamily: "'Antonio', sans-serif"
+    fontSize: "clamp(2.5rem, 5vw, 3.9rem)"
+    fontWeight: 700
+    lineHeight: 0.94
+    letterSpacing: "0.04em"
+  headline-otherworld:
+    fontFamily: "'Antonio', sans-serif"
+    fontSize: "clamp(2.4rem, 4.6vw, 3.6rem)"
+    fontWeight: 700
+    lineHeight: 0.95
+    letterSpacing: "0.12em"
+  title-plate:
+    fontFamily: "'Antonio', sans-serif"
+    fontSize: "1.65rem"
+    fontWeight: 700
+    lineHeight: 1.04
     letterSpacing: "0.08em"
   subhead:
-    fontFamily: "'Jura', sans-serif"
-    fontSize: "0.92rem"
-    fontWeight: 600
-    letterSpacing: "0.22em"
+    fontFamily: "'Antonio', sans-serif"
+    fontSize: "1.15rem"
+    fontWeight: 700
+    letterSpacing: "0.12em"
   body:
-    fontFamily: "'Barlow', sans-serif"
-    fontSize: "1rem"
+    fontFamily: "'Spectral', Georgia, serif"
+    fontSize: "16.5px"
     fontWeight: 400
     lineHeight: 1.62
-  nav-action:
-    fontFamily: "'Jura', sans-serif"
-    fontSize: "0.84rem"
-    fontWeight: 600
-    letterSpacing: "0.2em"
-  mono-visor:
-    fontFamily: "'JetBrains Mono', monospace"
-    fontSize: "0.94rem"
+  action-display:
+    fontFamily: "'Antonio', sans-serif"
+    fontSize: "0.96rem"
+    fontWeight: 700
+    letterSpacing: "0.16em"
+  typewriter-visor:
+    fontFamily: "'Special Elite', monospace"
+    fontSize: "0.96rem"
     fontWeight: 400
+  typewriter-meta:
+    fontFamily: "'Special Elite', monospace"
+    fontSize: "0.8rem"
+    fontWeight: 400
+    letterSpacing: "0.1em"
+  mono-nav:
+    fontFamily: "'Courier Prime', monospace"
+    fontSize: "0.8rem"
+    fontWeight: 400
+    letterSpacing: "0.2em"
   mono-meta:
-    fontFamily: "'JetBrains Mono', monospace"
-    fontSize: "0.75rem"
-    fontWeight: 500
-    letterSpacing: "0.14em"
+    fontFamily: "'Courier Prime', monospace"
+    fontSize: "0.76rem"
+    fontWeight: 400
+    letterSpacing: "0.08em"
     fontFeature: "tnum"
 rounded:
   none: "0px"
+  full: "50%"
 spacing:
   xs: "8px"
-  sm: "14px"
+  sm: "12px"
   md: "18px"
   lg: "24px"
-  xl: "36px"
-  2xl: "52px"
+  xl: "34px"
+  2xl: "50px"
   section-mobile: "72px"
-  section: "108px"
+  section: "112px"
 components:
-  ps2-banner:
+  ps2-top:
     backgroundColor: "{colors.black}"
-    textColor: "{colors.silver}"
+    textColor: "{colors.bone}"
     height: "52px"
-    padding: "0 36px"
-  pal-box:
+    padding: "0 34px"
+  pal-stamp:
     backgroundColor: "{colors.black}"
-    textColor: "{colors.pure-white}"
+    textColor: "{colors.bone-hi}"
     typography: "{typography.mono-meta}"
     rounded: "{rounded.none}"
-    padding: "4px 8px"
+    padding: "4px 7px"
+  rating-dot:
+    backgroundColor: "{colors.blood-oxidized}"
+    textColor: "{colors.bone-hi}"
+    rounded: "{rounded.full}"
+    size: "22px"
   button-primary:
-    backgroundColor: "{colors.pearl}"
+    backgroundColor: "{colors.bone-hi}"
     textColor: "{colors.black}"
-    typography: "{typography.nav-action}"
+    typography: "{typography.action-display}"
     rounded: "{rounded.none}"
-    padding: "13px 26px"
+    padding: "12px 24px"
   button-primary-hover:
-    backgroundColor: "{colors.pure-white}"
-  button-hairline:
-    backgroundColor: "rgba(5, 9, 18, 0.56)"
-    textColor: "{colors.pearl}"
-    typography: "{typography.nav-action}"
+    backgroundColor: "{colors.gold-dirty}"
+    textColor: "{colors.black}"
+  button-iron:
+    backgroundColor: "rgba(12, 9, 7, 0.84)"
+    textColor: "{colors.bone-hi}"
+    typography: "{typography.action-display}"
     rounded: "{rounded.none}"
-    padding: "13px 26px"
-  button-hairline-hover:
-    backgroundColor: "rgba(243, 246, 250, 0.14)"
-    textColor: "{colors.pure-white}"
+    padding: "12px 24px"
+  button-iron-hover:
+    backgroundColor: "rgba(108, 53, 26, 0.45)"
+    textColor: "#ffffff"
   contact-button:
-    backgroundColor: "rgba(5, 8, 16, 0.72)"
-    textColor: "{colors.pearl}"
-    typography: "{typography.nav-action}"
+    backgroundColor: "rgba(12, 9, 7, 0.88)"
+    textColor: "{colors.bone-hi}"
+    typography: "{typography.action-display}"
     rounded: "{rounded.none}"
     padding: "13px 24px"
     width: "164px"
   contact-button-hover:
-    backgroundColor: "{colors.pearl}"
+    backgroundColor: "{colors.bone-hi}"
     textColor: "{colors.black}"
-  role-visor:
-    textColor: "#eef4fa"
-    typography: "{typography.mono-visor}"
+  type-visor:
+    backgroundColor: "rgba(6, 5, 4, 0.86)"
+    textColor: "{colors.bone-hi}"
+    typography: "{typography.typewriter-visor}"
     rounded: "{rounded.none}"
-    padding: "6px 0 6px 14px"
-    height: "34px"
-  hero-index-rail:
-    backgroundColor: "{colors.glass-panel}"
-    textColor: "{colors.silver}"
+    padding: "8px 14px"
+    height: "40px"
+  sh3-dossier:
+    backgroundColor: "rgba(9, 7, 6, 0.88)"
+    textColor: "{colors.bone}"
     rounded: "{rounded.none}"
-  disc-plate:
-    backgroundColor: "rgba(9, 14, 26, 0.84)"
-    textColor: "{colors.silver}"
+  evidence-plate:
+    backgroundColor: "rgba(11, 8, 6, 0.90)"
+    textColor: "{colors.bone}"
     rounded: "{rounded.none}"
-    padding: "22px 22px 24px"
+    padding: "20px 20px 22px"
   filter-pill:
-    backgroundColor: "transparent"
-    textColor: "{colors.ash}"
+    backgroundColor: "rgba(12, 9, 7, 0.82)"
+    textColor: "{colors.bone-ash}"
     rounded: "{rounded.none}"
     padding: "8px 16px"
   filter-pill-active:
-    backgroundColor: "{colors.pearl}"
+    backgroundColor: "{colors.bone-hi}"
     textColor: "{colors.black}"
-  phase-tag:
-    backgroundColor: "rgba(255, 255, 255, 0.76)"
-    textColor: "{colors.phase-ink}"
+  sync-button:
+    backgroundColor: "rgba(12, 9, 7, 0.85)"
+    textColor: "{colors.gold-dirty}"
+    typography: "{typography.mono-meta}"
     rounded: "{rounded.none}"
-    padding: "5px 11px"
-  phase-tag-core:
-    backgroundColor: "{colors.phase-mint-tint}"
-    textColor: "#083d37"
+    padding: "8px 14px"
+  sync-button-hover:
+    backgroundColor: "rgba(108, 53, 26, 0.42)"
+    textColor: "{colors.bone-hi}"
+  sh2-tag:
+    backgroundColor: "rgba(242, 246, 232, 0.72)"
+    textColor: "{colors.sh2-ink}"
+    rounded: "{rounded.none}"
+    padding: "5px 10px"
+  sh2-tag-hover:
+    backgroundColor: "{colors.sh2-ink}"
+    textColor: "{colors.sh2-bloom}"
+  sh2-tag-core:
+    backgroundColor: "rgba(156, 165, 120, 0.34)"
+    textColor: "{colors.sh2-ink}"
 ---
 
 # Design System: Luiz Gabriel — PRK-071
 
 ## Overview
 
-**Creative North Star: "PS2 Cover Art Editorial (2000–2003)"**
+**Creative North Star: "Fog World & Otherworld (PS2 Survival Horror 2001–2003)"**
 
-Every section behaves like a high-craft physical PlayStation 2 PAL box sleeve and manual booklet from 2000–2003, anchored at the viewport top by a jet-black (`#000000`) console banner, a razor-sharp `1px` white separator, and a split `[PAL|BR]` region stamp. The page alternates intentionally between two photographic polarities drawn directly from four reference sleeves: nocturnal atmospheric spreads (`Project ZERO`, `Dead or Alive 2`, `Silent Hill 3`) bathed in spectral cobalt bloom, vertical fluted-glass ribs, and fine 35mm film grain, contrasted against a clinical, luminous `Phase Paradox` light spread (`#f3f6f7`) etched with glacial seafoam-mint wireframe mist and Swiss-strict hairline rules.
+Every section behaves like a weathered early-2000s PlayStation 2 survival-horror sleeve, save-memo screen, and physical manual spread, deliberately splitting the portfolio into two opposing psychological realities. The Hero, Projects archive, and Contact close inhabit the visceral *Silent Hill 3* Otherworld: crushed ink blacks (`#040302`, `#070605`), oxidized rust (`#3a1f12`, `#6c351a`), sepia-ochre gold (`#9c7a40`, `#c8a45c`), corroded plaster-and-steel photography (`assets/sh3-otherworld.jpg`), aggressive edge vignettes, and horizontal camera-shake golden smears across distressed bone-white typography. Interrupting that darkness, the `#sobre` profile shifts abruptly into the eerie high-key *Silent Hill 2* Fog World: overexposed greenish-cream (`#e6ebd7`, `#d7dec3`), sickly olive-moss shadows (`#9ca578`, `#5d6a49`, `#343d29`), blurred double-exposure fog photography (`assets/sh2-fog.jpg`), scratched 16mm monitor lines, and condensed charcoal ink display type threaded with chaotic analog wire hairlines and a translucent blurred ghost echo.
 
-This system explicitly rejects the previously attempted Win98 beveled-window purple-gradient build, liquid-chrome 3D widgets, decorative `_ □ ×` chrome buttons, neon SaaS pill cards, and rounded container clichés. Print-editorial restraint replaces chrome ornament: sharp `0px` corners, wide-tracked `Michroma` and `Jura` titling, crisp `1px` hairline dividers, and a single `7px`–`8px` crimson micro-stamp (`#e03b2a`) guide recruiters cleanly from the hero Disc Index rail through live-synced GitHub projects and contact channels.
+This system explicitly rejects glossy cyber-noir cobalt/mint palettes, frosted glassmorphism cards, rounded SaaS pills, Win98 beveled-window chrome, and decorative 3D widgets. Raw analog degradation replaces polish: fixed coarse 35mm SVG fractal-noise grain (`0.11`), subtle vertical film scratches (`0.16`), sharp `0px` orthogonal boxes (broken only by a single `22px` circular `18` PS2 rating dot), dashed ochre ledger rules, and distressed typewriter memos guide recruiters cleanly from the live GitHub Evidence Dossier to featured repositories and direct contact channels.
 
 **Key Characteristics:**
-- Iconic jet-black (`#000000`) fixed `52px` PlayStation 2 header banner sealed by a `1px` white bottom rule (`rgba(255, 255, 255, 0.86)`) and an inverted `[PAL|BR]` monochrome box.
-- Dual-polarity editorial rhythm: nocturnal cobalt-void spreads (`#05070c` with `#0e2356` / `#2258d6` spectral blooms) sandwiching a clinical `Phase Paradox` white-glacial spread (`#f3f6f7` with `#10161e` ink and `#0c7267` deep mint accents).
-- Atmospheric print finishes layered behind zero-radius hairline grids: DOA2 vertical fluted-glass ribs (`18px` hero, `28px` projects), frosted cobalt title bands (`backdrop-filter: blur(6px)`), translucent seafoam wireframe backdrop (`#sobre`), and fixed `5.5%` 35mm SVG fractal-noise film grain.
-- Four-font typographic discipline uniting `Michroma` extended display, wide-tracked `Jura` subheads and actions, `Barlow` reading prose, and `JetBrains Mono` tabular colophon metadata.
-- Singular `7px`–`8px` square crimson registration marks (`#e03b2a`) punctuating major editorial anchors without competing against the cobalt-and-mint spectrum.
+- Fixed `52px` (`50px` mobile) crushed-black (`#040302`) PS2 survival-horror top banner sealed by a `1px` bone divider (`rgba(212, 202, 183, 0.62)`), a split monochrome `[PAL|BR]` box, and a circular `18` oxidized-blood rating dot (`#8c2318`).
+- Dual-world tonal polarity: dark visceral *Silent Hill 3* Otherworld spreads (`#040302` / `#070605` with rust `#6c351a`, dirty gold `#c8a45c`, and desaturated bone `#f0e9da`) framing a claustrophobic high-key *Silent Hill 2* Fog World spread (`#d7dec3` / `#e6ebd7` with charcoal `#11150e` and dark moss `#343d29`).
+- Authentic 35mm/16mm analog overlays layered globally and per-spread: fixed fractal-noise grain (`0.11` overlay), vertical film scratches and horizontal scanlines (`0.16`), corroded metal plates (`assets/sh3-otherworld.jpg`), blurred fog plates (`assets/sh2-fog.jpg`), and chaotic SVG wire threads across `#sobre`.
+- Four-font literary-and-analog voice uniting condensed `Antonio` display titles, distressed `Special Elite` typewriter memos, `Spectral` serif reading prose, and tabular `Courier Prime` navigation and archive metadata.
+- Surgical `8px × 8px` oxidized-blood square registration pips (`#8c2318`) marking the Evidence Dossier, Status memo, Projects sync header, and colophon footer without overwhelming the rust-and-ochre spectrum.
 
 ## Colors
 
-A disciplined dual-polarity palette pairing nocturnal spectral cobalt (`#0e2356` / `#2258d6`) and glacial mint (`#7be9d8`) against abyssal dark spreads, inverted into crisp charcoal ink (`#10161e`) and clinical deep mint (`#0c7267`) on a luminous white-mist paper plane, punctuated by a tiny crimson registration stamp (`#e03b2a`).
+A weathered dual-world analog palette pairing crushed blacks, oxidized rust, dirty ochre-gold, and desaturated bone across dark Otherworld spreads with sickly moss-olive and blown-out greenish-cream ink surfaces inside the Fog World profile, punctuated by a restrained oxidized-blood stamp.
 
 ### Primary
-- **Cobalt Deep** (`#0e2356` / `--cobalt-deep`): Deep nocturnal blue wash driving the frosted `.doa-title-band` (`rgba(14, 35, 86, 0.42)`), featured `.disc-plate-banner` header gradient (`0.86`), and closing `.contact-scrim` radial aura (`0.34`).
-- **Spectral Cobalt** (`#2258d6` / `--cobalt`): Luminous `Project ZERO` spectral halo powering `.hero-title` vertical text bloom (`0.72`–`0.78`), `.noir-projects` ambient radial glow (`0.22`), `.noir-head h2` and `.contact-box h2` light bleed, and hover washes on `.rail-item` (`0.28`) and `.manual-row` (`0.14`).
-- **Cobalt Mist** (`#7eb2ff` / `--cobalt-mist`): Icy cobalt highlight reserved for the `>_` terminal prompt inside `.role-visor`.
+- **Oxidized Rust Dark** (`#3a1f12` / `--rust-dark`): Deep corroded iron base driving the left stop of the `.dossier-head` gradient (`rgba(58, 31, 18, 0.65)`).
+- **Oxidized Rust** (`#6c351a` / `--rust`): Visceral industrial rust powering the `2px` left edge of `.type-visor`, lateral title smear shadows (`rgba(108, 53, 26, 0.45–0.65)`), hovered `.btn.iron` (`0.45`), `.sync-btn:hover` (`0.42`), `.dossier-row` active/hover washes (`0.34`), and `.ledger-row:hover` (`0.22`).
+- **Corroded Sepia** (`#523b26` / `--sepia`): Muted brown-ochre tail of the `.evidence-banner` diagonal header wash (`rgba(82, 59, 38, 0.42)`).
+- **Weathered Ochre** (`#9c7a40` / `--ochre`): Mid-value aged brass used for hero `<strong>` underline decoration, hovered scrollbar thumb, dark-spread text selection (`rgba(156, 122, 64, 0.42)`), and surname camera-shake shadow (`0.45`).
+- **Dirty Gold** (`#c8a45c` / `--gold-dirty`): Primary Otherworld interactive accent for global `:focus-visible` outlines (`2px`), caret color, topnav underline reveals, surname display text, visor prompt and cursor, `.btn.primary:hover` fill, `.dossier-idx`, `.dossier-tag`, `.sync-btn` ink, `.evidence-icon`, `.star-val`, `.evidence-tag.ochre`, `.ledger-head`, `.ledger-num`, horizontal display smears, and footer link hover.
 
 ### Secondary
-- **Glacial Mint Mist** (`#7be9d8` / `--mint-mist`): High-luminance seafoam accent across dark spreads: `PRK071` wordmark numerals, nav underline reveals, global `:focus-visible` outlines (`2px solid`), text caret, `.role-visor` left border and cursor, `.btn.primary:hover` border, disc indices, `.sync-btn` ink/border, featured subtitles, accent tags, and footer link hover.
-- **Clinical Mint Deep** (`#0c7267` / `--mint-deep`): High-contrast dark seafoam accent calibrated for the light `Phase Paradox` spread: `2px` `.phase-status-note` left accent bar, `01`–`04` `.phase-idx` row numbers, and `.phase-tag.core` border (`rgba(12, 114, 103, 0.45)`).
-- **Phase Mint Tint** (`rgba(91, 220, 200, 0.18)` / `--phase-mint-tint`): Translucent glacial wash marking core stack tags (`.phase-tag.core`: `Python`, `FastAPI`, `React / Vite`, paired with `#083d37` ink) on the clinical light spread.
+- **Sickly Acid Olive** (`#9ca578` / `--sh2-olive-acid`): Overcast greenish-olive tint marking core stack tags (`.sh2-tag.core`: `rgba(156, 165, 120, 0.34)`) inside the Fog World profile.
+- **Fog World Moss** (`#5d6a49` / `--sh2-moss`): Mid-tone mossy green driving Fog World text selection highlights (`.sh2-fog ::selection` at `rgba(93, 106, 73, 0.38)`).
+- **Deep Fog Moss** (`#343d29` / `--sh2-moss-dark`): High-contrast dark olive ink for numbered focus prefixes (`01.`–`04.` `.sh2-idx`) and outer `.sh2-bloom-veil` edge vignette darkening (`rgba(52, 61, 41, 0.42)` desktop / `0.38` mobile).
 
 ### Tertiary
-- **Silent Hill Crimson** (`#e03b2a` / `--crimson`): Surgical editorial micro-stamp rendered exclusively as `7px × 7px` (`.rail-dot`) or `8px × 8px` (`.crimson-mark`) unrounded squares anchoring the Disc Index header, hero colophon, Status subhead, Projects sync status, and footer colophon.
+- **Oxidized Blood** (`#8c2318` / `--blood-oxidized`): Dried crimson registration ink reserved exclusively for `8px × 8px` `.blood-pip` squares (outlined in `rgba(240, 233, 218, 0.4)`) and the single `22px` circular `18` `.rating-dot` badge in the top banner.
 
 ### Neutral
-- **Pure Banner Black** (`#000000` / `--black`): Solid PlayStation 2 top banner bar, `#contato` base ground, footer bar, scrollbar track, `.pal-box` code fill, and inverted high-contrast ink on pearl buttons and active filter pills.
-- **Noir Void** (`#05070c` / `--void`): Primary dark document ground (`html`, `body`, `.hero`, `.noir-projects`).
-- **Pearl Ink** (`#f3f6fa` / `--pearl`): Primary cool-white ink on dark spreads, solid fill for `.btn.primary`, `.filter-pill.active`, `.mini-btn.live`, hovered `.contact-btn`, and footer barcode bars.
-- **Pure White** (`#ffffff`): Peak contrast ink for the `PRK071` banner wordmark, `[PAL|BR]` box framing and inverted region fill, noir section headings, hovered primary CTA fill, and active hover text peaks.
-- **Silver Copy** (`#c9d2df` / `--silver`): Primary long-form reading ink across dark spreads (navigation links, hero description, Disc Index preview copy, project summaries, colophon metadata, and contact text).
-- **Ash Metadata** (`#8f9cad` / `--ash`): De-emphasized slate-grey for secondary labels (`PORTFOLIO EDITION`, live clock, rail subtitles, repository update dates, inactive filter pills, and footer colophon text).
-- **Frosted Panel Glass** (`rgba(8, 13, 24, 0.72)` / `--glass-panel`): Translucent dark housing for `.hero-index-rail` paired with `backdrop-filter: blur(12px)`.
-- **Hairline Dark** (`rgba(243, 246, 250, 0.2)` / `--hairline-dark`): Subtle `1px` perimeter rules on the Disc Index rail, empty-state panels, and subtle card boundaries.
-- **Hairline Strong** (`rgba(243, 246, 250, 0.42)` / `--hairline-strong`): High-clarity `1px` editorial rules framing `.noir-head`, `.manual-index`, `.contact-box`, and hairline/contact buttons.
-- **Clinical Phase Ground** (`#f3f6f7` / `--phase-ground`): Luminous cool-white background of the `Phase Paradox` `#sobre` spread, layered beneath the translucent seafoam wireframe artwork plate (`ps2-phase-mist.jpg` at `0.92` opacity).
-- **Clinical Phase Ink** (`#10161e` / `--phase-ink`): Primary deep charcoal ink for the `#sobre` display heading, `1px` header divider, subheadings, and default `.phase-tag` labels.
-- **Clinical Phase Body** (`#2c3746` / `--phase-body`): Comfortable dark slate reading ink for biographical paragraphs and numbered focus items on `#f3f6f7`.
-- **Clinical Phase Muted** (`#536274` / `--phase-muted`): Technical grey-slate for `PROFILE // FULLSTACK & AI`, revision stamps, and stack group labels (`Core & Web`, `IA Local & Voz`, `Automação & Infra`).
-- **Clinical Phase Rule** (`rgba(16, 22, 30, 0.16)` / `--phase-rule`): Crisp `1px` hairline separating bio sections, focus list rows, and the right-hand stack matrix on the light spread.
+- **Crushed Black** (`#040302` / `--black`): Solid ground for `html`, `.ps2-top`, `.sh3-hero`, `.sh3-contact`, `footer`, scrollbar track, and inverted ink on bone-white buttons, `[PAL|BR]` region badge, and active filter pills.
+- **Otherworld Void** (`#070605` / `--void`): Primary document `body` and `.sh3-projects` background ground.
+- **Charred Soot** (`#120e0b` / `--soot`): Deep charcoal-umber interior tone used for `.dossier-row:hover` and `.dossier-row.active` trailing gradient washes (`rgba(18, 14, 11, 0.85)`).
+- **Bone Highlight** (`#f0e9da` / `--bone-hi`): Peak desaturated parchment ink for Otherworld headlines, brand mark, primary button fills, active filter fills, plate titles, hovered contact buttons, and high-emphasis `<strong>` text.
+- **Desaturated Bone** (`#d4cab7` / `--bone`): Primary Otherworld body prose, topnav default text, dossier preview descriptions, project descriptions, ledger entries, and footer barcode bars.
+- **Bone Ash** (`#9a8f7d` / `--bone-ash`): Secondary faded-paper ink for `ARCHIVE // 2001–2026`, live clock, dossier subtitles, hero colophon, inactive filter pills, update dates, and footer colophon text.
+- **Rust Hairline Rule** (`rgba(200, 164, 92, 0.24)` / `--rule-rust`): Dashed `1px` dirty-gold divider under `.sh3-toolbar` and around `.projects-empty` boxes.
+- **Bone Hairline Rule** (`rgba(240, 233, 218, 0.34)` / `--rule-bone`): Solid `1px` structural rule separating `.sh3-head` and `.ledger-wrap`.
+- **Fog High-Key Bloom** (`#e6ebd7` / `--sh2-bloom`): Blown-out pale greenish-cream highlight used as inverted hover ink on `.sh2-tag:hover` and atmospheric halo behind `#sobre`.
+- **Fog Greenish Cream** (`#d7dec3` / `--sh2-cream`): Base ground color of the `.sh2-fog` (`#sobre`) section beneath `assets/sh2-fog.jpg`.
+- **Fog Charcoal Ink** (`#11150e` / `--sh2-ink`): Deep near-black organic ink for `.sh2-head h2`, chaotic wire SVG strokes, subheads, focus outlines inside `.sh2-fog`, `1px` header divider, `2px` status memo left bar, and `.sh2-tag` text/hover fills.
+- **Fog Olive Charcoal** (`#252c1f` / `--sh2-body`): Comfortable literary reading ink for `#sobre` biographical prose, `.sh2-meta`, numbered focus list items, and stack group labels.
+- **Fog Hairline Rule** (`rgba(17, 21, 14, 0.26)` / `--sh2-rule`): Crisp `1px` solid and dashed dividers structuring `.sh2-status-memo`, `.sh2-focus`, `.sh2-list`, and `.sh2-stack-col`.
 
 ### Named Rules
-**The Dual-Polarity Spread Rule.** Dark noir spreads (`#05070c` / `#000000`) use cool pearl-and-silver inks (`#f3f6fa`, `#c9d2df`) with luminous mint (`#7be9d8`) and spectral cobalt (`#2258d6`) accents, while the clinical `Phase Paradox` light spread (`#f3f6f7`) strictly switches to charcoal-slate inks (`#10161e`, `#2c3746`, `#536274`) and deep seafoam mint (`#0c7267`). Never place luminous `#7be9d8` text or dark-spread silver inks directly on `#f3f6f7`; audit by verifying every light-spread element uses `--phase-*` or `--mint-deep` tokens.
+**The Dual-World Polarity Rule.** Otherworld sections (`.sh3-hero`, `.sh3-projects`, `.sh3-contact`, `.ps2-top`, `footer`) operate exclusively on crushed blacks (`#040302`, `#070605`), desaturated bone (`#f0e9da`, `#d4cab7`, `#9a8f7d`), oxidized rust (`#3a1f12`, `#6c351a`), and dirty ochre-gold (`#9c7a40`, `#c8a45c`), whereas the Fog World `#sobre` section (`.sh2-fog`) strictly switches to greenish-cream high-key surfaces (`#e6ebd7`, `#d7dec3`), sickly moss-olive accents (`#9ca578`, `#5d6a49`, `#343d29`), and charcoal-ink copy (`#11150e`, `#252c1f`). Audit by confirming no dirty-gold or pale-bone ink leaks onto `.sh2-fog` and no fog-cream fills appear inside Otherworld surfaces.
 
-**The Crimson Micro-Stamp Rule.** Reserve `#e03b2a` (`--crimson`) exclusively for `7px`–`8px` square editorial registration markers (`.rail-dot`, `.crimson-mark`) placed at most once per major header or colophon bar. Never apply crimson to button fills, large borders, or body typography so it retains its physical PS2 sleeve-stamp authority.
+**The Oxidized Blood Registration Rule.** Confine `#8c2318` (`--blood-oxidized`) strictly to the `8px × 8px` `.blood-pip` square stamps (at most one per header, status memo, or colophon bar) and the single `22px` circular `18` `.rating-dot` in the top banner. Never use red for CTA fills, prose highlights, or broad borders so its dried-stamp restraint remains intact.
 
-**The Spectral Bloom Boundary Rule.** Confine soft `#2258d6` (`--cobalt`) luminous glows strictly to display headings (`.hero-title`, `.noir-head h2`, `.contact-box h2`) and background atmosphere (`.noir-projects`, `.contact-scrim`). Keep body prose, metadata tables, and interactive buttons completely free of colored outer box-glows.
+**The Dirty-Gold Smear Boundary Rule.** Reserve horizontal dirty-ochre/rust `text-shadow` camera-shake smears (`-20px`/`22px` hero, `-14px`/`14px` projects, `-22px`/`22px` contact) exclusively for `Antonio` display titles, the topbar brand mark, and featured plate headings. Keep `Spectral` prose, `Special Elite` memos, and `Courier Prime` metadata crisp without horizontal bleed.
 
 ## Typography
 
-**Display / Subhead / Body / Label-Mono Fonts:** `Michroma` (400) delivers wide-stance, futuristic 2001 console display typography for the hero name, brand wordmark, noir headings, and project titles; `Jura` (300, 400, 500, 600, 700) provides geometric, ultra-wide-tracked editorial elegance for the clinical section header, subheads, navigation, and uppercase buttons; `Barlow` (300, 400, 500, 600) anchors effortless Portuguese reading prose; `JetBrains Mono` (400, 500) enforces tabular precision across disc indices, timestamps, `[PAL|BR]` stamps, and stack chips.
+**Display / Typewriter / Body / Label-Mono Fonts:** `Antonio` (500, 700) provides tall, compressed industrial display titling and punchy uppercase controls reminiscent of 2001–2003 survival-horror box spines; `Special Elite` (400) delivers distressed analog typewriter ink for archive headers, save-memo indices, role visors, and project subtitles; `Spectral` (400, 500, 600, italic 400) grounds multi-sentence Portuguese prose with literary, haunted-novel legibility; `Courier Prime` (400, 700) supplies crisp tabular monospace discipline for topbar navigation, clocks, `[PAL|BR]` stamps, tags, and repository ledgers.
 
 ### Hierarchy
-- **Display** (`Michroma`, 400, `clamp(2.1rem, 4.35vw, 3.65rem)`, line-height `1.12`, tracking `0.14em` desktop / `0.08em` mobile, uppercase, `text-wrap: balance`): Hero primary title (`LUIZ GABRIEL`) in `#f6f9ff` with vertical `Project ZERO` spectral cobalt bloom.
-- **Display Subtitle** (`Jura`, 400, `clamp(1rem, 1.85vw, 1.48rem)`, tracking `0.34em` desktop / `0.2em` mobile, uppercase): Secondary surname lockup (`DE ANDRADE SOUZA`) in pale glacial mint (`#a9f5ea`) set directly beneath the display title.
-- **Headline — Clinical Phase** (`Jura`, 300, `clamp(2.1rem, 4.2vw, 3.25rem)`, tracking `0.28em` desktop / `0.16em` mobile, uppercase, `text-wrap: balance`): Light-spread section heading (`SOBRE MIM`) in `--phase-ink`, echoing `Phase Paradox` cover titling.
-- **Headline — Noir** (`Michroma`, 400, `clamp(1.85rem, 3.6vw, 2.75rem)`, tracking `0.18em`, uppercase, `text-wrap: balance`): Dark-spread section title (`PROJETOS`); the closing contact callout (`.contact-box h2`) scales slightly softer (`clamp(1.75rem, 3.6vw, 2.75rem)`, `0.14em` tracking) with split pearl-and-cobalt lateral halo.
-- **Title** (`Michroma`, 400, `1.25rem`, tracking `0.08em`, `overflow-wrap: anywhere`): Featured project disc-plate headings (`JARVIS`, `Kari`, `Ichthus`), paired with a `0.8rem` `Jura` (500, `0.18em` tracking) uppercase mint subtitle; secondary `.manual-name` rows step down to `0.96rem` (`0.06em`) and `.rail-name` items to `0.86rem` (`0.08em`).
-- **Subhead** (`Jura`, 600, `0.92rem`, tracking `0.22em`, uppercase): Clinical spread block titles (`QUEM SOU EU`, `STATUS`, `FOCO TÉCNICO`, `STACK & HABILIDADES`).
-- **Body** (`Barlow`, 400, `1rem` / `16px`, line-height `1.62`): Document default reading text (`1.05rem` in hero lead capped at `58ch`, `1.02rem` in clinical bio capped at `62ch`, `0.94rem` inside featured plates, `0.9rem` 2-line clamped in manual rows).
-- **Nav & Action Label** (`Jura`, 600, `0.84rem`, tracking `0.2em`, uppercase): Primary, hairline, and contact buttons; topbar `.ps2-nav button` uses `Jura` 500 at `0.82rem` (`0.22em` tracking; `0.75rem` / `0.12em` mobile), `.filter-pill` uses `0.78rem` (`0.18em`), and `.mini-btn` uses `0.75rem` (`0.14em`).
-- **Mono Visor** (`JetBrains Mono`, 400, `0.94rem`): Rotating engineering role phrase inside `.role-visor`.
-- **Mono Meta** (`JetBrains Mono`, 400–500, `0.75rem`, tracking `0.08em`–`0.14em`, `tabular-nums`): Live clock, `[PAL|BR]` region stamp, Disc Index numbers (`01`–`03`), hero colophon, sync counters, `.sync-btn`, disc tags, manual track numbers (`0.78rem`), skill chips (`0.78rem`), and footer colophon.
+- **Display — Otherworld** (`Antonio`, 700, `clamp(2.9rem, 6vw, 5.15rem)`, line-height `0.96`, tracking `0.12em`, uppercase, `text-wrap: balance`): Hero title (`LUIZ GABRIEL`) in `--bone-hi` over a blurred `clamp(3.6rem, 7.6vw, 6.4rem)` ghost echo, driven by horizontal dirty-gold/rust camera-shake shadows and a subtle stepped tremor.
+- **Display Surname** (`Special Elite`, 400, `clamp(1rem, 1.9vw, 1.42rem)`, tracking `0.22em`, uppercase): Distressed typewriter surname lockup (`DE ANDRADE SOUZA`) in `--gold-dirty` directly below the hero name.
+- **Headline — Fog World** (`Antonio`, 700, `clamp(2.5rem, 5vw, 3.9rem)`, line-height `0.94`, tracking `0.04em`, uppercase): Condensed charcoal heading (`SOBRE MIM`) in `--sh2-ink` backed by a blurred `clamp(3.6rem, 7.2vw, 5.8rem)` ghost echo and overlaid by chaotic `0.6px`–`1px` SVG wire threads.
+- **Headline — Otherworld** (`Antonio`, 700, `clamp(2.4rem, 4.6vw, 3.6rem)`, line-height `0.95`, tracking `0.12em`, uppercase): Dark-spread section title (`PROJETOS`) with dirty-gold/rust lateral smear and blurred ghost echo; `.contact-frame h2` scales at `clamp(2.25rem, 4.6vw, 3.5rem)` (`line-height: 1`, `0.12em` tracking) with `text-wrap: balance`.
+- **Plate Title** (`Antonio`, 700, `1.65rem`, line-height `1.04`, tracking `0.08em`, uppercase, `overflow-wrap: anywhere`): Featured Evidence Plate repository headings (`JARVIS`, `Kari`, `Ichthus`) paired with `0.8rem` `Special Elite` uppercase `--gold-dirty` subtitles.
+- **Subhead** (`Antonio`, 700, `1.15rem`, tracking `0.12em`, uppercase): Fog World section subheads (`QUEM SOU EU`, `STATUS`, `FOCO TÉCNICO`, `STACK & HABILIDADES`); `.brand-mark` sits at `1.25rem` (`0.16em`), `.dossier-name` at `1.15rem` (`0.08em`), and `.ledger-name` at `1.18rem` (`0.06em`).
+- **Body** (`Spectral`, 400, `16.5px`, line-height `1.62`): Document default serif prose (`1.08rem` in hero lead capped at `56ch` and contact intro capped at `50ch`, `1.04rem` in `#sobre` capped at `60ch`, `0.96rem` inside Evidence Plates, `0.92rem` 2-line clamped in ledger rows, and `0.86rem` italic in dossier subtitles).
+- **Action Display** (`Antonio`, 700, `0.96rem`, tracking `0.16em`, uppercase): Primary bone buttons (`.btn.primary`), weathered iron buttons (`.btn.iron`), and `.contact-btn` channels; `.filter-pill` steps to `0.88rem` (`0.14em`) and `.mini-btn` to `0.82rem` (`0.14em`).
+- **Typewriter Visor** (`Special Elite`, 400, `0.96rem`): Rotating engineering specialty readout inside `.type-visor`.
+- **Typewriter Meta** (`Special Elite`, 400, `0.8rem`, tracking `0.08em`–`0.12em`): `.brand-sub` (`0.78rem`), `.dossier-head`, `.dossier-idx`, `.sh2-meta`, `.sh2-idx` (`0.82rem`), `.sh2-group-label` (`0.78rem`), `.sh3-sync-meta`, `.evidence-banner` (`0.78rem`), `.ledger-head`, and `.ledger-num` (`0.82rem`).
+- **Mono Navigation** (`Courier Prime`, 400, `0.8rem`, tracking `0.2em` desktop / `0.76rem` and `0.12em` mobile, uppercase): Top banner section triggers (`Sobre`, `Projetos`, `Contato`).
+- **Mono Meta** (`Courier Prime`, 400–700, `0.76rem`, tracking `0.08em`–`0.12em`, `tabular-nums`): Live clock, `[PAL|BR]` box (`0.75rem`, weight 700), hero colophon, sync button (`0.78rem`), dossier/evidence/ledger metadata and stack chips (`0.76rem`–`0.8rem`), and footer colophon (`0.78rem`).
 
 ### Named Rules
-**The Wide-Tracked Editorial Voice Rule.** Pair extended `Michroma` display titles (`0.08em`–`0.18em` tracking) exclusively with wide-tracked uppercase `Jura` subheads and controls (`0.14em`–`0.34em`), while keeping multi-sentence `Barlow` prose at natural `0em` tracking and `50ch`–`62ch` line measures.
+**The Four-Voice Survival-Horror Cast Rule.** Assign each of the four fonts a non-overlapping narrative role: `Antonio` (700, uppercase) for condensed display headlines, buttons, and titles; `Special Elite` (400) for distressed typewriter memos, subtitles, and index prefixes; `Spectral` (400/600) for literary body prose; and `Courier Prime` (400/700, `tabular-nums`) for topbar navigation, timestamps, `[PAL|BR]` stamps, and repository metadata. Never set multi-sentence prose in `Antonio` or `Special Elite`.
 
-**The Tabular Colophon Rule.** Every ticking clock, disc number, repository total, star count, and push date (`00:00:00`, `DISC 01 // AI`, `01`–`04`, `UPD OUT 2026`) must use `JetBrains Mono` with `font-variant-numeric: tabular-nums` (`.tabular`) so live updates and sync refreshes never shift surrounding columns.
+**The Tabular Archive Ledger Rule.** Pair every live clock reading, star count, file counter, repository total, and update date (`00:00:00`, `FILE 01 // AI`, `★ 1`, `OUT 2026`) with `.tabular` (`font-variant-numeric: tabular-nums`) so live ticks and GitHub API syncs never jitter column alignment.
 
 ## Layout
 
-An editorial `1220px` single-page spread layout alternating full-bleed photographic noir bands with a luminous white-mist paper section, separated cleanly by `1px` edge-to-edge rules.
+A centered `1180px` single-page editorial spread alternating full-bleed dark Otherworld spreads with an interrupted high-key Fog World profile, framed by `2px` hard black transitions (`#1c140e` and `#040302`).
 
-- **Page Container:** Centered `max-width: 1220px` with `36px` horizontal padding on desktop (`18px` at `<=700px`), sitting at `z-index: 3` above full-bleed cover photography and scrims.
-- **Fixed PS2 Top Banner:** Spans `100%` viewport width at `height: 52px` (`50px` below `700px`), constraining `.ps2-banner-inner` to `1220px` with `20px` flex gaps and `28px` nav spacing (`14px` mobile).
-- **Hero Cover-Art Spread:** Full-bleed `min-height: 100vh` (`padding-top: 52px`), structured as a vertical flex spread with `.hero-stage` (`padding: 56px 0 36px`) above a pinned `.hero-colophon` bar (`13px 36px`). Inside `.hero-layout`, an asymmetric two-column grid (`minmax(0, 1.32fr) minmax(0, 0.68fr)`, `52px` gap) pairs the left frosted title band, role visor, prose, and CTAs with the right-margin monochrome Disc Index rail.
-- **Clinical Light Spread (`#sobre`):** Generous `108px` vertical padding (`72px` mobile) divided into a full-width header (`.phase-head`, `margin-bottom: 48px`) and an asymmetric two-column grid (`minmax(0, 1.25fr) minmax(0, 0.75fr)`, `64px` gap). The left bio column splits its lead into `1.15fr / 0.85fr` (`36px` gap) above a `44px / 1fr` numbered focus matrix; the right stack column separates via a `1px` vertical `--phase-rule` (`padding-left: 36px`).
-- **Noir Projects Archive (`#projetos`):** `108px` vertical padding (`72px` mobile) housing a ruled header, a filter-and-sync toolbar (`.noir-toolbar`), and a dual-tier catalog separated by `44px` gaps: a 3-column featured grid (`repeat(3, minmax(0, 1fr))`, `24px` gap) above a 5-column PS2 manual tracklist (`64px minmax(0, 1.45fr) 136px 104px auto`, `18px` gap).
-- **Noir Contact Close (`#contato`) & Back-Cover Footer:** `112px` vertical padding (`72px` mobile) centering a `max-width: 760px` top-and-bottom ruled frosted panel (`padding: 52px 40px`; `36px 20px` mobile), followed by a compact `26px` jet-black colophon footer.
+- **Page Container:** `max-width: 1180px` centered with `34px` horizontal gutters on desktop (`18px` at `<=700px`), sitting at `z-index: 4` above photographic plates and vignettes.
+- **Fixed PS2 Top Banner:** Full viewport width at `height: 52px` (`50px` at `<=700px`), constraining `.ps2-top-inner` to `1180px` with `20px` flex gaps and `28px` nav spacing (`14px` mobile).
+- **Otherworld Hero Spread (`.sh3-hero`):** Full-bleed `min-height: 100vh` (`padding-top: 52px`) arranged as a vertical flex spread with `.hero-stage` (`padding: 54px 0 38px`; `32px 0 28px` mobile) pinned above `.hero-colophon` (`padding: 13px 34px`). Inside `.hero-layout`, an asymmetric two-column grid (`minmax(0, 1.24fr) minmax(0, 0.76fr)`, `50px` gap) pairs the title block, typewriter visor, prose, and CTAs with the right-hand `.sh3-dossier`.
+- **Fog World Profile Spread (`#sobre` / `.sh2-fog`):** `112px` vertical padding (`72px` mobile) divided into a full-width bottom-ruled `.sh2-head` (`margin-bottom: 48px`) and an asymmetric two-column `.sh2-grid` (`minmax(0, 1.24fr) minmax(0, 0.76fr)`, `58px` gap). The left bio column splits into `1.12fr / 0.88fr` (`34px` gap) above a `42px / 1fr` numbered focus list; the right `.sh2-stack-col` separates via a `1px` `--sh2-rule` left border (`padding-left: 34px`, `24px` vertical gaps).
+- **Otherworld Projects Archive (`#projetos` / `.sh3-projects`):** `112px` vertical padding (`72px` mobile) stacking `.sh3-head`, dashed-border `.sh3-toolbar` (`margin-bottom: 34px`), and a dual-tier `.projects-stack` (`44px` gap): a 3-column `.featured-grid` (`repeat(3, minmax(0, 1fr))`, `24px` gap) above a 5-column `.ledger-row` archive (`60px minmax(0, 1.45fr) 138px 106px auto`, `16px` gap).
+- **Otherworld Contact Close (`#contato` / `.sh3-contact`) & Footer:** `118px` vertical padding (`72px` mobile) centering a `max-width: 760px` top-and-bottom ruled `.contact-frame` (`padding: 54px 38px`; `36px 20px` mobile), closed by a `26px` crushed-black `footer`.
 - **Responsive Breakpoints:**
-  - `<= 1024px`: Single-column `.hero-layout` (`36px` gap) and `.phase-grid` (`44px` gap, moving the stack border from left to top), 2-column `.featured-grid`, compact 3-column `.manual-row` (`56px 1fr auto`, hiding language and date columns), and hidden `.ps2-edition` and `.ps2-clock`.
-  - `<= 700px`: `18px` gutters, `50px` banner, hidden `[PAL|BR]` box, `72px` section padding, single-column `.phase-lead-split`, `.featured-grid`, and `.manual-row`, full-width `.contact-btn` rows, and hidden `.rail-tag` column.
+  - `<= 1024px`: Single-column `.hero-layout` (`36px` gap) and `.sh2-grid` (`40px` gap, moving `.sh2-stack-col` border from left to top), 2-column `.featured-grid`, 3-column `.ledger-row` (`52px 1fr auto`, hiding language and date columns), and hidden `.brand-sub` and `.top-clock`.
+  - `<= 700px`: `18px` gutters, `50px` top banner, hidden `.pal-stamp`, `.rating-dot`, `.dossier-tag`, and decorative `.sh3-title-echo` / `.sh2-title-echo` / `.contact-echo`, `72px` section padding, recentered `.sh2-bg-plate` (`36% center`) and softened `.sh2-bloom-veil`, single-column `.sh2-lead-split`, `.featured-grid`, and `.ledger-row`, and full-width `.contact-btn` rows.
 
 ## Elevation & Depth
 
-Depth is achieved through photographic cover layering, vertical fluted-glass optical ribs, frosted hairline planes, and subtle dark drop shadows — with zero 3D bevels or elevated SaaS cards.
+Depth relies on photographic corrosion plates, heavy directional vignettes, dark interior inset shadows, and fixed analog film layers rather than elevated modern drop cards or frosted blur glass.
 
-- **Layer 0 (`z-index: 0`):** Full-bleed photographic art plates (`.hero-art-img` with subtle pointer parallax, `.phase-bg-img` at `0.92` opacity, and mirrored `.contact-bg-img` at `0.26` opacity).
-- **Layer 1 (`z-index: 1`):** Non-interactive directional dark scrims and vertical fluted-glass ribs (`.hero-fluted-glass`, `.noir-projects::before`, `.contact-scrim`) ensuring effortless foreground readability over photography.
-- **Layer 3 (`z-index: 3`):** Foreground `.container`, frosted title bands (`blur(6px)`), contact box (`blur(8px)`), and Disc Index rail (`blur(12px)`).
-- **Layer 40 (`z-index: 40`):** Fixed `.film-grain` overlay (`pointer-events: none`, `opacity: 0.055`, `mix-blend-mode: overlay`) rendering an inline SVG `feTurbulence` 35mm print texture across the viewport.
-- **Layer 60 (`z-index: 60`):** Fixed solid-black `.ps2-banner` cleanly slicing the top of every scrolled spread with a `1px` crisp white edge.
+- **Layer 0 (`z-index: 0`):** Full-bleed art plates — `.sh3-bg-plate` (`assets/sh3-otherworld.jpg`, `0.78` opacity, `contrast(1.25) brightness(0.84) sepia(0.16)`, subtle pointer drift), `.sh2-bg-plate` (`assets/sh2-fog.jpg`, `0.95` opacity, `contrast(1.04) saturate(1.06)`), `.sh3-projects-bg` (`0.24` opacity), and horizontally mirrored `.sh3-contact-bg` (`0.36` opacity).
+- **Layer 1 (`z-index: 1`):** Non-interactive radial/linear vignettes (`.sh3-vignette`, `.sh3-projects-vignette`, `.sh3-contact-vignette`) and `.sh2-bloom-veil` combining high-key center bloom, dark moss edge falloff, `3px` horizontal monitor scanlines, and faint vertical film scratches.
+- **Layer 2–4 (`z-index: 2–4`):** Foreground `.container`, crisp titles over blurred ghost echoes, chaotic `.sh2-wire-svg` (`z-index: 3`), and deep-inset dark dossier/evidence/contact frames.
+- **Layer 49–50 (`z-index: 49–50`):** Fixed full-viewport `.analog-scratches` (`opacity: 0.16`) and `.analog-grain` (`opacity: 0.11`, `mix-blend-mode: overlay`, inline SVG `feTurbulence` at `baseFrequency="0.92"`).
+- **Layer 60 (`z-index: 60`):** Fixed solid `#040302` `.ps2-top` banner anchored cleanly over every scrolled spread.
 
 ### Shadow Vocabulary
-- **Disc Index Rail Grounding:** `0 24px 60px rgba(0, 0, 0, 0.65)` — floats the frosted right-margin spotlight index over the hero photography.
-- **Featured Disc-Plate Hover:** `0 22px 48px rgba(0, 0, 0, 0.68)` — pairs with a `-4px` vertical lift and `rgba(243, 246, 250, 0.65)` hairline brightening.
-- **Primary Pearl Button:** `0 10px 28px rgba(0, 0, 0, 0.55)` — separates the solid pearl CTA cleanly against dark cover photography.
-- **Hero Spectral Cobalt Bloom (`text-shadow`):** `0 -8px 24px rgba(34, 88, 214, 0.72), 0 10px 28px rgba(34, 88, 214, 0.78), 0 2px 6px rgba(0, 0, 0, 0.85)` — recreates `Project ZERO`'s vertical luminous cobalt bleed behind crisp white display letters.
-- **Noir Section Headline Glow (`text-shadow`):** `0 6px 24px rgba(34, 88, 214, 0.45)` — echoes the hero cobalt aura softly on `PROJETOS`.
-- **Contact Split Spectral Halo (`text-shadow`):** `-14px 0 28px rgba(243, 246, 250, 0.32), 14px 0 28px rgba(34, 88, 214, 0.48)` — casts an asymmetric pearl-left, cobalt-right photographic edge glow behind `BORA TROCAR UMA IDEIA?`.
+- **Evidence Dossier Frame:** `inset 0 0 38px rgba(0, 0, 0, 0.92), 0 24px 56px rgba(0, 0, 0, 0.85)` — hollows the right-hand hero memo box like an aged CRT/industrial terminal plate.
+- **Corroded Evidence Plate:** `inset 0 0 42px rgba(0, 0, 0, 0.88), 0 18px 44px rgba(0, 0, 0, 0.76)` — darkens plate interiors while grounding featured projects over the rusted steel backdrop.
+- **Contact Frame Well:** `inset 0 0 48px rgba(0, 0, 0, 0.92)` — recesses the closing contact box into the crushed-black background.
+- **Weathered Iron & Contact Buttons:** `inset 0 0 18px rgba(0, 0, 0, 0.85), 0 8px 22px rgba(0, 0, 0, 0.7)` (`.btn.iron`) and `inset 0 0 18px rgba(0, 0, 0, 0.85)` (`.contact-btn`); `.btn.primary` casts `0 10px 26px rgba(0, 0, 0, 0.78)`.
+- **Hero Camera-Shake Smear (`text-shadow`):** `-20px 0 18px rgba(200, 164, 92, 0.56), 22px 0 22px rgba(156, 114, 46, 0.52), -5px 0 3px rgba(240, 233, 218, 0.36), 5px 0 4px rgba(108, 53, 26, 0.65), 0 3px 6px #000000` — recreates *Silent Hill 3*'s horizontal golden-ochre motion blur behind bone-white display letters.
+- **Projects & Contact Lateral Smear (`text-shadow`):** `-14px 0 16px rgba(200, 164, 92, 0.46), 14px 0 18px rgba(108, 53, 26, 0.55), 0 2px 6px #000000` on `.sh3-head h2`, expanding to `-22px 0 22px rgba(200, 164, 92, 0.54), 22px 0 24px rgba(156, 114, 46, 0.50), 0 3px 6px #000000` on `.contact-frame h2`.
+- **Fog World Bloom Halo (`text-shadow`):** `0 0 18px rgba(242, 246, 232, 0.9)` behind `.sh2-head h2` so condensed charcoal type cuts cleanly against blurred fog photography.
 
 ### Named Rules
-**The Atmosphere-Behind-Hairlines Rule.** Every photographic backdrop, fluted-glass streak, radial ambient glow, and 35mm film grain layer must stay strictly `pointer-events: none` beneath foreground hairlines and glass scrims so texture enriches mood without ever obscuring text contrast or intercepting clicks.
+**The Analog Film-Behind-Content Rule.** Keep all full-bleed artwork plates (`sh3-otherworld.jpg`, `sh2-fog.jpg`), directional vignettes, the `.sh2-bloom-veil` scanline/scratch overlay, and global `.analog-grain` (`0.11`) / `.analog-scratches` (`0.16`) overlays strictly `pointer-events: none` so physical degradation enriches mood without blocking clicks or collapsing text contrast.
 
 ## Shapes
 
-Razor-sharp `0px` print-editorial geometry derived directly from physical PS2 sleeve layouts and instruction manuals.
+Hard-edged `0px` analog archive geometry accented by dashed ochre dividers, `2px` directional bars, chaotic organic wire hairlines, and a single circular PS2 rating badge.
 
-- **Zero Radius Everywhere:** Every banner, button, filter pill, `[PAL|BR]` box, Disc Index rail, project plate, tag chip, and crimson square carries strict `0px` corners (no `border-radius` declarations exist anywhere in the stylesheet).
-- **1px Hairline Architecture:** Structural boundaries rely on crisp `1px` rules — `rgba(255, 255, 255, 0.86)` under the PlayStation 2 banner, `#10161e` under the clinical section header, `--hairline-strong` framing the frosted title band, noir headers, and contact box, and `--phase-rule` subdividing the clinical bio matrix.
-- **2px Vertical Accent Rules:** Editorial callouts use a single left-edge `2px` bar rather than enclosed boxes (`.role-visor` in `--mint-mist`, `.phase-status-note` in `--mint-deep`).
-- **Optical Fluted Glass & Print Glyphs:** Repeating `1px` vertical translucent ribs every `18px` (hero) and `28px` (projects) evoke `Dead or Alive 2`'s motion-blurred architectural glass; the topbar mounts a split monochrome `[PAL|BR]` region stamp; `7px`–`8px` crimson squares act as print registration marks; the footer concludes with an 11-bar monochrome barcode glyph (`15px` tall).
+- **Orthogonal `0px` Standard:** Every topbar, button, filter pill, `[PAL|BR]` box, typewriter visor, dossier, evidence plate, stack chip, and `8px × 8px` blood pip uses sharp `0px` corners.
+- **Singular Circular Exception (`50%`):** Only `.rating-dot` (`22px × 22px` oxidized-blood `18` circle in `.ps2-top`) uses `border-radius: 50%`, mirroring physical PAL PlayStation 2 age-classification badges.
+- **Solid vs. Dashed Hairline Hierarchy:** Major structural frames use `1px solid` rules (`--rule-bone`, `--sh2-ink`, `rgba(200, 164, 92, 0.30–0.44)`), while internal archive subdivisions use `1px dashed` rules (`.dossier-preview-foot`, `.sh2-list li`, `.sh3-toolbar`, `.evidence-meta`, `.ledger-row`, `.projects-empty`) to evoke physical case files and printed ledgers.
+- **2px Left Accent Anchor:** Status and live-readout blocks gain directional weight from a `2px` left edge (`.type-visor` in `--rust`, `.sh2-status-memo` in `--sh2-ink`).
+- **Analog Graphic Motifs:** Chaotic `.sh2-wire-svg` tangles crossing the Fog World title, `8px × 8px` oxidized-blood registration pips, a split `[PAL|BR]` region stamp, and an 11-bar bone `.barcode` (`15px` tall, `0.72` opacity) in the footer.
 
 ## Components
 
-### PlayStation 2 Top Banner & `[PAL|BR]` Region Stamp
-An iconic jet-black console header slicing the top of the viewport with zero translucency and crisp monochrome precision.
-- **Shape & Padding:** Full-width `52px` (`50px` mobile) solid `#000000` bar with `0 36px` (`0 18px` mobile) inner padding and a `1px solid rgba(255, 255, 255, 0.86)` bottom edge.
-- **Color Roles:** Left `.ps2-brand` pairs `PRK` (`#ffffff`) and `071` (`--mint-mist`) in `Michroma` (`0.92rem`, `0.22em`) beside a `1px` vertical rule and `PORTFOLIO EDITION` (`--ash`). Center `.ps2-nav` uses uppercase `Jura` (`0.82rem`, `--silver`) with a `1px` `--mint-mist` bottom bar. Right `.ps2-region-group` pairs the tabular `--ash` clock with `.pal-box` (`1px solid #ffffff`, inverted `#ffffff` / `#000000` `PAL` half and `#000000` / `#ffffff` `BR` half, `4px 8px` / `4px 7px` padding).
-- **States:** Nav button `:hover` transitions text to `#ffffff` (`0.18s ease`) and expands its bottom mint underline from `scaleX(0)` to `scaleX(1)` (`0.24s var(--ease-expo)`); `:focus-visible` shows a `2px solid #7be9d8` outline (`3px` offset).
+### PS2 Survival-Horror Top Banner, `[PAL|BR]` Stamp & `18` Rating Dot
+A fixed crushed-black console header sealing the viewport with weathered bone dividers and physical PAL case markings.
+- **Shape & Padding:** Full-width `52px` (`50px` mobile) `#040302` bar with `0 34px` (`0 18px` mobile) padding and `1px solid rgba(212, 202, 183, 0.62)` bottom rule.
+- **Color Roles:** Left `.brand-btn` pairs smeared `PRK·071` (`--bone-hi`, `Antonio` `1.25rem`) beside a `1px` bone vertical divider and `ARCHIVE // 2001–2026` (`--bone-ash`, `Special Elite`). Center `.top-nav` renders uppercase `Courier Prime` links (`--bone`) with `1px` `--gold-dirty` underline reveals. Right `.top-right` joins the tabular clock (`--bone-ash`), zero-radius `.pal-stamp` (`1px solid var(--bone)`, inverted `--bone-hi`/`--black` `PAL` and `--black`/`--bone-hi` `BR` at `4px 7px`), and circular `22px` `.rating-dot` (`--blood-oxidized`, `1px solid rgba(240, 233, 218, 0.55)`).
+- **States:** `.top-nav button:hover` brightens to `--bone-hi` (`0.18s ease`) and expands its `--gold-dirty` underline via `scaleX(0 -> 1)` (`0.22s var(--ease-raw)`); `:focus-visible` shows a `2px solid #c8a45c` outline (`3px` offset).
 
-### Primary Pearl, Hairline Glass, Mini & Contact Buttons
-Sharp zero-radius uppercase editorial triggers relying on high-contrast monochrome inversion rather than chrome gradients.
-- **Shape & Padding:** `0px` corners across all variants; `.btn` uses `13px 26px` padding, `.contact-btn` uses `13px 24px` (`min-width: 164px`, full-width on `<=700px`), and `.mini-btn` uses compact `6px 12px` padding.
-- **Color Roles:** `.btn.primary` and `.mini-btn.live` invert to solid `--pearl` (`#f3f6fa`) with `#000000` ink. `.btn.hairline` (`rgba(5, 9, 18, 0.56)` + `blur(8px)`), `.contact-btn` (`rgba(5, 8, 16, 0.72)`), and default `.mini-btn` (`transparent`) render `--pearl` labels framed by `1px solid var(--hairline-strong)`.
-- **States:** `.btn.primary:hover` shifts fill to `#ffffff`, border to `--mint-mist`, and lifts `-2px`; `.btn.hairline:hover` washes in `rgba(243, 246, 250, 0.14)` with `#ffffff` border/ink and `-2px` lift; `.contact-btn:hover` and `.mini-btn:hover` invert fully to `--pearl` fill with `#000000` ink (`.mini-btn.live:hover` shifts to solid `--mint-mist`). Global `:focus-visible` renders a `2px solid #7be9d8` outline (`3px` offset).
+### Primary Bone, Weathered Iron, Mini & Contact Buttons
+Sharp zero-radius `Antonio` triggers contrasting desaturated bone fill against dark iron surfaces with deep inset shadows.
+- **Shape & Padding:** `0px` corners throughout; `.btn` uses `12px 24px` padding, `.contact-btn` uses `13px 24px` (`min-width: 164px`, full-width on `<=700px`), and `.mini-btn` uses `6px 12px` (`0.82rem`).
+- **Color Roles:** `.btn.primary` and `.mini-btn.live` fill with `--bone-hi`, `--black` ink, and `1px solid var(--gold-dirty)`. `.btn.iron` (`rgba(12, 9, 7, 0.84)`, `rgba(212, 202, 183, 0.42)` border), `.contact-btn` (`rgba(12, 9, 7, 0.88)`, `rgba(200, 164, 92, 0.46)` border), and default `.mini-btn` (`rgba(16, 12, 9, 0.9)`) render `--bone-hi` text over inset-shadowed iron wells.
+- **States:** `.btn.primary:hover` shifts to `--gold-dirty` fill (`--black` ink, `--bone-hi` border) and lifts `-2px`; `.btn.iron:hover` washes in `rgba(108, 53, 26, 0.45)` with `--gold-dirty` border, `#ffffff` ink, and `-2px` lift; `.contact-btn:hover` inverts to `--bone-hi` fill (`--black` ink, `--gold-dirty` border, `-2px` lift); `.mini-btn:hover` and `.mini-btn.live:hover` fill `--gold-dirty` with `--black` ink. Focus uses `2px solid var(--gold-dirty)` (`3px` offset).
 
-### DOA2 Frosted Title Band & CLI Role Visor
-A translucent cobalt-tinted editorial title band paired with an unboxed left-ruled terminal role readout.
-- **Shape & Padding:** `.doa-title-band` spans `100%` of the left hero column (`padding: 24px 0 22px`), bounded strictly top and bottom by `1px solid rgba(255, 255, 255, 0.34)` over a horizontal fading cobalt wash (`backdrop-filter: blur(6px)`). `.role-visor` sits beneath with `padding: 6px 0 6px 14px`, `min-height: 34px`, and a `2px solid var(--mint-mist)` left border.
-- **Color Roles & States:** `.role-visor` pairs `--cobalt-mist` `>_` prompt, `#eef4fa` mono text (`0.94rem`), and a `7px` `--mint-mist` cursor blinking at `0.9s step-end`. Under `prefers-reduced-motion: reduce`, blinking and typing loops pause on `desenvolvedor python`.
+### Typewriter Role Visor
+A rust-anchored dark analog readout cycling engineering specialties in distressed typewriter ink.
+- **Shape & Padding:** `0px` corners, `8px 14px` padding, `min-height: 40px`, `rgba(6, 5, 4, 0.86)` fill framed by `1px` dirty-gold top/bottom rules (`0.34`), `2px solid var(--rust)` left bar, and faint right edge (`0.16`).
+- **Color Roles & States:** Pairs `--gold-dirty` `>_` prompt, `--bone-hi` `Special Elite` text (`0.96rem`), and an `8px` `--gold-dirty` block cursor blinking at `0.88s step-end`. Under `prefers-reduced-motion: reduce`, cursor blink and typing loop halt on `desenvolvedor python`.
 
-### Monochrome Disc Index Rail
-A right-margin `Phase Paradox`-inspired interactive spotlight selector surfacing featured GitHub projects above the fold.
-- **Shape & Padding:** `0px` corners, `1px solid var(--hairline-dark)`, `--glass-panel` fill (`blur(12px)`). Contains `.rail-head` (`12px 18px` with `7px` crimson square dot), `.rail-item` track buttons (`14px 18px`, 3-column grid `36px / 1fr / auto`), and `.rail-preview` (`16px 18px 18px` over `rgba(3, 5, 10, 0.76)`).
-- **Color Roles & States:** Track numbers render in `--mint-mist`, names in `#ffffff` (`Michroma`), subtitles in `--ash`, and tags in `--silver`. `.rail-item:hover` and `.rail-item.active` apply a translucent cobalt-to-mint horizontal wash and nudge `padding-left` from `18px` to `22px` (`0.2s var(--ease-expo)`).
+### Otherworld Evidence Dossier
+A right-column hero save-memo selector indexing live GitHub spotlight builds (`JARVIS`, `Kari`, `Ichthus`).
+- **Shape & Padding:** `0px` corners, `rgba(9, 7, 6, 0.88)` fill, `1px solid rgba(200, 164, 92, 0.34)`, deep inset shadow. Stacks `.dossier-head` (`12px 18px` rust-to-black gradient with `8px` `.blood-pip`), `.dossier-row` listbox options (`13px 18px`, `44px / 1fr / auto` grid), and `.dossier-preview` (`16px 18px 18px` over `rgba(5, 4, 3, 0.92)` with a dashed ochre footer rule).
+- **Color Roles & States:** Indices (`01.`–`03.`) and tags render in `--gold-dirty`, names in `--bone-hi` (`Antonio`), and italic subtitles in `--bone-ash` (`Spectral`). `.dossier-row:hover` and `.dossier-row.active` wash in a rust-to-soot horizontal gradient (`rgba(108, 53, 26, 0.34)` to `rgba(18, 14, 11, 0.85)`).
 
-### Clinical Phase Paradox Bio Matrix & Stack Tags
-Light-mode editorial typography and crisp mono skill chips grounded on the `#f3f6f7` spread.
-- **Shape & Padding:** `.phase-list li` arranges `44px / 1fr` numbered rows (`13px 0` padding, `1px` `--phase-rule` dividers). `.phase-tag` renders sharp `0px` chips (`5px 11px` padding, `8px` wrap gap).
-- **Color Roles & States:** Default `.phase-tag` uses translucent white (`rgba(255, 255, 255, 0.76)`), `1px solid rgba(16, 22, 30, 0.24)`, and `--phase-ink` text, sharpening to `#ffffff` and `--phase-ink` border on `:hover`. Core technologies (`.phase-tag.core`) carry `--phase-mint-tint` fill, `rgba(12, 114, 103, 0.45)` border, and `#083d37` medium-weight ink.
+### Fog World Bio Matrix, Status Memo & Stack Tags
+High-key psychological dossier typography and stark ink-bordered mono chips grounded on `#d7dec3`.
+- **Shape & Padding:** `.sh2-status-memo` (`16px 18px`, `rgba(240, 244, 228, 0.54)`) uses a `2px solid var(--sh2-ink)` left anchor and `1px` `--sh2-rule` sides. `.sh2-list li` uses `42px / 1fr` rows (`12px 0`, `1px dashed var(--sh2-rule)`). `.sh2-tag` uses sharp `0px` corners (`5px 10px` padding, `7px` wrap gap).
+- **Color Roles & States:** Default `.sh2-tag` renders `--sh2-ink` on `rgba(242, 246, 232, 0.72)` with `1px solid rgba(17, 21, 14, 0.34)`, inverting completely to `--sh2-ink` fill and `--sh2-bloom` text on `:hover`. Core technologies (`.sh2-tag.core`: `Python`, `FastAPI`, `React / Vite`) wash in `rgba(156, 165, 120, 0.34)` with `1px solid var(--sh2-ink)` and bold weight (`700`). Focus outlines inside `.sh2-fog` switch to `var(--sh2-ink)`.
 
-### Noir Filter Tabs & GitHub Live Sync Toolbar
-A minimal hairline control bar switching repository filters (`Todos`, `Destaques`, `Com Demo ao Vivo`) and triggering manual GitHub API refreshes.
-- **Shape & Padding:** `.noir-toolbar` aligns tabs and sync control across a single bottom-ruled row (`padding-bottom: 16px`, `margin-bottom: 34px`). `.filter-pill` uses `8px 16px` padding (`0px` corners); `.sync-btn` uses `8px 14px` with an inline `13px` refresh icon.
-- **Color Roles & States:** Inactive `.filter-pill` is transparent with `--ash` text and `rgba(243, 246, 250, 0.18)` border, shifting to `#ffffff` / `--hairline-strong` on `:hover`, and inverting to `--pearl` fill with `#000000` ink on `.active`. `.sync-btn` displays `--mint-mist` text and `rgba(123, 233, 216, 0.38)` border, washing in `rgba(123, 233, 216, 0.12)` with `#ffffff` ink on `:hover`, and spinning its SVG (`0.85s linear infinite`) during `.loading`.
+### Otherworld Filter Tabs & GitHub Live Sync Toolbar
+A dashed-rule control bar switching repository filters (`Todos`, `Destaques`, `Com Demo ao Vivo`) and triggering manual GitHub REST refreshes.
+- **Shape & Padding:** `.sh3-toolbar` spans the container above a `1px dashed var(--rule-rust)` divider (`padding-bottom: 16px`, `margin-bottom: 34px`). `.filter-pill` uses `8px 16px` padding (`0px` corners); `.sync-btn` uses `8px 14px` with an inline `13px` refresh icon.
+- **Color Roles & States:** Inactive `.filter-pill` renders `--bone-ash` on `rgba(12, 9, 7, 0.82)` (`rgba(200, 164, 92, 0.24)` border), brightening to `--bone-hi` and `--gold-dirty` border on `:hover`, and inverting to `--bone-hi` fill / `--black` ink / `--gold-dirty` border on `.active`. `.sync-btn` uses `--gold-dirty` ink and `rgba(200, 164, 92, 0.42)` border, washing in `rgba(108, 53, 26, 0.42)` with `--bone-hi` ink/border on `:hover` and spinning its SVG (`0.85s linear infinite`) while `.loading`.
 
-### Featured Disc-Sleeve Plate & Manual Tracklist Row
-Dual-tier repository presentation pairing atmospheric 3-column disc plates for featured builds with a hairline 5-column PS2 manual index for remaining public repositories.
-- **Shape & Padding:** `.disc-plate` (`0px` corners, `rgba(9, 14, 26, 0.84)`, `1px solid rgba(243, 246, 250, 0.22)`) stacks a cobalt-to-teal `.disc-plate-banner` (`16px 20px`) over a `22px 22px 24px` body, top/bottom ruled `.disc-meta-line`, `3px 9px` `.disc-tag` chips (first two in `.accent` `--mint-mist`), and `.mini-btn` actions. `.manual-row` (`18px 8px`) separates secondary repositories with `1px` hairlines (`rgba(243, 246, 250, 0.13)`).
-- **States:** `.disc-plate:hover` lifts `-4px`, brightens its perimeter to `rgba(243, 246, 250, 0.65)`, and casts `0 22px 48px rgba(0, 0, 0, 0.68)`. `.manual-row:hover` washes in `rgba(34, 88, 214, 0.14)` and indents `padding-left` from `8px` to `14px`. Empty filter sets display `.projects-empty` (`42px 24px` centered mono box).
+### Corroded Evidence Plate & Oxidized Repository Ledger
+Dual-tier repository presentation pairing 3-column featured Evidence Plates with a dashed-line 5-column public archive ledger.
+- **Shape & Padding:** `.evidence-plate` (`0px` corners, `rgba(11, 8, 6, 0.90)`, `1px solid rgba(200, 164, 92, 0.30)`) stacks a rust-to-sepia `.evidence-banner` (`13px 18px`) over a `20px 20px 22px` body, top/bottom dashed `.evidence-meta`, `3px 8px` `.evidence-tag` chips (first two in `.ochre` `--gold-dirty`), and `.mini-btn` actions. `.ledger-row` (`17px 10px`) separates secondary repositories with `1px dashed rgba(200, 164, 92, 0.20)` inside `.ledger-wrap` (`rgba(8, 6, 5, 0.76)`).
+- **States:** `.evidence-plate:hover` lifts `-4px` (`0.22s var(--ease-raw)`) and brightens its border to `--gold-dirty`. `.ledger-row:hover` washes in `rgba(108, 53, 26, 0.22)`. Empty filters render `.projects-empty` (`40px 24px`, `1px dashed var(--rule-rust)`).
 
-### Back-Cover Colophon Footer
-A jet-black `#000000` print colophon closing the page like the bottom edge of a PS2 retail case.
-- **Shape & Padding:** Full-width `26px 0` bar topped by `1px solid rgba(255, 255, 255, 0.24)`, pairing an 11-bar `--pearl` `.barcode` (`15px` tall, `0.72` opacity) and handle lockup on the left with a crimson square mark, copyright, underlined `.link-btn`, and `PAL-BR` code on the right.
-- **States:** `.link-btn:hover` shifts from `--pearl` to `--mint-mist`.
+### Analog PS2 Back-Cover Colophon Footer
+A crushed-black `#040302` closing strip anchored by a bone barcode and oxidized-blood pip.
+- **Shape & Padding:** Full-width `26px 0` bar topped by `1px solid rgba(200, 164, 92, 0.28)`, pairing an 11-bar `--bone` `.barcode` (`15px` tall, `0.72` opacity) and `LUIZ GABRIEL // PRK-071` on the left with a `.blood-pip`, copyright, underlined `.link-btn`, and `PAL-BR` code on the right.
+- **States:** `.link-btn:hover` shifts from `--bone-hi` to `--gold-dirty`.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep the fixed `52px` (`50px` mobile) PlayStation 2 top banner pure jet black (`#000000`) with a crisp `1px` white bottom border (`rgba(255, 255, 255, 0.86)`) and the inverted `[PAL|BR]` monochrome region box.
-- **Do** preserve strict `0px` orthogonal corners across every button, tag, plate, filter pill, rail, and registration mark, relying on `1px` hairlines and `2px` left accent rules for structure.
-- **Do** enforce strict dual-polarity color separation: use `--void` (`#05070c`), `--pearl` (`#f3f6fa`), `--silver` (`#c9d2df`), `--cobalt` (`#2258d6`), and `--mint-mist` (`#7be9d8`) on dark spreads, and switch exclusively to `--phase-ground` (`#f3f6f7`), `--phase-ink` (`#10161e`), `--phase-body` (`#2c3746`), and `--mint-deep` (`#0c7267`) on the clinical light spread.
-- **Do** pair `Michroma` display titles with wide-tracked uppercase `Jura` subheads/buttons, natural-tracking `Barlow` prose, and tabular `JetBrains Mono` (`font-variant-numeric: tabular-nums`) metadata.
-- **Do** limit `#e03b2a` (`--crimson`) exclusively to `7px`–`8px` square registration stamps (`.rail-dot`, `.crimson-mark`) placed sparingly at major editorial anchors.
-- **Do** keep all photographic backgrounds, fluted-glass streaks, scrims, and the `5.5%` 35mm SVG film grain strictly `pointer-events: none`, and honor `prefers-reduced-motion: reduce` for hero parallax, typing loops, cursor blinking, and smooth scrolling.
+- **Do** preserve the fixed `52px` (`50px` mobile) crushed-black (`#040302`) PS2 top banner with its `1px` bone divider (`rgba(212, 202, 183, 0.62)`), zero-radius `[PAL|BR]` box, and single `22px` circular `18` oxidized-blood `.rating-dot` (`#8c2318`).
+- **Do** maintain strict dual-world palette separation: use `--black` (`#040302`), `--void` (`#070605`), `--rust` (`#6c351a`), `--gold-dirty` (`#c8a45c`), and `--bone-hi` (`#f0e9da`) on Otherworld spreads, and switch exclusively to `--sh2-cream` (`#d7dec3`), `--sh2-bloom` (`#e6ebd7`), `--sh2-olive-acid` (`#9ca578`), `--sh2-moss-dark` (`#343d29`), `--sh2-ink` (`#11150e`), and `--sh2-body` (`#252c1f`) inside `#sobre`.
+- **Do** enforce `0px` orthogonal corners across all buttons, plates, tags, visors, dossiers, and blood pips, keeping `border-radius: 50%` restricted solely to `.rating-dot`.
+- **Do** keep each font locked to its narrative voice: `Antonio` for condensed uppercase display/actions, `Special Elite` for distressed typewriter memos/visors, `Spectral` for Portuguese reading prose, and tabular `Courier Prime` (`font-variant-numeric: tabular-nums`) for navigation, clocks, tags, and archive counts.
+- **Do** confine `#8c2318` (`--blood-oxidized`) to `8px × 8px` `.blood-pip` registration marks and the `22px` `.rating-dot`, and confine horizontal dirty-gold/rust camera-shake `text-shadow` smears to display headings and plate titles.
+- **Do** keep all photographic plates (`assets/sh3-otherworld.jpg`, `assets/sh2-fog.jpg`), vignettes, `.sh2-bloom-veil`, `.sh2-wire-svg`, `.analog-grain` (`0.11`), and `.analog-scratches` (`0.16`) strictly `pointer-events: none`, and honor `prefers-reduced-motion: reduce` for hero drift, title tremor, typing loops, cursor blink, and smooth scroll.
 
 ### Don't:
-- **Don't** reintroduce rejected Win98 1px directional bevel windows, decorative `_ □ ×` chrome titlebars, purple/violet neon gradients, or spinning 3D WebGL chrome widgets.
-- **Don't** add `border-radius` pills, rounded cards, or heavy colored drop-shadow glows around buttons and project plates.
-- **Don't** place bright `--mint-mist` (`#7be9d8`) text, outlines, or low-contrast silver inks on top of the `#f3f6f7` clinical `Phase Paradox` light spread; use `--mint-deep` (`#0c7267`) and `--phase-ink` (`#10161e`) instead.
-- **Don't** use `Michroma` or `JetBrains Mono` for multi-sentence body paragraphs, or drop readable metadata labels below `0.75rem` (`12px`).
-- **Don't** animate layout-thrashing properties or `transition: all`; animate explicit properties (`transform`, `background`, `color`, `border-color`, `box-shadow`, `padding-left`) with `var(--ease-expo)` or fast `0.16s`–`0.24s` ease transitions.
-- **Don't** fabricate unverified project metrics, star counts, or demos; every repository plate, spotlight rail item, and manual tracklist row must bind to live GitHub sync, `repos.json`, or verified `FALLBACK_REPOS` data.
+- **Don't** reintroduce rejected spectral-cobalt/glacial-mint palettes, frosted `backdrop-filter` glass cards, rounded SaaS pills, Win98 beveled windows, or spinning WebGL chrome widgets.
+- **Don't** leak dirty-gold (`#c8a45c`), rust (`#6c351a`), or bone-white (`#f0e9da`) text onto the `#d7dec3` Fog World spread, or drop `:focus-visible` contrast by omitting the `.sh2-fog :focus-visible` `--sh2-ink` override.
+- **Don't** use `Antonio` or `Special Elite` for multi-sentence body paragraphs, or set readable archive metadata below `0.75rem` (`12px`).
+- **Don't** apply `border-radius` to buttons, evidence plates, filter tabs, or stack chips, and don't add saturated outer neon glows around interactive controls.
+- **Don't** animate layout-reflowing properties (`padding-left`, `width`, `height`) or `transition: all`; prefer compositor-safe `transform`, `opacity`, `background`, `color`, and `border-color` transitions with `var(--ease-raw)` (`cubic-bezier(0.22, 1, 0.36, 1)`).
+- **Don't** fabricate project metrics, star counts, or demos; every Evidence Dossier option, Evidence Plate, and Ledger Row must bind to live GitHub REST sync, `repos.json`, or verified `FALLBACK_REPOS`.

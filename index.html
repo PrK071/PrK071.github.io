@@ -7,37 +7,37 @@
 <meta name="description" content="Portfólio de Luiz Gabriel de Andrade Souza (PRK-071) — Desenvolvedor focado em IA local, web fullstack e automação.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Jura:wght@300;400;500;600;700&family=Michroma&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Courier+Prime:wght@400;700&family=Special+Elite&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root {
-  /* Noir PS2 Cover Palette (Project ZERO / DOA2 / Silent Hill 3) */
-  --black: #000000;
-  --void: #05070c;
-  --void-soft: #0a0f1a;
-  --cobalt-deep: #0e2356;
-  --cobalt: #2258d6;
-  --cobalt-mist: #7eb2ff;
-  --mint-mist: #7be9d8;
-  --mint-deep: #0c7267;
-  --pearl: #f3f6fa;
-  --silver: #c9d2df;
-  --ash: #8f9cad;
-  --crimson: #e03b2a;
+  /* DIREÇÃO 2: Silent Hill 3 — Visceral & Industrial (Otherworld) */
+  --black: #040302;
+  --void: #070605;
+  --soot: #120e0b;
+  --rust-dark: #3a1f12;
+  --rust: #6c351a;
+  --sepia: #523b26;
+  --ochre: #9c7a40;
+  --gold-dirty: #c8a45c;
+  --bone-hi: #f0e9da;
+  --bone: #d4cab7;
+  --bone-ash: #9a8f7d;
+  --blood-oxidized: #8c2318;
+  --rule-rust: rgba(200, 164, 92, 0.24);
+  --rule-bone: rgba(240, 233, 218, 0.34);
 
-  /* Clinical Phase Paradox Light Spread Palette */
-  --phase-ground: #f3f6f7;
-  --phase-ink: #10161e;
-  --phase-body: #2c3746;
-  --phase-muted: #536274;
-  --phase-rule: rgba(16, 22, 30, 0.16);
-  --phase-mint-tint: rgba(91, 220, 200, 0.18);
+  /* DIREÇÃO 1: Silent Hill 2 — Psicológico & Etéreo (Fog World) */
+  --sh2-bloom: #e6ebd7;
+  --sh2-cream: #d7dec3;
+  --sh2-olive-acid: #9ca578;
+  --sh2-moss: #5d6a49;
+  --sh2-moss-dark: #343d29;
+  --sh2-ink: #11150e;
+  --sh2-body: #252c1f;
+  --sh2-muted: #46503b;
+  --sh2-rule: rgba(17, 21, 14, 0.26);
 
-  /* Hairlines & Glass */
-  --hairline-dark: rgba(243, 246, 250, 0.2);
-  --hairline-strong: rgba(243, 246, 250, 0.42);
-  --glass-band: rgba(10, 18, 36, 0.54);
-  --glass-panel: rgba(8, 13, 24, 0.72);
-  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-raw: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 *, *::before, *::after {
@@ -48,26 +48,30 @@
 
 html {
   scroll-behavior: smooth;
-  background: var(--void);
+  background: var(--black);
   color-scheme: dark;
 }
 
 body {
   background: var(--void);
-  color: var(--pearl);
-  font-family: 'Barlow', sans-serif;
-  font-size: 16px;
+  color: var(--bone);
+  font-family: 'Spectral', Georgia, serif;
+  font-size: 16.5px;
   line-height: 1.62;
   overflow-x: hidden;
-  caret-color: var(--mint-mist);
+  caret-color: var(--gold-dirty);
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: rgba(123, 233, 216, 0.3);
-  color: #ffffff;
+  background: rgba(156, 122, 64, 0.42);
+  color: #fffaf0;
+}
+
+.sh2-fog ::selection {
+  background: rgba(93, 106, 73, 0.38);
+  color: #0e120b;
 }
 
 ::-webkit-scrollbar {
@@ -77,20 +81,20 @@ body {
   background: var(--black);
 }
 ::-webkit-scrollbar-thumb {
-  background: #3d4b63;
-  border-left: 1px solid #000000;
+  background: #3d3124;
+  border-left: 1px solid #040302;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #6c80a1;
+  background: var(--ochre);
 }
 
 :focus-visible {
-  outline: 2px solid var(--mint-mist);
+  outline: 2px solid var(--gold-dirty);
   outline-offset: 3px;
 }
 
-.phase-section :focus-visible {
-  outline-color: var(--phase-ink);
+.sh2-fog :focus-visible {
+  outline-color: var(--sh2-ink);
 }
 
 button {
@@ -103,26 +107,37 @@ button {
 }
 
 .container {
-  max-width: 1220px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 0 36px;
+  padding: 0 34px;
   position: relative;
-  z-index: 3;
+  z-index: 4;
 }
 
-/* Subtle 35mm PS2 Cover Film Grain Overlay (Silent Hill 3 / Project ZERO) */
-.film-grain {
+/* Global Analog 35mm Coarse Grain & Scratched Film Overlay */
+.analog-grain {
   position: fixed;
   inset: 0;
-  z-index: 40;
+  z-index: 50;
   pointer-events: none;
-  opacity: 0.055;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.11;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.92' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
   mix-blend-mode: overlay;
 }
 
-/* ================= ICONIC SOLID-BLACK PLAYSTATION 2 TOP BANNER ================= */
-.ps2-banner {
+.analog-scratches {
+  position: fixed;
+  inset: 0;
+  z-index: 49;
+  pointer-events: none;
+  opacity: 0.16;
+  background:
+    linear-gradient(90deg, transparent 14%, rgba(230, 222, 200, 0.14) 14.08%, transparent 14.16%, transparent 67%, rgba(230, 222, 200, 0.1) 67.05%, transparent 67.12%, transparent 88%, rgba(20, 14, 10, 0.35) 88.06%, transparent 88.14%),
+    repeating-linear-gradient(to bottom, rgba(255, 248, 232, 0.025) 0 1px, transparent 1px 4px);
+}
+
+/* ================= PS2 SURVIVAL-HORROR TOP BANNER ================= */
+.ps2-top {
   position: fixed;
   top: 0;
   left: 0;
@@ -130,21 +145,21 @@ button {
   z-index: 60;
   height: 52px;
   background: var(--black);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.86);
+  border-bottom: 1px solid rgba(212, 202, 183, 0.62);
 }
 
-.ps2-banner-inner {
-  max-width: 1220px;
+.ps2-top-inner {
+  max-width: 1180px;
   height: 100%;
   margin: 0 auto;
-  padding: 0 36px;
+  padding: 0 34px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
 }
 
-.ps2-brand {
+.brand-btn {
   display: inline-flex;
   align-items: center;
   gap: 14px;
@@ -154,261 +169,294 @@ button {
   padding: 4px 0;
 }
 
-.ps2-wordmark {
-  font-family: 'Michroma', sans-serif;
-  font-size: 0.92rem;
-  letter-spacing: 0.22em;
-  color: #ffffff;
+.brand-mark {
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
+  color: var(--bone-hi);
+  text-shadow: -3px 0 6px rgba(200, 164, 92, 0.38), 3px 0 6px rgba(108, 53, 26, 0.45);
 }
 
-.ps2-wordmark .num {
-  color: var(--mint-mist);
-}
-
-.ps2-edition {
-  font-family: 'Jura', sans-serif;
-  font-weight: 400;
+.brand-sub {
+  font-family: 'Special Elite', monospace;
   font-size: 0.78rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--ash);
+  letter-spacing: 0.12em;
+  color: var(--bone-ash);
   padding-left: 14px;
-  border-left: 1px solid rgba(255, 255, 255, 0.24);
+  border-left: 1px solid rgba(212, 202, 183, 0.28);
 }
 
-.ps2-nav {
+.top-nav {
   display: flex;
   align-items: center;
   gap: 28px;
 }
 
-.ps2-nav button {
+.top-nav button {
   position: relative;
   background: transparent;
   border: none;
   padding: 6px 2px;
-  font-family: 'Jura', sans-serif;
-  font-weight: 500;
-  font-size: 0.82rem;
-  letter-spacing: 0.22em;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--silver);
+  color: var(--bone);
   cursor: pointer;
   transition: color 0.18s ease;
 }
 
-.ps2-nav button::after {
+.top-nav button::after {
   content: '';
   position: absolute;
   left: 0;
   right: 0;
   bottom: 0;
   height: 1px;
-  background: var(--mint-mist);
+  background: var(--gold-dirty);
   transform: scaleX(0);
   transform-origin: left;
-  transition: transform 0.24s var(--ease-expo);
+  transition: transform 0.22s var(--ease-raw);
 }
 
-.ps2-nav button:hover {
-  color: #ffffff;
+.top-nav button:hover {
+  color: var(--bone-hi);
 }
 
-.ps2-nav button:hover::after {
+.top-nav button:hover::after {
   transform: scaleX(1);
 }
 
-.ps2-region-group {
+.top-right {
   display: inline-flex;
   align-items: center;
   gap: 14px;
 }
 
-.ps2-clock {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
+.top-clock {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.76rem;
   letter-spacing: 0.08em;
-  color: var(--ash);
+  color: var(--bone-ash);
 }
 
-.pal-box {
+.pal-stamp {
   display: inline-flex;
   align-items: center;
-  border: 1px solid #ffffff;
-  font-family: 'JetBrains Mono', monospace;
+  border: 1px solid var(--bone);
+  font-family: 'Courier Prime', monospace;
   font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
   line-height: 1;
 }
 
-.pal-box .region {
-  background: #ffffff;
-  color: #000000;
-  padding: 4px 8px;
-}
-
-.pal-box .code {
-  color: #ffffff;
+.pal-stamp .r {
+  background: var(--bone-hi);
+  color: var(--black);
   padding: 4px 7px;
 }
 
-/* ================= HERO: PS2 COVER-ART SPREAD (PROJECT ZERO + DOA2 + PHASE PARADOX) ================= */
-.hero {
+.pal-stamp .c {
+  color: var(--bone-hi);
+  padding: 4px 7px;
+}
+
+.rating-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--blood-oxidized);
+  border: 1px solid rgba(240, 233, 218, 0.55);
+  color: var(--bone-hi);
+  font-family: 'Antonio', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: inline-grid;
+  place-items: center;
+  line-height: 1;
+}
+
+/* ================= HERO — DIREÇÃO 2: SILENT HILL 3 (VISCERAL & INDUSTRIAL) ================= */
+.sh3-hero {
   position: relative;
   min-height: 100vh;
   padding-top: 52px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  background: var(--black);
   overflow: hidden;
-  background: var(--void);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+  border-bottom: 2px solid #1c140e;
 }
 
-.hero-art-layer {
+.sh3-bg-plate {
   position: absolute;
   inset: 0;
-  z-index: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.hero-art-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 64% center;
+  object-position: center;
+  opacity: 0.78;
+  filter: contrast(1.25) brightness(0.84) sepia(0.16);
   transform: scale(1.03);
-  transition: transform 0.6s var(--ease-expo);
-  filter: contrast(1.06) brightness(0.92);
+  transition: transform 0.7s var(--ease-raw);
+  pointer-events: none;
 }
 
-/* Vertical fluted-glass motion-blur ribs inspired by DOA2 cover */
-.hero-fluted-glass {
+/* Crushed Blacks + Aggressive Edge Vignette */
+.sh3-vignette {
   position: absolute;
   inset: 0;
   z-index: 1;
   pointer-events: none;
   background:
-    linear-gradient(90deg, rgba(4, 6, 11, 0.90) 0%, rgba(4, 6, 11, 0.66) 36%, rgba(6, 12, 26, 0.28) 68%, rgba(4, 7, 14, 0.56) 100%),
-    repeating-linear-gradient(
-      90deg,
-      rgba(255, 255, 255, 0.032) 0px,
-      rgba(255, 255, 255, 0.032) 1px,
-      transparent 1px,
-      transparent 18px
-    );
+    radial-gradient(ellipse 68% 66% at 54% 46%, rgba(12, 8, 5, 0.14) 0%, rgba(5, 4, 3, 0.70) 64%, rgba(2, 2, 1, 0.96) 100%),
+    linear-gradient(90deg, rgba(4, 3, 2, 0.88) 0%, rgba(4, 3, 2, 0.54) 48%, rgba(4, 3, 2, 0.64) 100%);
 }
 
 .hero-stage {
   flex: 1;
   display: flex;
   align-items: center;
-  padding: 56px 0 36px;
+  padding: 54px 0 38px;
 }
 
 .hero-layout {
   width: 100%;
   display: grid;
-  grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.68fr);
-  gap: 52px;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, 0.76fr);
+  gap: 50px;
   align-items: center;
 }
 
-.hero-editorial {
+.hero-left {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 24px;
+  gap: 22px;
 }
 
-/* DOA2 Frosted Glass Title Band + Project ZERO Spectral Cobalt Vertical Bloom */
-.doa-title-band {
+/* Silent Hill 3 Weathered White Title + Dirty Golden-Ochre Camera-Shake Smear + Ghost Echo */
+.sh3-title-wrap {
+  position: relative;
   width: 100%;
-  padding: 24px 0 22px;
-  border-top: 1px solid rgba(255, 255, 255, 0.34);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.34);
-  background: linear-gradient(90deg, rgba(14, 35, 86, 0.42) 0%, rgba(16, 40, 92, 0.24) 68%, transparent 100%);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
+  padding: 18px 0 20px;
+  border-top: 1px solid rgba(200, 164, 92, 0.32);
+  border-bottom: 1px solid rgba(200, 164, 92, 0.32);
 }
 
-.hero-title {
-  font-family: 'Michroma', sans-serif;
-  font-weight: 400;
-  font-size: clamp(2.1rem, 4.35vw, 3.65rem);
-  line-height: 1.12;
+.sh3-title-echo {
+  position: absolute;
+  top: -12px;
+  left: -6px;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: clamp(3.6rem, 7.6vw, 6.4rem);
+  line-height: 0.9;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  text-wrap: balance;
-  color: #f6f9ff;
-  text-shadow:
-    0 -8px 24px rgba(34, 88, 214, 0.72),
-    0 10px 28px rgba(34, 88, 214, 0.78),
-    0 2px 6px rgba(0, 0, 0, 0.85);
+  color: rgba(200, 164, 92, 0.11);
+  filter: blur(4px);
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
 }
 
-.hero-subtitle {
+.sh3-title {
+  position: relative;
+  z-index: 2;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.9rem, 6vw, 5.15rem);
+  line-height: 0.96;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  color: var(--bone-hi);
+  text-shadow:
+    -20px 0 18px rgba(200, 164, 92, 0.56),
+    22px 0 22px rgba(156, 114, 46, 0.52),
+    -5px 0 3px rgba(240, 233, 218, 0.36),
+    5px 0 4px rgba(108, 53, 26, 0.65),
+    0 3px 6px #000000;
+  animation: sh3Tremor 5.4s steps(2, end) infinite;
+}
+
+@keyframes sh3Tremor {
+  0%, 91%, 100% { transform: translate3d(0, 0, 0); }
+  93% { transform: translate3d(-1.5px, 0.5px, 0); }
+  95% { transform: translate3d(1.5px, -0.5px, 0); }
+  97% { transform: translate3d(-1px, 0, 0); }
+}
+
+.sh3-surname {
   display: block;
   margin-top: 10px;
-  font-family: 'Jura', sans-serif;
+  font-family: 'Special Elite', monospace;
   font-weight: 400;
-  font-size: clamp(1rem, 1.85vw, 1.48rem);
-  letter-spacing: 0.34em;
+  font-size: clamp(1rem, 1.9vw, 1.42rem);
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: #a9f5ea;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.92);
+  color: var(--gold-dirty);
+  text-shadow: -8px 0 12px rgba(156, 122, 64, 0.45), 0 2px 6px #000000;
 }
 
-.role-visor {
+.type-visor {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 6px 0 6px 14px;
-  border-left: 2px solid var(--mint-mist);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.94rem;
-  color: #eef4fa;
-  min-height: 34px;
+  padding: 8px 14px;
+  background: rgba(6, 5, 4, 0.86);
+  border-top: 1px solid rgba(200, 164, 92, 0.34);
+  border-bottom: 1px solid rgba(200, 164, 92, 0.34);
+  border-left: 2px solid var(--rust);
+  border-right: 1px solid rgba(200, 164, 92, 0.16);
+  font-family: 'Special Elite', monospace;
+  font-size: 0.96rem;
+  color: var(--bone-hi);
+  min-height: 40px;
 }
 
-.role-visor .prompt {
-  color: var(--cobalt-mist);
+.type-visor .prompt {
+  color: var(--gold-dirty);
 }
 
-.role-visor .cursor {
+.type-visor .cursor {
   display: inline-block;
-  width: 7px;
+  width: 8px;
   height: 1.05em;
-  background: var(--mint-mist);
+  background: var(--gold-dirty);
   vertical-align: text-bottom;
-  animation: blinkCursor 0.9s step-end infinite;
+  animation: blinkRaw 0.88s step-end infinite;
 }
 
-@keyframes blinkCursor {
+@keyframes blinkRaw {
   50% { opacity: 0; }
 }
 
 .hero-desc {
-  max-width: 58ch;
-  font-size: 1.05rem;
-  font-weight: 400;
-  color: var(--silver);
-  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.9);
+  max-width: 56ch;
+  font-size: 1.08rem;
+  color: var(--bone);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
 }
 
 .hero-desc strong {
-  color: #ffffff;
+  color: var(--bone-hi);
   font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--ochre);
+  text-underline-offset: 4px;
 }
 
-/* Minimal Editorial Cover Actions */
+/* Raw Weathered Industrial Actions */
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 14px;
+  gap: 12px;
   padding-top: 4px;
 }
 
@@ -416,147 +464,149 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 13px 26px;
-  font-family: 'Jura', sans-serif;
-  font-weight: 600;
-  font-size: 0.84rem;
-  letter-spacing: 0.2em;
+  padding: 12px 24px;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 0.96rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease-expo);
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease-raw);
 }
 
 .btn.primary {
-  background: var(--pearl);
+  background: var(--bone-hi);
   color: var(--black);
-  border: 1px solid var(--pearl);
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+  border: 1px solid var(--gold-dirty);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.78);
 }
 
 .btn.primary:hover {
-  background: #ffffff;
-  border-color: var(--mint-mist);
+  background: var(--gold-dirty);
+  color: var(--black);
+  border-color: var(--bone-hi);
   transform: translateY(-2px);
 }
 
-.btn.hairline {
-  background: rgba(5, 9, 18, 0.56);
-  color: var(--pearl);
-  border: 1px solid var(--hairline-strong);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+.btn.iron {
+  background: rgba(12, 9, 7, 0.84);
+  color: var(--bone-hi);
+  border: 1px solid rgba(212, 202, 183, 0.42);
+  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.85), 0 8px 22px rgba(0, 0, 0, 0.7);
 }
 
-.btn.hairline:hover {
-  background: rgba(243, 246, 250, 0.14);
-  border-color: #ffffff;
+.btn.iron:hover {
+  background: rgba(108, 53, 26, 0.45);
+  border-color: var(--gold-dirty);
   color: #ffffff;
   transform: translateY(-2px);
 }
 
-/* Right Margin: Phase Paradox Monochrome Vertical Disc Index */
-.hero-index-rail {
-  background: var(--glass-panel);
-  border: 1px solid var(--hairline-dark);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+/* Right Dossier: Silent Hill 3 Evidence / Save Memo Index */
+.sh3-dossier {
+  background: rgba(9, 7, 6, 0.88);
+  border: 1px solid rgba(200, 164, 92, 0.34);
+  box-shadow: inset 0 0 38px rgba(0, 0, 0, 0.92), 0 24px 56px rgba(0, 0, 0, 0.85);
 }
 
-.rail-head {
+.dossier-head {
   padding: 12px 18px;
-  border-bottom: 1px solid var(--hairline-dark);
+  background: linear-gradient(90deg, rgba(58, 31, 18, 0.65) 0%, rgba(16, 12, 9, 0.92) 100%);
+  border-bottom: 1px solid rgba(200, 164, 92, 0.3);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--silver);
+  font-family: 'Special Elite', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  color: var(--bone-hi);
 }
 
-.rail-dot {
-  width: 7px;
-  height: 7px;
-  background: var(--crimson);
+.blood-pip {
+  width: 8px;
+  height: 8px;
+  background: var(--blood-oxidized);
+  border: 1px solid rgba(240, 233, 218, 0.4);
   display: inline-block;
 }
 
-.rail-tracks {
+.dossier-tracks {
   display: flex;
   flex-direction: column;
 }
 
-.rail-item {
+.dossier-row {
   width: 100%;
   text-align: left;
   background: transparent;
   border: none;
-  border-bottom: 1px solid rgba(243, 246, 250, 0.12);
-  padding: 14px 18px;
+  border-bottom: 1px solid rgba(200, 164, 92, 0.16);
+  padding: 13px 18px;
   display: grid;
-  grid-template-columns: 36px minmax(0, 1fr) auto;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
   gap: 12px;
   align-items: center;
   cursor: pointer;
-  transition: background 0.18s ease, padding-left 0.2s var(--ease-expo);
+  transition: background 0.16s ease, padding-left 0.18s var(--ease-raw);
 }
 
-.rail-item:hover,
-.rail-item.active {
-  background: linear-gradient(90deg, rgba(34, 88, 214, 0.28) 0%, rgba(123, 233, 216, 0.08) 100%);
+.dossier-row:hover,
+.dossier-row.active {
+  background: linear-gradient(90deg, rgba(108, 53, 26, 0.34) 0%, rgba(18, 14, 11, 0.85) 100%);
   padding-left: 22px;
 }
 
-.rail-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--mint-mist);
+.dossier-idx {
+  font-family: 'Special Elite', monospace;
+  font-size: 0.8rem;
+  color: var(--gold-dirty);
   white-space: nowrap;
 }
 
-.rail-name {
+.dossier-name {
   display: block;
-  font-family: 'Michroma', sans-serif;
-  font-size: 0.86rem;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
   letter-spacing: 0.08em;
-  color: #ffffff;
+  text-transform: uppercase;
+  color: var(--bone-hi);
 }
 
-.rail-sub {
+.dossier-sub {
   display: block;
-  margin-top: 2px;
-  font-size: 0.82rem;
-  color: var(--ash);
+  font-family: 'Spectral', serif;
+  font-style: italic;
+  font-size: 0.86rem;
+  color: var(--bone-ash);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
-.rail-tag {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--silver);
+.dossier-tag {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.76rem;
+  color: var(--gold-dirty);
   white-space: nowrap;
 }
 
-.rail-preview {
+.dossier-preview {
   padding: 16px 18px 18px;
-  background: rgba(3, 5, 10, 0.76);
+  background: rgba(5, 4, 3, 0.92);
 }
 
-.rail-preview-desc {
-  font-size: 0.88rem;
+.dossier-preview-desc {
+  font-size: 0.92rem;
   line-height: 1.54;
-  color: var(--silver);
+  color: var(--bone);
   min-height: 3.1em;
 }
 
-.rail-preview-foot {
-  margin-top: 14px;
-  padding-top: 12px;
-  border-top: 1px solid rgba(243, 246, 250, 0.12);
+.dossier-preview-foot {
+  margin-top: 13px;
+  padding-top: 11px;
+  border-top: 1px dashed rgba(200, 164, 92, 0.25);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -564,97 +614,90 @@ button {
   flex-wrap: wrap;
 }
 
-.rail-preview-meta {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--ash);
+.dossier-preview-meta {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.76rem;
+  color: var(--bone-ash);
 }
 
-.rail-preview-actions {
+.dossier-preview-actions {
   display: inline-flex;
   gap: 8px;
 }
 
 .mini-btn {
   padding: 6px 12px;
-  font-family: 'Jura', sans-serif;
-  font-weight: 600;
-  font-size: 0.75rem;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  background: transparent;
-  color: var(--pearl);
-  border: 1px solid var(--hairline-strong);
+  background: rgba(16, 12, 9, 0.9);
+  color: var(--bone-hi);
+  border: 1px solid rgba(212, 202, 183, 0.38);
   cursor: pointer;
   transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
 .mini-btn:hover {
-  background: var(--pearl);
+  background: var(--gold-dirty);
   color: var(--black);
-  border-color: var(--pearl);
+  border-color: var(--gold-dirty);
 }
 
 .mini-btn.live {
-  background: var(--pearl);
+  background: var(--bone-hi);
   color: var(--black);
-  border-color: var(--pearl);
+  border-color: var(--gold-dirty);
 }
 
 .mini-btn.live:hover {
-  background: var(--mint-mist);
-  border-color: var(--mint-mist);
+  background: var(--gold-dirty);
+  color: var(--black);
 }
 
-/* Bottom PS2 Cover-Art Colophon Strip inside Hero */
+/* Bottom Analog Film-Strip Colophon inside Hero */
 .hero-colophon {
   position: relative;
-  z-index: 3;
-  border-top: 1px solid rgba(243, 246, 250, 0.16);
-  background: rgba(0, 0, 0, 0.62);
-  backdrop-filter: blur(8px);
+  z-index: 4;
+  border-top: 1px solid rgba(200, 164, 92, 0.24);
+  background: rgba(4, 3, 2, 0.86);
 }
 
 .hero-colophon-inner {
-  max-width: 1220px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 13px 36px;
+  padding: 13px 34px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 14px;
   flex-wrap: wrap;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--silver);
+  color: var(--bone-ash);
 }
 
-.colophon-stamp {
+.stamp-inline {
   display: inline-flex;
   align-items: center;
   gap: 10px;
 }
 
-.crimson-mark {
-  display: inline-block;
-  width: 8px;
-  height: 8px;
-  background: var(--crimson);
-}
-
-/* ================= SECTION 1: SOBRE MIM — PHASE PARADOX CLINICAL LIGHT SPREAD ================= */
-.phase-section {
+/* ================= SECTION 1: SOBRE MIM — DIREÇÃO 1: SILENT HILL 2 (PSICOLÓGICO & ETÉREO) ================= */
+.sh2-fog {
   position: relative;
-  background: var(--phase-ground);
-  color: var(--phase-ink);
-  padding: 108px 0;
+  background: var(--sh2-cream);
+  color: var(--sh2-ink);
+  padding: 112px 0;
   overflow: hidden;
-  border-bottom: 1px solid #000000;
+  border-top: 2px solid #040302;
+  border-bottom: 2px solid #040302;
 }
 
-.phase-bg-img {
+.sh2-bg-plate {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -662,241 +705,316 @@ button {
   object-fit: cover;
   object-position: left center;
   pointer-events: none;
-  opacity: 0.92;
+  opacity: 0.95;
+  filter: contrast(1.04) saturate(1.06);
 }
 
-.phase-head {
+/* High-Key Claustrophobic Bloom + Soft Blurred Memory Vignette + Analog Monitor Lines */
+.sh2-bloom-veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 68% 64% at 62% 45%, rgba(242, 246, 232, 0.52) 0%, rgba(215, 222, 195, 0.2) 55%, rgba(52, 61, 41, 0.42) 100%),
+    repeating-linear-gradient(to bottom, rgba(17, 21, 14, 0.032) 0 1px, transparent 1px 3px),
+    linear-gradient(90deg, transparent 22%, rgba(17, 21, 14, 0.09) 22.05%, transparent 22.12%, transparent 79%, rgba(255, 255, 245, 0.35) 79.05%, transparent 79.14%);
+}
+
+/* Silent Hill 2 Condensed Black Heading + Chaotic Wire/Cobweb Threads + Translucent Ghost Echo */
+.sh2-head {
+  position: relative;
   display: flex;
-  align-items: baseline;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
   padding-bottom: 20px;
   margin-bottom: 48px;
-  border-bottom: 1px solid var(--phase-ink);
+  border-bottom: 1px solid var(--sh2-ink);
 }
 
-.phase-head h2 {
-  font-family: 'Jura', sans-serif;
-  font-weight: 300;
-  font-size: clamp(2.1rem, 4.2vw, 3.25rem);
-  letter-spacing: 0.28em;
+.sh2-title-box {
+  position: relative;
+  display: inline-block;
+}
+
+.sh2-title-echo {
+  position: absolute;
+  top: -18px;
+  left: -8px;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: clamp(3.6rem, 7.2vw, 5.8rem);
+  line-height: 0.86;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  text-wrap: balance;
-  color: var(--phase-ink);
+  color: rgba(37, 44, 31, 0.14);
+  filter: blur(3.5px);
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
 }
 
-.phase-meta {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
+.sh2-wire-svg {
+  position: absolute;
+  top: -12px;
+  left: -24px;
+  width: calc(100% + 70px);
+  height: calc(100% + 24px);
+  pointer-events: none;
+  z-index: 3;
+  opacity: 0.72;
+}
+
+.sh2-head h2 {
+  position: relative;
+  z-index: 2;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.5rem, 5vw, 3.9rem);
+  line-height: 0.94;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--phase-muted);
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
+  color: var(--sh2-ink);
+  text-shadow: 0 0 18px rgba(242, 246, 232, 0.9);
 }
 
-.phase-grid {
+.sh2-meta {
+  font-family: 'Special Elite', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  color: var(--sh2-body);
+}
+
+.sh2-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
-  gap: 64px;
+  grid-template-columns: minmax(0, 1.24fr) minmax(0, 0.76fr);
+  gap: 58px;
   align-items: start;
 }
 
-.phase-bio-col {
+.sh2-bio-col {
   display: flex;
   flex-direction: column;
-  gap: 36px;
+  gap: 34px;
 }
 
-.phase-lead-split {
+.sh2-lead-split {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
-  gap: 36px;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 34px;
 }
 
-.phase-block h3 {
-  font-family: 'Jura', sans-serif;
-  font-weight: 600;
-  font-size: 0.92rem;
-  letter-spacing: 0.22em;
+.sh2-block h3 {
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--phase-ink);
-  margin-bottom: 12px;
+  color: var(--sh2-ink);
+  margin-bottom: 10px;
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
 }
 
-.phase-block p {
-  font-size: 1.02rem;
-  color: var(--phase-body);
-  max-width: 62ch;
+.sh2-block p {
+  font-size: 1.04rem;
+  color: var(--sh2-body);
+  max-width: 60ch;
 }
 
-.phase-status-note {
-  padding-left: 18px;
-  border-left: 2px solid var(--mint-deep);
+.sh2-status-memo {
+  padding: 16px 18px;
+  background: rgba(240, 244, 228, 0.54);
+  border-left: 2px solid var(--sh2-ink);
+  border-top: 1px solid var(--sh2-rule);
+  border-right: 1px solid var(--sh2-rule);
+  border-bottom: 1px solid var(--sh2-rule);
 }
 
-.phase-focus {
-  padding-top: 28px;
-  border-top: 1px solid var(--phase-rule);
+.sh2-focus {
+  padding-top: 26px;
+  border-top: 1px solid var(--sh2-rule);
 }
 
-.phase-focus h3 {
-  font-family: 'Jura', sans-serif;
-  font-weight: 600;
-  font-size: 0.92rem;
-  letter-spacing: 0.22em;
+.sh2-focus h3 {
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--phase-ink);
-  margin-bottom: 16px;
+  color: var(--sh2-ink);
+  margin-bottom: 14px;
 }
 
-.phase-list {
+.sh2-list {
   list-style: none;
 }
 
-.phase-list li {
+.sh2-list li {
   display: grid;
-  grid-template-columns: 44px minmax(0, 1fr);
-  gap: 14px;
-  padding: 13px 0;
-  border-bottom: 1px solid var(--phase-rule);
-  color: var(--phase-body);
-  font-size: 0.98rem;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--sh2-rule);
+  color: var(--sh2-body);
+  font-size: 1.01rem;
 }
 
-.phase-list li:last-child {
+.sh2-list li:last-child {
   border-bottom: none;
 }
 
-.phase-idx {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.78rem;
-  color: var(--mint-deep);
-  font-weight: 500;
+.sh2-idx {
+  font-family: 'Special Elite', monospace;
+  font-size: 0.82rem;
+  color: var(--sh2-moss-dark);
   padding-top: 2px;
 }
 
-/* Right Stack Column — Pure Editorial Typographic Matrix */
-.phase-stack-col {
-  padding-left: 36px;
-  border-left: 1px solid var(--phase-rule);
+/* Right Stack Column — Clinical Fog-World Dossier */
+.sh2-stack-col {
+  padding-left: 34px;
+  border-left: 1px solid var(--sh2-rule);
   display: flex;
   flex-direction: column;
-  gap: 26px;
+  gap: 24px;
 }
 
-.phase-stack-col h3 {
-  font-family: 'Jura', sans-serif;
-  font-weight: 600;
-  font-size: 0.92rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--phase-ink);
-}
-
-.stack-group-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
+.sh2-stack-col h3 {
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 1.15rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--phase-muted);
-  margin-bottom: 10px;
+  color: var(--sh2-ink);
 }
 
-.phase-tags {
+.sh2-group-label {
+  font-family: 'Special Elite', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--sh2-body);
+  margin-bottom: 9px;
+}
+
+.sh2-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 7px;
 }
 
-.phase-tag {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.78rem;
-  padding: 5px 11px;
-  color: var(--phase-ink);
-  background: rgba(255, 255, 255, 0.76);
-  border: 1px solid rgba(16, 22, 30, 0.24);
-  transition: border-color 0.16s ease, background 0.16s ease;
+.sh2-tag {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  color: var(--sh2-ink);
+  background: rgba(242, 246, 232, 0.72);
+  border: 1px solid rgba(17, 21, 14, 0.34);
+  transition: background 0.16s ease, color 0.16s ease;
 }
 
-.phase-tag:hover {
-  border-color: var(--phase-ink);
-  background: #ffffff;
+.sh2-tag:hover {
+  background: var(--sh2-ink);
+  color: var(--sh2-bloom);
 }
 
-.phase-tag.core {
-  background: var(--phase-mint-tint);
-  border-color: rgba(12, 114, 103, 0.45);
-  color: #083d37;
-  font-weight: 500;
+.sh2-tag.core {
+  background: rgba(156, 165, 120, 0.34);
+  border-color: var(--sh2-ink);
+  font-weight: 700;
 }
 
-/* ================= SECTION 2: PROJETOS — DOA2 / SILENT HILL 3 NOIR ARCHIVE ================= */
-.noir-projects {
+/* ================= SECTION 2: PROJETOS — DIREÇÃO 2: SILENT HILL 3 INDUSTRIAL ARCHIVE ================= */
+.sh3-projects {
   position: relative;
-  padding: 108px 0;
-  background:
-    radial-gradient(ellipse 68% 42% at 78% 12%, rgba(34, 88, 214, 0.22), transparent 70%),
-    radial-gradient(ellipse 56% 40% at 14% 72%, rgba(123, 233, 216, 0.08), transparent 68%),
-    var(--void);
+  padding: 112px 0;
+  background: var(--void);
   overflow: hidden;
 }
 
-/* Subtle vertical fluted-glass skyscraper streaks (DOA2 atmosphere) */
-.noir-projects::before {
-  content: '';
+.sh3-projects-bg {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.24;
+  filter: contrast(1.35) brightness(0.65) sepia(0.24);
   pointer-events: none;
-  opacity: 0.32;
-  background: repeating-linear-gradient(
-    90deg,
-    rgba(255, 255, 255, 0.025) 0px,
-    rgba(255, 255, 255, 0.025) 1px,
-    transparent 1px,
-    transparent 28px
-  );
 }
 
-.noir-head {
+.sh3-projects-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 30%, rgba(16, 11, 7, 0.42), rgba(5, 4, 3, 0.96) 86%);
+}
+
+.sh3-head {
+  position: relative;
   display: flex;
-  align-items: baseline;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 20px;
   flex-wrap: wrap;
-  padding-bottom: 20px;
-  margin-bottom: 34px;
-  border-bottom: 1px solid var(--hairline-strong);
+  padding-bottom: 18px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid var(--rule-bone);
 }
 
-.noir-head h2 {
-  font-family: 'Michroma', sans-serif;
-  font-weight: 400;
-  font-size: clamp(1.85rem, 3.6vw, 2.75rem);
-  letter-spacing: 0.18em;
+.sh3-head-title-wrap {
+  position: relative;
+}
+
+.sh3-head-echo {
+  position: absolute;
+  top: -14px;
+  left: -4px;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: clamp(3rem, 5.8vw, 4.8rem);
+  line-height: 0.86;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  text-wrap: balance;
-  color: #ffffff;
-  text-shadow: 0 6px 24px rgba(34, 88, 214, 0.45);
+  color: rgba(200, 164, 92, 0.09);
+  filter: blur(3px);
+  pointer-events: none;
+  user-select: none;
 }
 
-.noir-status {
+.sh3-head h2 {
+  position: relative;
+  z-index: 2;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.4rem, 4.6vw, 3.6rem);
+  line-height: 0.95;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--bone-hi);
+  text-shadow:
+    -14px 0 16px rgba(200, 164, 92, 0.46),
+    14px 0 18px rgba(108, 53, 26, 0.55),
+    0 2px 6px #000000;
+}
+
+.sh3-sync-meta {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--silver);
+  font-family: 'Special Elite', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--bone);
 }
 
-.noir-toolbar {
+.sh3-toolbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -904,7 +1022,7 @@ button {
   flex-wrap: wrap;
   margin-bottom: 34px;
   padding-bottom: 16px;
-  border-bottom: 1px solid rgba(243, 246, 250, 0.14);
+  border-bottom: 1px dashed var(--rule-rust);
 }
 
 .filter-tabs {
@@ -915,27 +1033,27 @@ button {
 
 .filter-pill {
   padding: 8px 16px;
-  background: transparent;
-  color: var(--ash);
-  border: 1px solid rgba(243, 246, 250, 0.18);
-  font-family: 'Jura', sans-serif;
-  font-weight: 600;
-  font-size: 0.78rem;
-  letter-spacing: 0.18em;
+  background: rgba(12, 9, 7, 0.82);
+  color: var(--bone-ash);
+  border: 1px solid rgba(200, 164, 92, 0.24);
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+  transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
 .filter-pill:hover {
-  color: #ffffff;
-  border-color: var(--hairline-strong);
+  color: var(--bone-hi);
+  border-color: var(--gold-dirty);
 }
 
 .filter-pill.active {
-  background: var(--pearl);
+  background: var(--bone-hi);
   color: var(--black);
-  border-color: var(--pearl);
+  border-color: var(--gold-dirty);
 }
 
 .sync-btn {
@@ -943,20 +1061,20 @@ button {
   align-items: center;
   gap: 9px;
   padding: 8px 14px;
-  background: transparent;
-  color: var(--mint-mist);
-  border: 1px solid rgba(123, 233, 216, 0.38);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.1em;
+  background: rgba(12, 9, 7, 0.85);
+  color: var(--gold-dirty);
+  border: 1px solid rgba(200, 164, 92, 0.42);
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
   cursor: pointer;
   transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
 }
 
 .sync-btn:hover {
-  background: rgba(123, 233, 216, 0.12);
-  border-color: var(--mint-mist);
-  color: #ffffff;
+  background: rgba(108, 53, 26, 0.42);
+  color: var(--bone-hi);
+  border-color: var(--bone-hi);
 }
 
 .sync-btn.loading svg {
@@ -973,231 +1091,233 @@ button {
   gap: 44px;
 }
 
-/* 3 Featured PS2 Disc-Sleeve Editorial Plates */
+/* 3 Featured Corroded Evidence Plates */
 .featured-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
 }
 
-.disc-plate {
+.evidence-plate {
   position: relative;
   display: flex;
   flex-direction: column;
-  background: rgba(9, 14, 26, 0.84);
-  border: 1px solid rgba(243, 246, 250, 0.22);
-  overflow: hidden;
-  transition: transform 0.24s var(--ease-expo), border-color 0.2s ease, box-shadow 0.24s ease;
+  background: rgba(11, 8, 6, 0.90);
+  border: 1px solid rgba(200, 164, 92, 0.30);
+  box-shadow: inset 0 0 42px rgba(0, 0, 0, 0.88), 0 18px 44px rgba(0, 0, 0, 0.76);
+  transition: transform 0.22s var(--ease-raw), border-color 0.18s ease;
 }
 
-.disc-plate:hover {
+.evidence-plate:hover {
   transform: translateY(-4px);
-  border-color: rgba(243, 246, 250, 0.65);
-  box-shadow: 0 22px 48px rgba(0, 0, 0, 0.68);
+  border-color: var(--gold-dirty);
 }
 
-/* Atmospheric PS2 Cover Strip at Top of Featured Plate */
-.disc-plate-banner {
-  position: relative;
-  padding: 16px 20px;
+.evidence-banner {
+  padding: 13px 18px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background:
-    linear-gradient(125deg, rgba(14, 35, 86, 0.86) 0%, rgba(7, 14, 30, 0.94) 62%, rgba(18, 66, 72, 0.54) 100%);
-  border-bottom: 1px solid rgba(243, 246, 250, 0.18);
+  background: linear-gradient(125deg, rgba(64, 32, 16, 0.74) 0%, rgba(16, 11, 8, 0.95) 68%, rgba(82, 59, 38, 0.42) 100%);
+  border-bottom: 1px solid rgba(200, 164, 92, 0.26);
+  font-family: 'Special Elite', monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--bone-hi);
 }
 
-.disc-plate-id {
+.evidence-id {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  color: var(--pearl);
+  gap: 9px;
 }
 
-.disc-plate-icon {
-  color: var(--mint-mist);
+.evidence-icon {
+  color: var(--gold-dirty);
   display: inline-flex;
   align-items: center;
 }
 
-.disc-plate-body {
-  padding: 22px 22px 24px;
+.evidence-body {
+  padding: 20px 20px 22px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 13px;
   flex-grow: 1;
 }
 
-.disc-plate h3 {
-  font-family: 'Michroma', sans-serif;
-  font-weight: 400;
-  font-size: 1.25rem;
+.evidence-plate h3 {
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 1.65rem;
+  line-height: 1.04;
   letter-spacing: 0.08em;
-  color: #ffffff;
+  text-transform: uppercase;
+  color: var(--bone-hi);
+  text-shadow: -8px 0 12px rgba(200, 164, 92, 0.26), 0 2px 5px #000000;
   overflow-wrap: anywhere;
 }
 
-.disc-plate h3 .sub {
+.evidence-plate h3 .sub {
   display: block;
-  margin-top: 6px;
-  font-family: 'Jura', sans-serif;
-  font-weight: 500;
+  margin-top: 5px;
+  font-family: 'Special Elite', monospace;
+  font-weight: 400;
   font-size: 0.8rem;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--mint-mist);
+  color: var(--gold-dirty);
+  text-shadow: none;
 }
 
-.disc-meta-line {
+.evidence-meta {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 8px 0;
-  border-top: 1px solid rgba(243, 246, 250, 0.12);
-  border-bottom: 1px solid rgba(243, 246, 250, 0.12);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--ash);
+  padding: 7px 0;
+  border-top: 1px dashed rgba(200, 164, 92, 0.24);
+  border-bottom: 1px dashed rgba(200, 164, 92, 0.24);
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.76rem;
+  color: var(--bone-ash);
 }
 
-.disc-meta-line .star-val {
-  color: var(--pearl);
+.evidence-meta .star-val {
+  color: var(--gold-dirty);
+  font-weight: 700;
 }
 
-.disc-plate p {
-  font-size: 0.94rem;
-  color: var(--silver);
+.evidence-plate p {
+  font-size: 0.96rem;
+  color: var(--bone);
   flex-grow: 1;
 }
 
-.disc-tags {
+.evidence-tags {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
 
-.disc-tag {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  padding: 3px 9px;
-  color: var(--silver);
-  border: 1px solid rgba(243, 246, 250, 0.2);
-  background: rgba(255, 255, 255, 0.03);
+.evidence-tag {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.76rem;
+  padding: 3px 8px;
+  color: var(--bone);
+  border: 1px solid rgba(212, 202, 183, 0.24);
+  background: rgba(20, 15, 11, 0.75);
 }
 
-.disc-tag.accent {
-  color: var(--mint-mist);
-  border-color: rgba(123, 233, 216, 0.34);
+.evidence-tag.ochre {
+  color: var(--gold-dirty);
+  border-color: rgba(200, 164, 92, 0.42);
 }
 
-.disc-actions {
+.evidence-actions {
   display: flex;
   gap: 8px;
   padding-top: 8px;
 }
 
-/* Hairline PS2 Manual Tracklist Table for Secondary Repositories */
-.manual-index {
-  border-top: 1px solid var(--hairline-strong);
+/* Raw Oxidized Ledger for Secondary Synced Repositories */
+.ledger-wrap {
+  border-top: 1px solid var(--rule-bone);
+  background: rgba(8, 6, 5, 0.76);
 }
 
-.manual-index-head {
-  padding: 14px 4px;
+.ledger-head {
+  padding: 14px 10px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ash);
-  border-bottom: 1px solid rgba(243, 246, 250, 0.14);
+  font-family: 'Special Elite', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--gold-dirty);
+  border-bottom: 1px solid rgba(200, 164, 92, 0.24);
 }
 
-.manual-row {
+.ledger-row {
   display: grid;
-  grid-template-columns: 64px minmax(0, 1.45fr) 136px 104px auto;
-  gap: 18px;
+  grid-template-columns: 60px minmax(0, 1.45fr) 138px 106px auto;
+  gap: 16px;
   align-items: center;
-  padding: 18px 8px;
-  border-bottom: 1px solid rgba(243, 246, 250, 0.13);
-  transition: background 0.18s ease, padding-left 0.2s var(--ease-expo);
+  padding: 17px 10px;
+  border-bottom: 1px dashed rgba(200, 164, 92, 0.20);
+  transition: background 0.16s ease, padding-left 0.18s var(--ease-raw);
 }
 
-.manual-row:hover {
-  background: rgba(34, 88, 214, 0.14);
-  padding-left: 14px;
+.ledger-row:hover {
+  background: rgba(108, 53, 26, 0.22);
+  padding-left: 16px;
 }
 
-.manual-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.78rem;
-  color: var(--mint-mist);
+.ledger-num {
+  font-family: 'Special Elite', monospace;
+  font-size: 0.82rem;
+  color: var(--gold-dirty);
   white-space: nowrap;
 }
 
-.manual-main {
+.ledger-main {
   min-width: 0;
 }
 
-.manual-name {
-  font-family: 'Michroma', sans-serif;
-  font-size: 0.96rem;
+.ledger-name {
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 1.18rem;
   letter-spacing: 0.06em;
-  color: #ffffff;
+  text-transform: uppercase;
+  color: var(--bone-hi);
   overflow-wrap: anywhere;
 }
 
-.manual-desc {
-  margin-top: 4px;
-  font-size: 0.9rem;
-  color: var(--silver);
+.ledger-desc {
+  margin-top: 3px;
+  font-size: 0.92rem;
+  color: var(--bone);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
 
-.manual-lang {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--silver);
-  border: 1px solid rgba(243, 246, 250, 0.22);
-  padding: 4px 10px;
+.ledger-lang {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.76rem;
+  color: var(--bone);
+  border: 1px solid rgba(200, 164, 92, 0.30);
+  padding: 4px 9px;
   text-align: center;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
-.manual-date {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  color: var(--ash);
+.ledger-date {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.76rem;
+  color: var(--bone-ash);
   text-align: right;
   white-space: nowrap;
 }
 
-.manual-actions {
+.ledger-actions {
   display: inline-flex;
   justify-content: flex-end;
   gap: 8px;
 }
 
 .projects-empty {
-  padding: 42px 24px;
+  padding: 40px 24px;
   text-align: center;
-  border: 1px solid var(--hairline-dark);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.85rem;
-  color: var(--silver);
+  border: 1px dashed var(--rule-rust);
+  font-family: 'Special Elite', monospace;
+  color: var(--bone);
 }
 
 .projects-more-wrap {
@@ -1206,69 +1326,93 @@ button {
   margin-top: 34px;
 }
 
-/* ================= SECTION 3: CONTATO — SILENT HILL 3 / PROJECT ZERO NOIR CLOSE ================= */
-.contact-section {
+/* ================= SECTION 3: CONTATO — SILENT HILL 3 CRUSHED BLACK & DIRTY GOLD SMEAR ================= */
+.sh3-contact {
   position: relative;
-  padding: 112px 0;
+  padding: 118px 0;
   background: var(--black);
-  border-top: 1px solid rgba(243, 246, 250, 0.22);
+  border-top: 1px solid rgba(200, 164, 92, 0.30);
   overflow: hidden;
 }
 
-.contact-bg-img {
+.sh3-contact-bg {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center;
   transform: scaleX(-1);
-  opacity: 0.26;
-  filter: grayscale(0.25) contrast(1.1);
+  opacity: 0.36;
+  filter: contrast(1.4) brightness(0.55) sepia(0.25);
   pointer-events: none;
 }
 
-.contact-scrim {
+.sh3-contact-vignette {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse 75% 75% at 50% 50%, rgba(14, 35, 86, 0.34), rgba(0, 0, 0, 0.9) 76%);
   pointer-events: none;
+  background: radial-gradient(ellipse 68% 68% at 50% 50%, rgba(18, 12, 7, 0.38), rgba(3, 2, 2, 0.96) 80%);
 }
 
-.contact-box {
+.contact-frame {
   position: relative;
-  z-index: 3;
+  z-index: 4;
   max-width: 760px;
   margin: 0 auto;
   text-align: center;
-  padding: 52px 40px;
-  border-top: 1px solid var(--hairline-strong);
-  border-bottom: 1px solid var(--hairline-strong);
-  background: rgba(5, 8, 16, 0.62);
-  backdrop-filter: blur(8px);
+  padding: 54px 38px;
+  border-top: 1px solid rgba(200, 164, 92, 0.44);
+  border-bottom: 1px solid rgba(200, 164, 92, 0.44);
+  background: rgba(7, 5, 4, 0.78);
+  box-shadow: inset 0 0 48px rgba(0, 0, 0, 0.92);
 }
 
-.contact-box h2 {
-  font-family: 'Michroma', sans-serif;
-  font-weight: 400;
-  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+.contact-echo {
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: clamp(3rem, 6.2vw, 4.9rem);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  text-wrap: balance;
-  color: #ffffff;
-  text-shadow:
-    -14px 0 28px rgba(243, 246, 250, 0.32),
-    14px 0 28px rgba(34, 88, 214, 0.48);
+  color: rgba(200, 164, 92, 0.09);
+  filter: blur(4px);
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
 }
 
-.contact-box p {
+.contact-frame h2 {
+  position: relative;
+  z-index: 2;
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: clamp(2.25rem, 4.6vw, 3.5rem);
+  line-height: 1;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-wrap: balance;
+  color: var(--bone-hi);
+  text-shadow:
+    -22px 0 22px rgba(200, 164, 92, 0.54),
+    22px 0 24px rgba(156, 114, 46, 0.50),
+    0 3px 6px #000000;
+}
+
+.contact-frame p {
+  position: relative;
+  z-index: 2;
   margin: 18px auto 0;
   max-width: 50ch;
-  font-size: 1.04rem;
-  color: var(--silver);
+  font-size: 1.08rem;
+  color: var(--bone);
 }
 
 .contact-links {
+  position: relative;
+  z-index: 2;
   margin-top: 34px;
   display: flex;
   justify-content: center;
@@ -1284,32 +1428,33 @@ button {
   gap: 11px;
   min-width: 164px;
   padding: 13px 24px;
-  background: rgba(5, 8, 16, 0.72);
-  color: var(--pearl);
-  border: 1px solid var(--hairline-strong);
-  font-family: 'Jura', sans-serif;
-  font-weight: 600;
-  font-size: 0.84rem;
-  letter-spacing: 0.2em;
+  background: rgba(12, 9, 7, 0.88);
+  color: var(--bone-hi);
+  border: 1px solid rgba(200, 164, 92, 0.46);
+  font-family: 'Antonio', sans-serif;
+  font-weight: 700;
+  font-size: 0.96rem;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.2s var(--ease-expo);
+  box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.85);
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s var(--ease-raw);
 }
 
 .contact-btn:hover {
-  background: var(--pearl);
+  background: var(--bone-hi);
   color: var(--black);
-  border-color: var(--pearl);
+  border-color: var(--gold-dirty);
   transform: translateY(-2px);
 }
 
-/* ================= FOOTER: PS2 BACK-COVER COLOPHON ================= */
+/* ================= FOOTER: ANALOG PS2 BACK-COVER COLOPHON ================= */
 footer {
   background: var(--black);
-  border-top: 1px solid rgba(255, 255, 255, 0.24);
+  border-top: 1px solid rgba(200, 164, 92, 0.28);
   padding: 26px 0;
   position: relative;
-  z-index: 3;
+  z-index: 4;
 }
 
 .footer-inner {
@@ -1321,10 +1466,10 @@ footer {
 }
 
 .mono-chip {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.78rem;
   letter-spacing: 0.1em;
-  color: var(--ash);
+  color: var(--bone-ash);
   display: inline-flex;
   align-items: center;
   gap: 12px;
@@ -1335,14 +1480,14 @@ footer {
   border: none;
   padding: 0;
   font: inherit;
-  color: var(--pearl);
+  color: var(--bone-hi);
   cursor: pointer;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
 
 .mono-chip .link-btn:hover {
-  color: var(--mint-mist);
+  color: var(--gold-dirty);
 }
 
 .barcode {
@@ -1356,7 +1501,7 @@ footer {
 .barcode span {
   display: block;
   height: 100%;
-  background: var(--pearl);
+  background: var(--bone);
 }
 
 /* ================= RESPONSIVE ================= */
@@ -1365,99 +1510,100 @@ footer {
     grid-template-columns: 1fr;
     gap: 36px;
   }
-  .phase-grid {
+  .sh2-grid {
     grid-template-columns: 1fr;
-    gap: 44px;
+    gap: 40px;
   }
-  .phase-stack-col {
+  .sh2-stack-col {
     padding-left: 0;
-    padding-top: 32px;
+    padding-top: 30px;
     border-left: none;
-    border-top: 1px solid var(--phase-rule);
+    border-top: 1px solid var(--sh2-rule);
   }
   .featured-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .manual-row {
-    grid-template-columns: 56px minmax(0, 1fr) auto;
+  .ledger-row {
+    grid-template-columns: 52px minmax(0, 1fr) auto;
     gap: 12px;
   }
-  .manual-lang,
-  .manual-date {
+  .ledger-lang,
+  .ledger-date {
     display: none;
   }
-  .ps2-edition,
-  .ps2-clock {
+  .brand-sub,
+  .top-clock {
     display: none;
   }
 }
 
 @media (max-width: 700px) {
   .container,
-  .ps2-banner-inner,
+  .ps2-top-inner,
   .hero-colophon-inner {
     padding-left: 18px;
     padding-right: 18px;
   }
-  .ps2-banner {
+  .ps2-top {
     height: 50px;
   }
-  .ps2-wordmark {
-    font-size: 0.8rem;
-    letter-spacing: 0.15em;
-  }
-  .ps2-nav {
+  .top-nav {
     gap: 14px;
   }
-  .ps2-nav button {
-    font-size: 0.75rem;
+  .top-nav button {
+    font-size: 0.76rem;
     letter-spacing: 0.12em;
   }
-  .pal-box {
+  .pal-stamp,
+  .rating-dot {
     display: none;
   }
-  .hero {
+  .sh3-hero {
     padding-top: 50px;
   }
   .hero-stage {
-    padding: 34px 0 28px;
+    padding: 32px 0 28px;
   }
-  .hero-title {
-    letter-spacing: 0.08em;
+  .sh3-title-echo,
+  .sh2-title-echo,
+  .contact-echo {
+    display: none;
   }
-  .hero-subtitle {
-    letter-spacing: 0.2em;
-  }
-  .phase-section,
-  .noir-projects,
-  .contact-section {
+  .sh2-fog,
+  .sh3-projects,
+  .sh3-contact {
     padding: 72px 0;
   }
-  .phase-head h2 {
-    letter-spacing: 0.16em;
+  .sh2-bg-plate {
+    object-position: 36% center;
   }
-  .phase-lead-split {
+  .sh2-bloom-veil {
+    background:
+      radial-gradient(ellipse 92% 76% at 50% 45%, rgba(235, 240, 222, 0.56) 0%, rgba(215, 222, 195, 0.34) 68%, rgba(52, 61, 41, 0.38) 100%),
+      repeating-linear-gradient(to bottom, rgba(17, 21, 14, 0.032) 0 1px, transparent 1px 3px);
+  }
+  .sh2-lead-split {
     grid-template-columns: 1fr;
     gap: 24px;
   }
   .featured-grid {
     grid-template-columns: 1fr;
   }
-  .manual-row {
+  .ledger-row {
     grid-template-columns: minmax(0, 1fr);
     gap: 10px;
-    padding: 16px 4px;
+    padding: 16px 8px;
   }
-  .manual-actions {
+  .ledger-actions {
     justify-content: flex-start;
   }
-  .rail-item {
+  .dossier-row {
     grid-template-columns: max-content minmax(0, 1fr);
   }
-  .rail-tag {
+  .dossier-tag {
     display: none;
   }
-  .contact-box {
+  .contact-frame {
     padding: 36px 20px;
   }
   .contact-btn {
@@ -1467,56 +1613,57 @@ footer {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .role-visor .cursor { animation: none; }
-  .hero-art-img { transition: none; }
+  .sh3-title, .type-visor .cursor { animation: none; }
+  .sh3-bg-plate { transition: none; }
 }
 </style>
 </head>
 <body>
 
-<div class="film-grain" aria-hidden="true"></div>
+<div class="analog-grain" aria-hidden="true"></div>
+<div class="analog-scratches" aria-hidden="true"></div>
 
-<!-- ICONIC SOLID-BLACK PLAYSTATION 2 HEADER BANNER -->
-<header class="ps2-banner">
-  <div class="ps2-banner-inner">
-    <button class="ps2-brand" type="button" data-scroll="top" aria-label="Voltar ao topo">
-      <span class="ps2-wordmark">PRK<span class="num">071</span></span>
-      <span class="ps2-edition">PORTFOLIO EDITION</span>
+<!-- PLAYSTATION 2 SURVIVAL-HORROR TOP BANNER -->
+<header class="ps2-top">
+  <div class="ps2-top-inner">
+    <button class="brand-btn" type="button" data-scroll="top" aria-label="Voltar ao topo">
+      <span class="brand-mark">PRK·071</span>
+      <span class="brand-sub">ARCHIVE // 2001–2026</span>
     </button>
 
-    <nav class="ps2-nav" aria-label="Navegação principal">
+    <nav class="top-nav" aria-label="Navegação principal">
       <button type="button" data-scroll="#sobre">Sobre</button>
       <button type="button" data-scroll="#projetos">Projetos</button>
       <button type="button" data-scroll="#contato">Contato</button>
     </nav>
 
-    <div class="ps2-region-group">
-      <span class="ps2-clock tabular" id="y2k-clock">00:00:00</span>
-      <span class="pal-box" aria-hidden="true"><span class="region">PAL</span><span class="code">BR</span></span>
+    <div class="top-right">
+      <span class="top-clock tabular" id="y2k-clock">00:00:00</span>
+      <span class="pal-stamp" aria-hidden="true"><span class="r">PAL</span><span class="c">BR</span></span>
+      <span class="rating-dot" aria-hidden="true">18</span>
     </div>
   </div>
 </header>
 
 <main>
-  <!-- HERO: PS2 COVER-ART SPREAD -->
-  <section class="hero" aria-label="Apresentação">
-    <div class="hero-art-layer">
-      <img class="hero-art-img" id="hero-art-img" src="./assets/ps2-hero-bg.jpg" alt="" aria-hidden="true">
-    </div>
-    <div class="hero-fluted-glass" aria-hidden="true"></div>
+  <!-- HERO — DIREÇÃO 2: SILENT HILL 3 (VISCERAL & INDUSTRIAL) -->
+  <section class="sh3-hero" aria-label="Apresentação">
+    <img class="sh3-bg-plate" id="hero-art-img" src="./assets/sh3-otherworld.jpg" alt="" aria-hidden="true">
+    <div class="sh3-vignette" aria-hidden="true"></div>
 
     <div class="hero-stage">
       <div class="container">
         <div class="hero-layout">
-          <div class="hero-editorial">
-            <div class="doa-title-band">
-              <h1 class="hero-title">
+          <div class="hero-left">
+            <div class="sh3-title-wrap">
+              <span class="sh3-title-echo" aria-hidden="true">LUIZ GABRIEL</span>
+              <h1 class="sh3-title">
                 Luiz Gabriel
-                <span class="hero-subtitle">de Andrade Souza</span>
+                <span class="sh3-surname">de Andrade Souza</span>
               </h1>
             </div>
 
-            <div class="role-visor" aria-label="Especialidade">
+            <div class="type-visor" aria-label="Especialidade">
               <span class="prompt" aria-hidden="true">&gt;_</span>
               <span id="typed">desenvolvedor python</span><span class="cursor" aria-hidden="true"></span>
             </div>
@@ -1528,31 +1675,31 @@ footer {
             <div class="hero-actions">
               <button class="btn primary" id="hero-primary-cta" type="button" data-scroll="#projetos">
                 Ver projetos
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
               </button>
-              <button class="btn hairline" type="button" data-url="https://github.com/PrK071">
+              <button class="btn iron" type="button" data-url="https://github.com/PrK071">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg>
                 GitHub
               </button>
-              <button class="btn hairline" type="button" data-url="https://www.linkedin.com/in/luiz-gabriel-de-andrade-souza-0a1388302/">
+              <button class="btn iron" type="button" data-url="https://www.linkedin.com/in/luiz-gabriel-de-andrade-souza-0a1388302/">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.24 8.25h4.52V23H.24V8.25zM8.34 8.25h4.33v2.01h.06c.6-1.14 2.07-2.34 4.27-2.34 4.57 0 5.41 3 5.41 6.91V23h-4.52v-7.09c0-1.69-.03-3.86-2.35-3.86-2.36 0-2.72 1.84-2.72 3.74V23H8.34V8.25z"/></svg>
                 LinkedIn
               </button>
             </div>
           </div>
 
-          <!-- Right Margin: Phase Paradox Stacked Monochrome Disc Index -->
-          <aside class="hero-index-rail" aria-label="Projetos em destaque">
-            <div class="rail-head">
-              <span>DISC INDEX // DESTAQUES</span>
-              <span class="rail-dot" aria-hidden="true"></span>
+          <!-- Right Evidence Dossier: Live Featured Projects -->
+          <aside class="sh3-dossier" aria-label="Projetos em destaque">
+            <div class="dossier-head">
+              <span>MEMO // DESTAQUES GITHUB</span>
+              <span class="blood-pip" aria-hidden="true"></span>
             </div>
-            <div class="rail-tracks" id="hero-spotlight-list" role="listbox" aria-label="Selecionar projeto em destaque"></div>
-            <div class="rail-preview">
-              <p class="rail-preview-desc" id="hero-preview-desc">Carregando destaques do GitHub...</p>
-              <div class="rail-preview-foot">
-                <span class="rail-preview-meta tabular" id="hero-preview-meta">PRK-071 // GITHUB</span>
-                <div class="rail-preview-actions" id="hero-preview-actions"></div>
+            <div class="dossier-tracks" id="hero-spotlight-list" role="listbox" aria-label="Selecionar projeto em destaque"></div>
+            <div class="dossier-preview">
+              <p class="dossier-preview-desc" id="hero-preview-desc">Carregando registros do GitHub...</p>
+              <div class="dossier-preview-foot">
+                <span class="dossier-preview-meta tabular" id="hero-preview-meta">PRK-071 // ARCHIVE</span>
+                <div class="dossier-preview-actions" id="hero-preview-actions"></div>
               </div>
             </div>
           </aside>
@@ -1562,81 +1709,92 @@ footer {
 
     <div class="hero-colophon">
       <div class="hero-colophon-inner tabular">
-        <span class="colophon-stamp"><span class="crimson-mark" aria-hidden="true"></span>PYTHON · LOCAL AI · FASTAPI · REACT · WEBASSEMBLY</span>
+        <span class="stamp-inline"><span class="blood-pip" aria-hidden="true"></span>PYTHON · LOCAL AI · FASTAPI · REACT · WEBASSEMBLY</span>
         <span id="hero-repo-counter">GITHUB LIVE SYNC</span>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 1: SOBRE MIM — PHASE PARADOX CLINICAL WHITE & GLACIAL MINT SPREAD -->
-  <section id="sobre" class="phase-section">
-    <img class="phase-bg-img" src="./assets/ps2-phase-mist.jpg" alt="" aria-hidden="true">
+  <!-- SECTION 1: SOBRE MIM — DIREÇÃO 1: SILENT HILL 2 (PSICOLÓGICO & ETÉREO / FOG WORLD) -->
+  <section id="sobre" class="sh2-fog">
+    <img class="sh2-bg-plate" src="./assets/sh2-fog.jpg" alt="" aria-hidden="true">
+    <div class="sh2-bloom-veil" aria-hidden="true"></div>
+
     <div class="container">
-      <div class="phase-head">
-        <h2>Sobre mim</h2>
-        <div class="phase-meta tabular">
-          <span>PROFILE // FULLSTACK &amp; AI</span>
-          <span>·</span>
-          <span>REV. 2026</span>
+      <div class="sh2-head">
+        <div class="sh2-title-box">
+          <span class="sh2-title-echo" aria-hidden="true">SOBRE MIM</span>
+          <!-- Chaotic analog wire / cobweb hairline tangle across condensed black display type -->
+          <svg class="sh2-wire-svg" viewBox="0 0 420 96" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M4 58 C64 42, 118 76, 198 46 C264 22, 336 62, 416 34" stroke="#11150e" stroke-width="0.9"/>
+            <path d="M12 24 C86 58, 162 18, 248 64 C308 92, 368 42, 412 68" stroke="#11150e" stroke-width="0.7" opacity="0.78"/>
+            <path d="M36 86 L92 14 M154 88 L206 10 M284 82 L338 16" stroke="#11150e" stroke-width="0.6" opacity="0.55"/>
+            <path d="M62 48 L70 54 M134 52 L142 45 M222 50 L230 58 M312 44 L320 38" stroke="#11150e" stroke-width="1"/>
+          </svg>
+          <h2>Sobre mim</h2>
+        </div>
+
+        <div class="sh2-meta tabular">
+          MEMO 01 // FULLSTACK &amp; LOCAL AI · REV. 2026
         </div>
       </div>
 
-      <div class="phase-grid">
-        <div class="phase-bio-col">
-          <div class="phase-lead-split">
-            <div class="phase-block">
+      <div class="sh2-grid">
+        <div class="sh2-bio-col">
+          <div class="sh2-lead-split">
+            <div class="sh2-block">
               <h3>Quem sou eu</h3>
               <p>Desenvolvedor focado em criar software completo e funcional. Do backend à interface, trabalho com IA, web e automação — sempre com código aberto, documentado e testável.</p>
             </div>
 
-            <div class="phase-block phase-status-note">
-              <h3><span class="crimson-mark" aria-hidden="true"></span>Status</h3>
+            <div class="sh2-block sh2-status-memo">
+              <h3><span class="blood-pip" aria-hidden="true"></span>Status</h3>
               <p>Sempre com um projeto pessoal em andamento no GitHub. Aberto a oportunidades de estágio e colaborações em projetos de IA e web.</p>
             </div>
           </div>
 
-          <div class="phase-focus">
+          <div class="sh2-focus">
             <h3>Foco técnico</h3>
-            <ul class="phase-list">
-              <li><span class="phase-idx tabular">01</span><span>Aplicações completas: frontend, backend e IA integrados</span></li>
-              <li><span class="phase-idx tabular">02</span><span>Execução local de LLMs e modelos de voz (Qwen3.5, Whisper, Piper)</span></li>
-              <li><span class="phase-idx tabular">03</span><span>Integrações com APIs externas e OAuth2</span></li>
-              <li><span class="phase-idx tabular">04</span><span>Open source: projetos públicos e documentados no GitHub</span></li>
+            <ul class="sh2-list">
+              <li><span class="sh2-idx tabular">01.</span><span>Aplicações completas: frontend, backend e IA integrados</span></li>
+              <li><span class="sh2-idx tabular">02.</span><span>Execução local de LLMs e modelos de voz (Qwen3.5, Whisper, Piper)</span></li>
+              <li><span class="sh2-idx tabular">03.</span><span>Integrações com APIs externas e OAuth2</span></li>
+              <li><span class="sh2-idx tabular">04.</span><span>Open source: projetos públicos e documentados no GitHub</span></li>
             </ul>
           </div>
         </div>
 
-        <aside class="phase-stack-col" aria-label="Stack e habilidades">
+        <aside class="sh2-stack-col" aria-label="Stack e habilidades">
           <h3>Stack &amp; habilidades</h3>
 
           <div>
-            <div class="stack-group-label">Core &amp; Web</div>
-            <div class="phase-tags">
-              <span class="phase-tag core">Python</span>
-              <span class="phase-tag core">FastAPI</span>
-              <span class="phase-tag core">React / Vite</span>
-              <span class="phase-tag">JavaScript</span>
-              <span class="phase-tag">WebAssembly</span>
+            <div class="sh2-group-label">Core &amp; Web</div>
+            <div class="sh2-tags">
+              <span class="sh2-tag core">Python</span>
+              <span class="sh2-tag core">FastAPI</span>
+              <span class="sh2-tag core">React / Vite</span>
+              <span class="sh2-tag">JavaScript</span>
+              <span class="sh2-tag">WebAssembly</span>
             </div>
           </div>
 
           <div>
-            <div class="stack-group-label">IA Local &amp; Voz</div>
-            <div class="phase-tags">
-              <span class="phase-tag">LLMs / IA local</span>
-              <span class="phase-tag">STT · Whisper</span>
-              <span class="phase-tag">TTS · Piper</span>
+            <div class="sh2-group-label">IA Local &amp; Voz</div>
+            <div class="sh2-tags">
+              <span class="sh2-tag">LLMs / IA local</span>
+              <span class="sh2-tag">STT · Whisper</span>
+              <span class="sh2-tag">TTS · Piper</span>
             </div>
           </div>
 
           <div>
-            <div class="stack-group-label">Automação &amp; Infra</div>
-            <div class="phase-tags">
-              <span class="phase-tag">Playwright</span>
-              <span class="phase-tag">Chromium CDP</span>
-              <span class="phase-tag">OAuth2</span>
-              <span class="phase-tag">Scraping</span>
-              <span class="phase-tag">Git</span>
+            <div class="sh2-group-label">Automação &amp; Infra</div>
+            <div class="sh2-tags">
+              <span class="sh2-tag">Playwright</span>
+              <span class="sh2-tag">Chromium CDP</span>
+              <span class="sh2-tag">OAuth2</span>
+              <span class="sh2-tag">Scraping</span>
+              <span class="sh2-tag">Git</span>
             </div>
           </div>
         </aside>
@@ -1644,20 +1802,26 @@ footer {
     </div>
   </section>
 
-  <!-- SECTION 2: PROJETOS — DOA2 / SILENT HILL 3 NOIR ARCHIVE -->
-  <section id="projetos" class="noir-projects">
+  <!-- SECTION 2: PROJETOS — DIREÇÃO 2: SILENT HILL 3 INDUSTRIAL ARCHIVE -->
+  <section id="projetos" class="sh3-projects">
+    <img class="sh3-projects-bg" src="./assets/sh3-otherworld.jpg" alt="" aria-hidden="true">
+    <div class="sh3-projects-vignette" aria-hidden="true"></div>
+
     <div class="container">
-      <div class="noir-head">
-        <h2>Projetos</h2>
-        <div class="noir-status tabular" id="sync-status-meta">
-          <span class="crimson-mark" aria-hidden="true"></span>
+      <div class="sh3-head">
+        <div class="sh3-head-title-wrap">
+          <span class="sh3-head-echo" aria-hidden="true">PROJETOS</span>
+          <h2>Projetos</h2>
+        </div>
+        <div class="sh3-sync-meta tabular" id="sync-status-meta">
+          <span class="blood-pip" aria-hidden="true"></span>
           <span id="repo-count-label">SINCRONIZANDO GITHUB...</span>
           <span>/</span>
           <span id="sync-source-label">AUTO-SYNC</span>
         </div>
       </div>
 
-      <div class="noir-toolbar">
+      <div class="sh3-toolbar">
         <div class="filter-tabs" role="tablist" aria-label="Filtrar projetos">
           <button class="filter-pill active" data-filter="all" type="button" role="tab" aria-selected="true">Todos</button>
           <button class="filter-pill" data-filter="featured" type="button" role="tab" aria-selected="false">Destaques</button>
@@ -1673,17 +1837,19 @@ footer {
       <div class="projects-stack" id="projects-grid"></div>
 
       <div class="projects-more-wrap" id="projects-more-wrap" style="display:none;">
-        <button class="btn hairline" id="toggle-more-btn" type="button">Ver todos os repositórios</button>
+        <button class="btn iron" id="toggle-more-btn" type="button">Ver todos os repositórios</button>
       </div>
     </div>
   </section>
 
-  <!-- SECTION 3: CONTATO — SILENT HILL 3 / PROJECT ZERO NOIR CLOSE -->
-  <section id="contato" class="contact-section">
-    <img class="contact-bg-img" src="./assets/ps2-hero-bg.jpg" alt="" aria-hidden="true">
-    <div class="contact-scrim" aria-hidden="true"></div>
+  <!-- SECTION 3: CONTATO — SILENT HILL 3 CRUSHED BLACK & DIRTY GOLD SMEAR -->
+  <section id="contato" class="sh3-contact">
+    <img class="sh3-contact-bg" src="./assets/sh3-otherworld.jpg" alt="" aria-hidden="true">
+    <div class="sh3-contact-vignette" aria-hidden="true"></div>
+
     <div class="container">
-      <div class="contact-box">
+      <div class="contact-frame">
+        <span class="contact-echo" aria-hidden="true">CONTATO</span>
         <h2>Bora trocar uma ideia?</h2>
         <p>Aberto a estágio, projetos novos e colaborações. Me chama em qualquer uma dessas redes:</p>
         <div class="contact-links">
@@ -1705,7 +1871,7 @@ footer {
   </section>
 </main>
 
-<!-- FOOTER: PS2 BACK-COVER COLOPHON -->
+<!-- FOOTER: ANALOG PS2 SURVIVAL-HORROR COLOPHON -->
 <footer>
   <div class="container footer-inner">
     <span class="mono-chip">
@@ -1718,20 +1884,20 @@ footer {
       LUIZ GABRIEL // PRK-071
     </span>
     <span class="mono-chip tabular">
-      <span class="crimson-mark" aria-hidden="true"></span>
+      <span class="blood-pip" aria-hidden="true"></span>
       © 2026 · <button class="link-btn" type="button" data-url="https://github.com/PrK071">PrK071</button> · PAL-BR
     </span>
   </div>
 </footer>
 
 <script>
-// Subtle parallax drift on hero cover art (respects prefers-reduced-motion)
+// Subtle analog drift on hero rusted steel background
 (function () {
   var img = document.getElementById('hero-art-img');
   if (!img || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   window.addEventListener('mousemove', function (e) {
-    var nx = (e.clientX / window.innerWidth - 0.5) * -14;
-    var ny = (e.clientY / window.innerHeight - 0.5) * -10;
+    var nx = (e.clientX / window.innerWidth - 0.5) * -12;
+    var ny = (e.clientY / window.innerHeight - 0.5) * -9;
     img.style.transform = 'scale(1.05) translate3d(' + nx.toFixed(1) + 'px,' + ny.toFixed(1) + 'px,0)';
   }, { passive: true });
 })();
@@ -1770,7 +1936,7 @@ footer {
   setTimeout(tick, 1800);
 })();
 
-// Live Topbar Clock
+// Live Analog Clock
 (function () {
   var clockEl = document.getElementById('y2k-clock');
   if (!clockEl) return;
@@ -1785,14 +1951,14 @@ footer {
   setInterval(updateClock, 1000);
 })();
 
-// Auto-Sync GitHub Projects Engine + First-Viewport Disc Index Rail
+// Auto-Sync GitHub Projects Engine + First-Viewport Evidence Dossier
 (function () {
   var CONFIG = {
     username: 'PrK071',
     ignoredRepos: ['PrK071', 'PrK071.github.io'],
     hideForks: true,
     initialVisible: 6,
-    cacheKey: 'prk071_repos_cache_v3',
+    cacheKey: 'prk071_repos_cache_v4',
     cacheTtlMs: 5 * 60 * 1000
   };
 
@@ -1804,7 +1970,7 @@ footer {
       sub: 'assistente de IA local',
       desc: 'Assistente Windows que roda Qwen3.5-4B na GPU local: voz em pt-BR (STT faster-whisper + TTS Piper/Microsoft Daniel), pesquisa web com fontes citadas, Codex integrado e interface HUD web + desktop. Projeto feito em dupla.',
       tags: ['Python', 'Qwen3.5', 'Whisper STT', 'Piper TTS', 'Interface Web'],
-      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="9" stroke-dasharray="4 3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>'
+      icon: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="9" stroke-dasharray="4 3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>'
     },
     Kari: {
       featured: true,
@@ -1813,7 +1979,7 @@ footer {
       sub: 'leitor de mangás fullstack',
       desc: 'Catálogo e leitor de mangás/manhwas/HQs/web novels com FastAPI + React. Agrega 8+ fontes, plugins de importação (CBZ, EPUB, PDF), OAuth2 (Google, Discord, AniList, MAL) e scraping avançado com Playwright/CDP para sites protegidos.',
       tags: ['FastAPI', 'React', 'Playwright', 'OAuth2', 'Scraping'],
-      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="16" y2="7"/><line x1="9" y1="11" x2="14" y2="11"/></svg>'
+      icon: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><line x1="9" y1="7" x2="16" y2="7"/><line x1="9" y1="11" x2="14" y2="11"/></svg>'
     },
     Ichthus: {
       featured: true,
@@ -1822,7 +1988,7 @@ footer {
       sub: 'reconhecedor de músicas',
       desc: 'Shazam open source gratuito: app desktop em Python (ShazamIO) e extensão de navegador que identifica músicas 100% no browser usando WebAssembly — sem precisar do app rodando.',
       tags: ['Python', 'ShazamIO', 'WebAssembly', 'Extensão Chrome', 'GUI Desktop'],
-      icon: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h3l2.5-6 4 12 3-8 2.5 4H22"/></svg>'
+      icon: '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12h3l2.5-6 4 12 3-8 2.5 4H22"/></svg>'
     }
   };
 
@@ -1832,7 +1998,7 @@ footer {
     { name: 'Ichthus', html_url: 'https://github.com/PrK071/Ichthus', homepage: null, language: 'Python', stargazers_count: 0, fork: false, topics: [], pushed_at: '2026-06-11T03:13:28Z', description: null }
   ];
 
-  var DEFAULT_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>';
+  var DEFAULT_ICON = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>';
 
   var grid = document.getElementById('projects-grid');
   var countLabel = document.getElementById('repo-count-label');
@@ -1940,13 +2106,13 @@ footer {
 
     spotlightList.innerHTML = featured.map(function (repo, idx) {
       var isSel = idx === selectedSpotlightIndex;
-      var num = String(idx + 1).padStart(2, '0');
+      var num = '0' + (idx + 1) + '.';
       var badge = repo.demo ? 'DEMO' : (repo.stars > 0 ? ('★ ' + repo.stars) : repo.ext);
       return (
-        '<button type="button" class="rail-item' + (isSel ? ' active' : '') + '" role="option" aria-selected="' + (isSel ? 'true' : 'false') + '" data-spotlight-idx="' + idx + '">' +
-          '<span class="rail-num tabular">' + num + '</span>' +
-          '<span><span class="rail-name">' + esc(repo.name) + '</span><span class="rail-sub">' + esc(repo.sub) + '</span></span>' +
-          '<span class="rail-tag tabular">' + esc(badge) + '</span>' +
+        '<button type="button" class="dossier-row' + (isSel ? ' active' : '') + '" role="option" aria-selected="' + (isSel ? 'true' : 'false') + '" data-spotlight-idx="' + idx + '">' +
+          '<span class="dossier-idx tabular">' + num + '</span>' +
+          '<span><span class="dossier-name">' + esc(repo.name) + '</span><span class="dossier-sub">' + esc(repo.sub) + '</span></span>' +
+          '<span class="dossier-tag tabular">' + esc(badge) + '</span>' +
         '</button>'
       );
     }).join('');
@@ -1968,9 +2134,9 @@ footer {
     });
   }
 
-  function renderPlateHtml(repo, num) {
+  function renderEvidencePlate(repo, num) {
     var tagsHtml = repo.tags.slice(0, 5).map(function (t, ti) {
-      return '<span class="disc-tag' + (ti < 2 ? ' accent' : '') + '">' + esc(t) + '</span>';
+      return '<span class="evidence-tag' + (ti < 2 ? ' ochre' : '') + '">' + esc(t) + '</span>';
     }).join('');
 
     var demoBtn = repo.demo
@@ -1982,23 +2148,23 @@ footer {
       : '<span>OPEN SOURCE</span>';
 
     return (
-      '<article class="disc-plate">' +
-        '<div class="disc-plate-banner">' +
-          '<span class="disc-plate-id tabular">' +
-            '<span class="disc-plate-icon" aria-hidden="true">' + repo.icon + '</span>' +
-            'DISC ' + num + ' // ' + esc(repo.ext) +
+      '<article class="evidence-plate">' +
+        '<div class="evidence-banner tabular">' +
+          '<span class="evidence-id">' +
+            '<span class="evidence-icon" aria-hidden="true">' + repo.icon + '</span>' +
+            'FILE ' + num + ' // ' + esc(repo.ext) +
           '</span>' +
-          '<span class="disc-plate-id tabular">' + esc(formatDate(repo.pushedAt)) + '</span>' +
+          '<span>' + esc(formatDate(repo.pushedAt)) + '</span>' +
         '</div>' +
-        '<div class="disc-plate-body">' +
+        '<div class="evidence-body">' +
           '<h3>' + esc(repo.name) + '<span class="sub">' + esc(repo.sub) + '</span></h3>' +
-          '<div class="disc-meta-line tabular">' +
+          '<div class="evidence-meta tabular">' +
             starsText +
             '<span>' + esc(repo.language || 'MULTI-STACK') + '</span>' +
           '</div>' +
           '<p>' + esc(repo.desc) + '</p>' +
-          '<div class="disc-tags">' + tagsHtml + '</div>' +
-          '<div class="disc-actions">' +
+          '<div class="evidence-tags">' + tagsHtml + '</div>' +
+          '<div class="evidence-actions">' +
             demoBtn +
             '<button class="mini-btn" type="button" data-url="' + esc(repo.url) + '" aria-label="' + esc(repo.name) + ' no GitHub">REPO ↗</button>' +
           '</div>' +
@@ -2007,21 +2173,21 @@ footer {
     );
   }
 
-  function renderManualRowHtml(repo, num) {
+  function renderLedgerRow(repo, num) {
     var langLabel = repo.language || 'Open Source';
     var demoBtn = repo.demo
       ? '<button class="mini-btn live" type="button" data-url="' + esc(repo.demo) + '" aria-label="Abrir demo de ' + esc(repo.name) + '">DEMO ↗</button>'
       : '';
     return (
-      '<article class="manual-row">' +
-        '<span class="manual-num tabular">' + num + '</span>' +
-        '<div class="manual-main">' +
-          '<div class="manual-name">' + esc(repo.name) + '</div>' +
-          '<p class="manual-desc">' + esc(repo.desc) + '</p>' +
+      '<article class="ledger-row">' +
+        '<span class="ledger-num tabular">' + num + '.</span>' +
+        '<div class="ledger-main">' +
+          '<div class="ledger-name">' + esc(repo.name) + '</div>' +
+          '<p class="ledger-desc">' + esc(repo.desc) + '</p>' +
         '</div>' +
-        '<span class="manual-lang">' + esc(langLabel) + '</span>' +
-        '<span class="manual-date tabular">' + esc(formatDate(repo.pushedAt)) + '</span>' +
-        '<div class="manual-actions">' +
+        '<span class="ledger-lang">' + esc(langLabel) + '</span>' +
+        '<span class="ledger-date tabular">' + esc(formatDate(repo.pushedAt)) + '</span>' +
+        '<div class="ledger-actions">' +
           demoBtn +
           '<button class="mini-btn" type="button" data-url="' + esc(repo.url) + '" aria-label="' + esc(repo.name) + ' no GitHub">REPO ↗</button>' +
         '</div>' +
@@ -2059,20 +2225,20 @@ footer {
 
       if (featuredItems.length) {
         html += '<div class="featured-grid">' + featuredItems.map(function (repo, idx) {
-          return renderPlateHtml(repo, String(idx + 1).padStart(2, '0'));
+          return renderEvidencePlate(repo, String(idx + 1).padStart(2, '0'));
         }).join('') + '</div>';
       }
 
       if (secondaryItems.length) {
         var offset = featuredItems.length;
         html += (
-          '<div class="manual-index">' +
-            '<div class="manual-index-head tabular">' +
-              '<span>OUTROS REPOSITÓRIOS PÚBLICOS</span>' +
+          '<div class="ledger-wrap">' +
+            '<div class="ledger-head tabular">' +
+              '<span>REGISTROS PÚBLICOS ADICIONAIS</span>' +
               '<span>' + secondaryItems.length + ' EXIBIDOS</span>' +
             '</div>' +
             secondaryItems.map(function (repo, idx) {
-              return renderManualRowHtml(repo, String(offset + idx + 1).padStart(2, '0'));
+              return renderLedgerRow(repo, String(offset + idx + 1).padStart(2, '0'));
             }).join('') +
           '</div>'
         );
@@ -2081,7 +2247,7 @@ footer {
       grid.innerHTML = html;
     } else {
       grid.innerHTML = '<div class="featured-grid">' + visibleList.map(function (repo, idx) {
-        return renderPlateHtml(repo, String(idx + 1).padStart(2, '0'));
+        return renderEvidencePlate(repo, String(idx + 1).padStart(2, '0'));
       }).join('') + '</div>';
     }
   }
@@ -2152,7 +2318,6 @@ footer {
     }
   }
 
-  // Immediate sync-free initial paint
   allRepos = normalizeRepos(FALLBACK_REPOS);
   renderHeroSpotlight();
   renderProjects();
