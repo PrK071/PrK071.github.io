@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-27T06:35:00Z",
+  "title": "Design System: Luiz Gabriel — PRK-071",
+  "extensions": {
+    "colorMeta": {
+      "ocean": {
+        "role": "primary",
+        "displayName": "Ocean Cyan",
+        "canonical": "#26b8ff",
+        "tonalRamp": [
+          "#062538",
+          "#0a3d5c",
+          "#0d5a8a",
+          "#137ec2",
+          "#26b8ff",
+          "#6ad1ff",
+          "#b0e8ff",
+          "#e6f8ff"
+        ]
+      },
+      "ocean-bright": {
+        "role": "primary",
+        "displayName": "Ocean Bright",
+        "canonical": "#8eeaff",
+        "tonalRamp": [
+          "#082936",
+          "#0f4459",
+          "#186582",
+          "#288cb0",
+          "#52bae0",
+          "#8eeaff",
+          "#c7f5ff",
+          "#eefcff"
+        ]
+      },
+      "ink-on-ocean": {
+        "role": "primary",
+        "displayName": "Ink on Ocean",
+        "canonical": "#040914",
+        "tonalRamp": [
+          "#040914",
+          "#0b162e",
+          "#16274d",
+          "#273d70",
+          "#435c96",
+          "#738bc0",
+          "#b1c2e6",
+          "#e8effc"
+        ]
+      },
+      "violet": {
+        "role": "secondary",
+        "displayName": "Atomic Violet",
+        "canonical": "#8b4dff",
+        "tonalRamp": [
+          "#1c0d3d",
+          "#2f1666",
+          "#482299",
+          "#6633cc",
+          "#8b4dff",
+          "#b082ff",
+          "#d6bdff",
+          "#f2ebff"
+        ]
+      },
+      "violet-soft": {
+        "role": "secondary",
+        "displayName": "Violet Soft",
+        "canonical": "#c9a8ff",
+        "tonalRamp": [
+          "#211538",
+          "#362359",
+          "#513782",
+          "#704fb0",
+          "#9a78db",
+          "#c9a8ff",
+          "#e4d4ff",
+          "#f6f0ff"
+        ]
+      },
+      "void": {
+        "role": "neutral",
+        "displayName": "Obsidian Void",
+        "canonical": "#05060b",
+        "tonalRamp": [
+          "#05060b",
+          "#111424",
+          "#21263d",
+          "#383f5e",
+          "#596285",
+          "#8690b3",
+          "#bcc4de",
+          "#edeff7"
+        ]
+      },
+      "void-deep": {
+        "role": "neutral",
+        "displayName": "Abyssal Track",
+        "canonical": "#030408",
+        "tonalRamp": [
+          "#030408",
+          "#0e111f",
+          "#1d2236",
+          "#333a54",
+          "#525b7a",
+          "#7f89a8",
+          "#b7bfd6",
+          "#ebedf5"
+        ]
+      },
+      "chrome-hi": {
+        "role": "neutral",
+        "displayName": "Chrome Highlight",
+        "canonical": "#f3f7ff",
+        "tonalRamp": [
+          "#141b29",
+          "#242f45",
+          "#3b4a69",
+          "#596c91",
+          "#8295ba",
+          "#b2c2de",
+          "#dce5f5",
+          "#f3f7ff"
+        ]
+      },
+      "chrome-mid": {
+        "role": "neutral",
+        "displayName": "Chrome Mid",
+        "canonical": "#b4c4df",
+        "tonalRamp": [
+          "#151c29",
+          "#263147",
+          "#3d4d6b",
+          "#5a6e94",
+          "#8499bf",
+          "#b4c4df",
+          "#d8e2f2",
+          "#f0f4fa"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Silver Ink",
+        "canonical": "#eef4ff",
+        "tonalRamp": [
+          "#131926",
+          "#232e42",
+          "#394866",
+          "#576a8f",
+          "#7f93b8",
+          "#afc0de",
+          "#d9e3f5",
+          "#eef4ff"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#c0cde3",
+        "tonalRamp": [
+          "#161d29",
+          "#273247",
+          "#3e4f6e",
+          "#5c7096",
+          "#899ec2",
+          "#c0cde3",
+          "#dee6f5",
+          "#f2f5fa"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Muted Telemetry Ink",
+        "canonical": "#8ea1c4",
+        "tonalRamp": [
+          "#161d2b",
+          "#26324a",
+          "#3d4f73",
+          "#5e739e",
+          "#8ea1c4",
+          "#b7c5de",
+          "#dae2f0",
+          "#f0f3f8"
+        ]
+      },
+      "surface-win": {
+        "role": "neutral",
+        "displayName": "Window Surface",
+        "canonical": "rgba(9, 14, 32, 0.84)",
+        "tonalRamp": [
+          "#090e20",
+          "#121c3d",
+          "#1f2e61",
+          "#32478c",
+          "#5169b8",
+          "#8298d9",
+          "#bdc9ed",
+          "#ebf0fa"
+        ]
+      },
+      "surface-recessed": {
+        "role": "neutral",
+        "displayName": "Recessed Well",
+        "canonical": "rgba(4, 7, 18, 0.88)",
+        "tonalRamp": [
+          "#040712",
+          "#0e1530",
+          "#1b2652",
+          "#2d3d7a",
+          "#4b5fa6",
+          "#7c8fcc",
+          "#b8c3e6",
+          "#eaeef7"
+        ]
+      },
+      "bevel-light": {
+        "role": "neutral",
+        "displayName": "Bevel Light",
+        "canonical": "rgba(218, 232, 255, 0.44)",
+        "tonalRamp": [
+          "#161f30",
+          "#283754",
+          "#415780",
+          "#627eb0",
+          "#8ea9d9",
+          "#bdd0f2",
+          "#dae8ff",
+          "#f0f6ff"
+        ]
+      },
+      "bevel-dark": {
+        "role": "neutral",
+        "displayName": "Bevel Dark",
+        "canonical": "rgba(24, 38, 82, 0.92)",
+        "tonalRamp": [
+          "#0b132b",
+          "#182652",
+          "#273c7d",
+          "#3b57ad",
+          "#5d7ad4",
+          "#8ca4e6",
+          "#c2d0f5",
+          "#edf1fc"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero primary name lockup with 4-layer metallic liquid-chrome extrusion shadow."
+      },
+      "display-sub": {
+        "displayName": "Display Surname",
+        "purpose": "Secondary hero surname line illuminated in ocean-bright cyan."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Uppercase section headers and contact transmission callout."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Spotlight project module headings with safe wrapping for repository slugs."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Manifest sub-blocks, acrylic stack title, and archive selector track titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Portuguese reading prose across hero summary, bio manifest, and repository descriptions."
+      },
+      "label": {
+        "displayName": "Action Label",
+        "purpose": "Uppercase machined hardware labels on primary, beveled, and contact buttons."
+      },
+      "mono-visor": {
+        "displayName": "Mono Visor",
+        "purpose": "Interactive CLI typing visor phrases beneath the hero display name."
+      },
+      "mono": {
+        "displayName": "Mono Label",
+        "purpose": "Tabular disc indices, Win98 titlebars, live telemetry clock, dates, and skill chips."
+      }
+    },
+    "shadows": [
+      {
+        "name": "topbar-drop",
+        "value": "0 8px 28px rgba(0, 0, 0, 0.62)",
+        "purpose": "Anchors the fixed 54px PS2 hairline topbar over scrolling content."
+      },
+      {
+        "name": "hero-stage",
+        "value": "0 24px 64px rgba(0, 0, 0, 0.6)",
+        "purpose": "Floats the HUD-bracketed hero stage above the fixed WebGL horizon."
+      },
+      {
+        "name": "win98-panel",
+        "value": "0 22px 54px rgba(0, 0, 0, 0.72)",
+        "purpose": "Elevates archival Win98 windows (ARCHIVE.EXE, BIO_MANIFEST.DAT)."
+      },
+      {
+        "name": "acrylic-plate",
+        "value": "0 22px 50px rgba(0, 0, 0, 0.66), inset 0 1px 0 rgba(255, 255, 255, 0.25)",
+        "purpose": "Combines deep elevation with a top specular glass edge on the stack plate."
+      },
+      {
+        "name": "module-rest",
+        "value": "0 16px 40px rgba(0, 0, 0, 0.56)",
+        "purpose": "Default elevation for project modules and the secondary repository directory."
+      },
+      {
+        "name": "module-hover",
+        "value": "0 22px 52px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(38, 184, 255, 0.35)",
+        "purpose": "Hover lift and cyan rim lock on interactive project modules."
+      },
+      {
+        "name": "btn-primary-rest",
+        "value": "0 10px 26px rgba(38, 184, 255, 0.34)",
+        "purpose": "Resting ocean-cyan ambient glow under primary hardware buttons."
+      },
+      {
+        "name": "btn-primary-hover",
+        "value": "0 14px 32px rgba(38, 184, 255, 0.5)",
+        "purpose": "Intensified ocean glow on primary button hover lift."
+      },
+      {
+        "name": "btn-bevel-rest",
+        "value": "0 8px 22px rgba(0, 0, 0, 0.48)",
+        "purpose": "Resting elevation for secondary chrome-beveled buttons."
+      },
+      {
+        "name": "btn-bevel-hover",
+        "value": "0 12px 28px rgba(0, 0, 0, 0.62), inset 0 0 14px rgba(38, 184, 255, 0.16)",
+        "purpose": "Hover shadow and inner cyan illumination on beveled chrome buttons."
+      },
+      {
+        "name": "contact-panel",
+        "value": "0 24px 60px rgba(0, 0, 0, 0.68)",
+        "purpose": "Grounds the closing signal transmission contact panel."
+      },
+      {
+        "name": "visor-recessed",
+        "value": "inset 2px 2px 8px rgba(0, 0, 0, 0.75)",
+        "purpose": "Carves the CLI typing visor below the surrounding frame plane."
+      },
+      {
+        "name": "chrome-extrude-text",
+        "value": "0 1px 0 #ffffff, 0 2px 0 #7b93bf, 0 4px 0 #172a5c, 0 10px 28px rgba(31, 84, 214, 0.44)",
+        "purpose": "Four-step metallic liquid-chrome text-shadow extrusion for hero display typography."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Primary deceleration curve for button lifts, sheen sweeps, track nudges, and card elevation."
+      },
+      {
+        "name": "ui-detent",
+        "value": "160ms ease",
+        "purpose": "Crisp mechanical hover detent for nav links, track rows, sync controls, and directory highlights."
+      },
+      {
+        "name": "module-lift",
+        "value": "220ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Vertical lift (-5px) and spectral sheen fade on project module cards."
+      },
+      {
+        "name": "button-sheen-sweep",
+        "value": "450ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Angled white specular sweep across .btn::after on hover."
+      },
+      {
+        "name": "led-pulse",
+        "value": "2.2s ease-in-out infinite",
+        "purpose": "Subtle opacity pulse (1 to 0.42) on the topbar online signal LED."
+      },
+      {
+        "name": "cursor-blink",
+        "value": "0.85s step-end infinite",
+        "purpose": "Hard-step terminal cursor blink inside the CLI typing visor."
+      },
+      {
+        "name": "sync-spin",
+        "value": "0.85s linear infinite",
+        "purpose": "Continuous rotation of the refresh glyph while live GitHub sync is in flight."
+      },
+      {
+        "name": "reduced-motion-override",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Freezes WebGL clock (t=0), disables typing visor loop, resets smooth scroll to auto, and stops LED/cursor animations."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "container-max",
+        "value": "1200px"
+      },
+      {
+        "name": "tablet",
+        "value": "1024px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-contrast ocean-cyan specular button with 1px directional bevels and an angled hover sheen sweep.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M5 12h14M13 5l7 7-7 7\"/></svg>Ver projetos</button>",
+      "css": ".ds-btn-primary { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 9px; padding: 12px 22px; border-radius: 1px; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; background: var(--btn-ocean-grad, linear-gradient(180deg, #dff7ff 0%, #61d4ff 44%, #1e8fe8 100%)); color: #040914; border-top: 1px solid #ffffff; border-left: 1px solid #ffffff; border-right: 1px solid #0b3c7d; border-bottom: 1px solid #0b3c7d; box-shadow: 0 10px 26px rgba(38, 184, 255, 0.34); transition: transform 0.16s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.2s ease; } .ds-btn-primary::after { content: ''; position: absolute; top: -15%; left: -130%; width: 48%; height: 130%; background: linear-gradient(108deg, transparent 0%, rgba(255, 255, 255, 0.5) 50%, transparent 100%); transform: skewX(-20deg); transition: left 0.45s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)); pointer-events: none; } .ds-btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(38, 184, 255, 0.5); } .ds-btn-primary:hover::after { left: 150%; } .ds-btn-primary:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-btn-primary:active { transform: translateY(1px); border-top-color: #0b3c7d; border-left-color: #0b3c7d; border-right-color: #ffffff; border-bottom-color: #ffffff; }"
+    },
+    {
+      "name": "Beveled Chrome Button",
+      "kind": "button",
+      "refersTo": "button-bevel",
+      "description": "Secondary dark-chrome hardware button used for external profile links and pagination expansion.",
+      "html": "<button class=\"ds-btn-bevel\" type=\"button\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><path d=\"M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.66.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z\"/></svg>GitHub</button>",
+      "css": ".ds-btn-bevel { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 9px; padding: 12px 22px; border-radius: 1px; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.12em; text-transform: uppercase; cursor: pointer; background: var(--btn-chrome-grad, linear-gradient(180deg, rgba(212, 228, 255, 0.16) 0%, rgba(16, 26, 58, 0.88) 52%, rgba(9, 15, 36, 0.94) 100%)); color: var(--chrome-hi, #f3f7ff); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.48); transition: transform 0.16s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), box-shadow 0.2s ease, border-color 0.2s ease, color 0.2s ease; } .ds-btn-bevel:hover { transform: translateY(-2px); border-color: var(--ocean, #26b8ff); color: #ffffff; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.62), inset 0 0 14px rgba(38, 184, 255, 0.16); } .ds-btn-bevel:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-btn-bevel:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "PS2 Hairline Topbar",
+      "kind": "nav",
+      "refersTo": "nav-topbar",
+      "description": "Fixed 54px console hairline header combining 5-point chrome brand lockup, beveled nav triggers, and recessed telemetry clock.",
+      "html": "<header class=\"ds-topbar\"><div class=\"ds-topbar-inner\"><button class=\"ds-brand\" type=\"button\"><svg class=\"ds-brand-star\" viewBox=\"0 0 100 100\" fill=\"none\" aria-hidden=\"true\"><defs><linearGradient id=\"dsChromeStar\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#ffffff\"/><stop offset=\"48%\" stop-color=\"#8eeaff\"/><stop offset=\"78%\" stop-color=\"#8b4dff\"/><stop offset=\"100%\" stop-color=\"#e8f1ff\"/></linearGradient></defs><path d=\"M50 3 L60 37 L97 37 L67 57 L79 95 L50 71 L21 95 L33 57 L3 37 L40 37 Z\" fill=\"url(#dsChromeStar)\" stroke=\"#ffffff\" stroke-width=\"2\"/></svg><span class=\"ds-brand-word\">PRK<span class=\"ds-brand-accent\">-071</span></span><span class=\"ds-brand-disc\">DISC 01 // PAL-BR</span></button><nav class=\"ds-nav-links\" aria-label=\"Principal\"><button type=\"button\">Sobre</button><button type=\"button\">Projetos</button><button type=\"button\">Contato</button></nav><div class=\"ds-telemetry\"><span class=\"ds-led\" aria-hidden=\"true\"></span><span>ONLINE // 14:22:08</span></div></div></header>",
+      "css": ".ds-topbar { height: 54px; background: rgba(4, 6, 13, 0.92); border-bottom: 1px solid rgba(206, 224, 255, 0.3); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.62); backdrop-filter: blur(10px); } .ds-topbar-inner { height: 100%; padding: 0 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; } .ds-brand { display: inline-flex; align-items: center; gap: 11px; background: transparent; border: none; cursor: pointer; padding: 4px 0; } .ds-brand:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-brand-star { width: 18px; height: 18px; filter: drop-shadow(0 2px 5px rgba(38, 184, 255, 0.45)); } .ds-brand-word { font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 0.95rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--chrome-hi, #f3f7ff); } .ds-brand-accent { color: var(--ocean-bright, #8eeaff); } .ds-brand-disc { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.12em; color: var(--ink-muted, #8ea1c4); padding-left: 10px; border-left: 1px solid rgba(180, 196, 223, 0.24); } .ds-nav-links { display: flex; align-items: center; gap: 6px; } .ds-nav-links button { font-family: 'Chakra Petch', sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-secondary, #c0cde3); background: transparent; border: 1px solid transparent; padding: 6px 14px; cursor: pointer; transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease; } .ds-nav-links button:hover { color: #ffffff; background: rgba(38, 184, 255, 0.1); border-top-color: var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left-color: var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right-color: var(--ocean, #26b8ff); border-bottom-color: var(--ocean, #26b8ff); } .ds-nav-links button:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-nav-links button:active { background: rgba(38, 184, 255, 0.18); } .ds-telemetry { display: inline-flex; align-items: center; gap: 9px; padding: 5px 11px; background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); border-top: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-left: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-right: 1px solid rgba(180, 196, 223, 0.28); border-bottom: 1px solid rgba(180, 196, 223, 0.28); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; letter-spacing: 0.08em; color: var(--ocean-bright, #8eeaff); } .ds-led { width: 7px; height: 7px; background: var(--ocean, #26b8ff); border: 1px solid #d6f7ff; }"
+    },
+    {
+      "name": "Filter Tabs & Live Sync Bar",
+      "kind": "chip",
+      "refersTo": "filter-tab",
+      "description": "Beveled Win98 repository toolbar combining detented category tabs and a manual GitHub API refresh trigger.",
+      "html": "<div class=\"ds-toolbar\"><div class=\"ds-filter-tabs\" role=\"tablist\"><button class=\"ds-filter-tab ds-filter-tab-active\" type=\"button\" role=\"tab\" aria-selected=\"true\">Todos</button><button class=\"ds-filter-tab\" type=\"button\" role=\"tab\" aria-selected=\"false\">Destaques</button><button class=\"ds-filter-tab\" type=\"button\" role=\"tab\" aria-selected=\"false\">Com Demo ao Vivo</button></div><button class=\"ds-sync-btn\" type=\"button\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"square\" stroke-linejoin=\"miter\" aria-hidden=\"true\"><path d=\"M21 12a9 9 0 1 1-2.64-6.36\"/><polyline points=\"21 3 21 9 15 9\"/></svg><span>GITHUB LIVE SYNC</span></button></div>",
+      "css": ".ds-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 10px 12px; background: var(--surface-win, rgba(9, 14, 32, 0.84)); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); } .ds-filter-tabs { display: inline-flex; flex-wrap: wrap; gap: 6px; } .ds-filter-tab { font-family: 'Chakra Petch', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 8px 15px; background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); color: var(--ink-secondary, #c0cde3); border-top: 1px solid rgba(180, 196, 223, 0.24); border-left: 1px solid rgba(180, 196, 223, 0.24); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); cursor: pointer; transition: color 0.16s ease, border-color 0.16s ease, background 0.16s ease; } .ds-filter-tab:hover { color: #ffffff; border-color: var(--ocean, #26b8ff); } .ds-filter-tab:focus-visible, .ds-sync-btn:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-filter-tab:active, .ds-sync-btn:active { transform: translateY(1px); } .ds-filter-tab-active { color: #040914; background: var(--btn-ocean-grad, linear-gradient(180deg, #dff7ff 0%, #61d4ff 44%, #1e8fe8 100%)); border-top-color: #ffffff; border-left-color: #ffffff; border-right-color: #0c3d7c; border-bottom-color: #0c3d7c; } .ds-filter-tab-active:hover { color: #040914; } .ds-sync-btn { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; color: var(--ocean-bright, #8eeaff); background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); border-top: 1px solid rgba(142, 234, 255, 0.42); border-left: 1px solid rgba(142, 234, 255, 0.42); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); cursor: pointer; transition: border-color 0.16s ease, color 0.16s ease; } .ds-sync-btn:hover { border-color: var(--ocean, #26b8ff); color: #ffffff; }"
+    },
+    {
+      "name": "CLI Typing Visor",
+      "kind": "input",
+      "refersTo": "type-visor",
+      "description": "Recessed terminal readout with inverted spectral bevels, violet prompt, and cyan block cursor.",
+      "html": "<div class=\"ds-type-visor\" role=\"status\" aria-label=\"Especialidade\"><span class=\"ds-visor-prompt\" aria-hidden=\"true\">&gt;_</span><span>desenvolvedor python</span><span class=\"ds-visor-cursor\" aria-hidden=\"true\"></span></div>",
+      "css": ".ds-type-visor { display: inline-flex; align-items: center; gap: 10px; min-height: 42px; padding: 8px 15px; background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); border-top: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-left: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-right: 1px solid rgba(38, 184, 255, 0.55); border-bottom: 1px solid rgba(139, 77, 255, 0.55); box-shadow: inset 2px 2px 8px rgba(0, 0, 0, 0.75); font-family: 'JetBrains Mono', monospace; font-size: 0.94rem; color: #f4f8ff; } .ds-visor-prompt { color: var(--violet-soft, #c9a8ff); font-weight: 600; } .ds-visor-cursor { display: inline-block; width: 8px; height: 1.1em; background: var(--ocean, #26b8ff); }"
+    },
+    {
+      "name": "Win98 Archive Selector",
+      "kind": "custom",
+      "refersTo": "win98-panel",
+      "description": "Signature hero ARCHIVE.EXE window with gradient titlebar, selectable disc-track rows, and recessed preview tray.",
+      "html": "<div class=\"ds-win98-panel\"><div class=\"ds-win98-bar\"><span class=\"ds-win98-title\"><svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"2.5\"/></svg>ARCHIVE.EXE — DESTAQUES GITHUB</span><span class=\"ds-win98-ctrls\" aria-hidden=\"true\"><span>_</span><span>□</span><span>×</span></span></div><div class=\"ds-tracks\"><button type=\"button\" class=\"ds-track ds-track-active\"><span class=\"ds-track-num\">TRK 01</span><span><span class=\"ds-track-name\">JARVIS</span><span class=\"ds-track-sub\">assistente de IA local</span></span><span class=\"ds-track-meta\">★ 1 · AI</span></button><button type=\"button\" class=\"ds-track\"><span class=\"ds-track-num\">TRK 02</span><span><span class=\"ds-track-name\">Kari</span><span class=\"ds-track-sub\">leitor de mangás fullstack</span></span><span class=\"ds-track-meta\">DEMO ↗</span></button></div><div class=\"ds-preview\"><p class=\"ds-preview-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local com voz em pt-BR e interface HUD web.</p><div class=\"ds-preview-bar\"><span class=\"ds-preview-meta\">★ 1 · UPD OUT 2026 · AI</span><button class=\"ds-mini-btn\" type=\"button\">REPO ↗</button></div></div></div>",
+      "css": ".ds-win98-panel { background: var(--surface-win, rgba(9, 14, 32, 0.84)); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); box-shadow: 0 22px 54px rgba(0, 0, 0, 0.72); backdrop-filter: blur(10px); max-width: 440px; } .ds-win98-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 10px 7px 12px; background: var(--titlebar-grad, linear-gradient(90deg, #102464 0%, #4b24a8 58%, #1464b0 100%)); border-bottom: 1px solid rgba(218, 232, 255, 0.25); } .ds-win98-title { display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #f6f9ff; } .ds-win98-ctrls { display: inline-flex; gap: 3px; } .ds-win98-ctrls span { width: 15px; height: 15px; display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; color: #071024; background: linear-gradient(180deg, #eff5ff 0%, #9cb0d4 100%); border-top: 1px solid #ffffff; border-left: 1px solid #ffffff; border-right: 1px solid #1b2d5c; border-bottom: 1px solid #1b2d5c; } .ds-tracks { padding: 12px; display: flex; flex-direction: column; gap: 8px; } .ds-track { width: 100%; text-align: left; display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 11px 12px; background: var(--surface-recessed, rgba(4, 7, 18, 0.88)); border: 1px solid rgba(154, 180, 224, 0.2); cursor: pointer; transition: border-color 0.16s ease, background 0.16s ease, transform 0.16s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)); } .ds-track:hover, .ds-track-active { background: linear-gradient(90deg, rgba(22, 52, 122, 0.52) 0%, rgba(56, 26, 118, 0.36) 100%); border-color: var(--ocean, #26b8ff); transform: translateX(2px); } .ds-track:focus-visible, .ds-mini-btn:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-track:active { transform: translateX(1px); } .ds-track-num { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ocean-bright, #8eeaff); } .ds-track-name { display: block; font-family: 'Chakra Petch', sans-serif; font-weight: 700; font-size: 1rem; color: #f6f9ff; } .ds-track-sub { display: block; font-family: 'Exo 2', sans-serif; font-size: 0.82rem; color: var(--ink-muted, #8ea1c4); } .ds-track-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--violet-soft, #c9a8ff); } .ds-preview { margin: 0 12px 12px; padding: 12px 13px; background: rgba(4, 7, 16, 0.92); border-top: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-left: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-right: 1px solid rgba(180, 196, 223, 0.22); border-bottom: 1px solid rgba(180, 196, 223, 0.22); } .ds-preview-desc { font-family: 'Exo 2', sans-serif; font-size: 0.84rem; line-height: 1.5; color: var(--ink-secondary, #c0cde3); margin: 0; } .ds-preview-bar { margin-top: 10px; padding-top: 9px; border-top: 1px dashed rgba(180, 196, 223, 0.18); display: flex; align-items: center; justify-content: space-between; gap: 10px; } .ds-preview-meta { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--ink-muted, #8ea1c4); } .ds-mini-btn { padding: 6px 12px; font-family: 'Chakra Petch', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; cursor: pointer; background: var(--btn-chrome-grad, linear-gradient(180deg, rgba(212, 228, 255, 0.16) 0%, rgba(16, 26, 58, 0.88) 52%, rgba(9, 15, 36, 0.94) 100%)); color: var(--chrome-hi, #f3f7ff); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); transition: border-color 0.15s ease, color 0.15s ease; } .ds-mini-btn:hover { border-color: var(--ocean, #26b8ff); color: #ffffff; } .ds-mini-btn:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Project Module Card",
+      "kind": "card",
+      "refersTo": "project-module",
+      "description": "Featured Win98 spotlight repository module with beveled emblem, tabular metadata strip, and tri-color stack tags.",
+      "html": "<article class=\"ds-project-module\"><div class=\"ds-mod-bar\"><span class=\"ds-mod-title\">DISC_01 // JARVIS.AI</span><span class=\"ds-mod-ctrls\" aria-hidden=\"true\"><span>_</span><span>□</span></span></div><div class=\"ds-mod-body\"><div class=\"ds-mod-head\"><div class=\"ds-mod-emblem\" aria-hidden=\"true\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linecap=\"square\" stroke-linejoin=\"miter\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><circle cx=\"12\" cy=\"12\" r=\"9\" stroke-dasharray=\"4 3\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3\"/></svg></div><button class=\"ds-mod-action\" type=\"button\">REPO ↗</button></div><h3 class=\"ds-mod-h3\">JARVIS<span class=\"ds-mod-sub\">assistente de IA local</span></h3><div class=\"ds-mod-meta\"><span class=\"ds-star-pill\">★ 1</span><span>UPD // OUT 2026</span></div><p class=\"ds-mod-desc\">Assistente Windows que roda Qwen3.5-4B na GPU local: voz em pt-BR, pesquisa web com fontes citadas e interface HUD web.</p><div class=\"ds-mod-tags\"><span class=\"ds-tag\">Python</span><span class=\"ds-tag\">Qwen3.5</span><span class=\"ds-tag ds-tag-v\">Whisper STT</span><span class=\"ds-tag ds-tag-s\">Interface Web</span></div></div></article>",
+      "css": ".ds-project-module { max-width: 380px; display: flex; flex-direction: column; background: linear-gradient(165deg, rgba(16, 28, 66, 0.86) 0%, rgba(10, 14, 34, 0.92) 60%, rgba(28, 16, 62, 0.84) 100%); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); box-shadow: 0 16px 40px rgba(0, 0, 0, 0.56); transition: transform 0.22s var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)), border-color 0.2s ease, box-shadow 0.22s ease; } .ds-project-module:hover { transform: translateY(-5px); border-color: var(--ocean, #26b8ff); box-shadow: 0 22px 52px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(38, 184, 255, 0.35); } .ds-mod-bar { display: flex; align-items: center; justify-content: space-between; padding: 7px 10px 7px 12px; background: var(--titlebar-grad, linear-gradient(90deg, #102464 0%, #4b24a8 58%, #1464b0 100%)); border-bottom: 1px solid rgba(218, 232, 255, 0.25); } .ds-mod-title { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: 0.08em; color: #f6f9ff; } .ds-mod-ctrls { display: inline-flex; gap: 3px; } .ds-mod-ctrls span { width: 15px; height: 15px; display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; color: #071024; background: linear-gradient(180deg, #eff5ff 0%, #9cb0d4 100%); border-top: 1px solid #ffffff; border-left: 1px solid #ffffff; border-right: 1px solid #1b2d5c; border-bottom: 1px solid #1b2d5c; } .ds-mod-body { padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 12px; } .ds-mod-head { display: flex; align-items: center; justify-content: space-between; } .ds-mod-emblem { width: 42px; height: 42px; display: grid; place-items: center; background: linear-gradient(145deg, rgba(24, 52, 120, 0.7), rgba(8, 13, 32, 0.94)); border-top: 1px solid rgba(206, 224, 255, 0.45); border-left: 1px solid rgba(206, 224, 255, 0.45); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); color: var(--ocean-bright, #8eeaff); } .ds-mod-action { padding: 6px 11px; font-family: 'Chakra Petch', sans-serif; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; cursor: pointer; color: var(--chrome-hi, #f3f7ff); background: var(--btn-chrome-grad, linear-gradient(180deg, rgba(212, 228, 255, 0.16) 0%, rgba(16, 26, 58, 0.88) 52%, rgba(9, 15, 36, 0.94) 100%)); border-top: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-left: 1px solid var(--bevel-light, rgba(218, 232, 255, 0.44)); border-right: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); border-bottom: 1px solid var(--bevel-dark, rgba(24, 38, 82, 0.92)); transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease; } .ds-mod-action:hover { border-color: var(--ocean, #26b8ff); color: #040914; background: var(--btn-ocean-grad, linear-gradient(180deg, #dff7ff 0%, #61d4ff 44%, #1e8fe8 100%)); } .ds-mod-action:focus-visible { outline: 2px solid var(--ocean, #26b8ff); outline-offset: 2px; } .ds-mod-action:active { transform: translateY(1px); } .ds-mod-h3 { margin: 0; font-family: 'Chakra Petch', sans-serif; font-size: 1.32rem; font-weight: 700; line-height: 1.15; color: #f4f8ff; } .ds-mod-sub { display: block; margin-top: 4px; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 500; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ocean-bright, #8eeaff); } .ds-mod-meta { display: flex; align-items: center; justify-content: space-between; padding: 7px 10px; background: rgba(4, 7, 16, 0.72); border: 1px solid rgba(180, 206, 245, 0.14); font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--ink-muted, #8ea1c4); } .ds-star-pill { color: var(--violet-soft, #c9a8ff); font-weight: 600; } .ds-mod-desc { margin: 0; font-family: 'Exo 2', sans-serif; font-size: 0.92rem; line-height: 1.62; color: var(--ink-secondary, #c0cde3); } .ds-mod-tags { display: flex; flex-wrap: wrap; gap: 6px; padding-top: 10px; border-top: 1px dashed rgba(180, 206, 245, 0.18); } .ds-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 500; padding: 4px 9px; color: #d6f4ff; background: rgba(38, 184, 255, 0.12); border: 1px solid rgba(38, 184, 255, 0.34); } .ds-tag-v { color: #e4d4ff; background: rgba(139, 77, 255, 0.14); border-color: rgba(176, 134, 255, 0.38); } .ds-tag-s { color: #e6eefc; background: rgba(180, 196, 223, 0.12); border-color: rgba(180, 196, 223, 0.32); }"
+    },
+    {
+      "name": "Acrylic Stack Plate & Skill Chips",
+      "kind": "custom",
+      "refersTo": "acrylic-plate",
+      "description": "DualShock-inspired translucent ocean-to-violet shell with etched 24px PCB grid and beveled hardware skill chips.",
+      "html": "<aside class=\"ds-acrylic-plate\"><div class=\"ds-acrylic-bar\"><span class=\"ds-acrylic-title\">STACK_SHELL.CFG</span><span class=\"ds-acrylic-ctrls\" aria-hidden=\"true\"><span>_</span><span>□</span><span>×</span></span></div><div class=\"ds-acrylic-inner\"><h3 class=\"ds-acrylic-h3\">Stack &amp; habilidades</h3><div class=\"ds-skill-label\">Core &amp; Web</div><div class=\"ds-skills-wrap\"><span class=\"ds-skill ds-skill-hl\">Python</span><span class=\"ds-skill ds-skill-hl\">FastAPI</span><span class=\"ds-skill ds-skill-hl\">React / Vite</span><span class=\"ds-skill\">WebAssembly</span><span class=\"ds-skill\">Playwright</span></div></div></aside>",
+      "css": ".ds-acrylic-plate { position: relative; overflow: hidden; max-width: 360px; background: linear-gradient(155deg, rgba(24, 54, 130, 0.56) 0%, rgba(16, 18, 48, 0.84) 54%, rgba(56, 24, 116, 0.62) 100%); border-top: 1px solid rgba(186, 224, 255, 0.52); border-left: 1px solid rgba(186, 224, 255, 0.42); border-right: 1px solid rgba(38, 184, 255, 0.32); border-bottom: 1px solid rgba(139, 77, 255, 0.44); box-shadow: 0 22px 50px rgba(0, 0, 0, 0.66), inset 0 1px 0 rgba(255, 255, 255, 0.25); backdrop-filter: blur(12px); } .ds-acrylic-plate::before { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0.16; background-image: linear-gradient(rgba(142, 234, 255, 0.45) 1px, transparent 1px), linear-gradient(90deg, rgba(201, 168, 255, 0.4) 1px, transparent 1px); background-size: 24px 24px; } .ds-acrylic-bar { position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; padding: 7px 10px 7px 12px; background: var(--titlebar-muted, linear-gradient(90deg, #0d183b 0%, #241954 58%, #103263 100%)); border-bottom: 1px solid rgba(218, 232, 255, 0.25); } .ds-acrylic-title { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; color: #f6f9ff; } .ds-acrylic-ctrls { display: inline-flex; gap: 3px; } .ds-acrylic-ctrls span { width: 15px; height: 15px; display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-size: 0.62rem; font-weight: 700; color: #071024; background: linear-gradient(180deg, #eff5ff 0%, #9cb0d4 100%); border-top: 1px solid #ffffff; border-left: 1px solid #ffffff; border-right: 1px solid #1b2d5c; border-bottom: 1px solid #1b2d5c; } .ds-acrylic-inner { position: relative; z-index: 2; padding: 22px 22px 24px; } .ds-acrylic-h3 { margin: 0 0 16px; font-family: 'Chakra Petch', sans-serif; font-size: 1rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #ffffff; } .ds-skill-label { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ocean-bright, #8eeaff); margin-bottom: 8px; } .ds-skills-wrap { display: flex; flex-wrap: wrap; gap: 7px; } .ds-skill { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; font-weight: 500; padding: 5px 10px; color: #eef5ff; background: rgba(5, 9, 24, 0.78); border-top: 1px solid rgba(196, 218, 255, 0.36); border-left: 1px solid rgba(196, 218, 255, 0.36); border-right: 1px solid rgba(18, 32, 74, 0.9); border-bottom: 1px solid rgba(18, 32, 74, 0.9); transition: border-color 0.15s ease, transform 0.15s ease; } .ds-skill:hover { border-color: var(--ocean, #26b8ff); transform: translateY(-1px); } .ds-skill-hl { background: linear-gradient(180deg, rgba(38, 184, 255, 0.24) 0%, rgba(14, 34, 86, 0.84) 100%); border-color: rgba(114, 218, 255, 0.56); color: #ffffff; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "PS2 Disc Archive",
+    "overview": "Every screen element behaves like a precision piece of 2000–2004 PlayStation 2 system software and Win98/2000 archival hardware floating over an obsidian cobalt void. Translucent DualShock-era ocean-cyan and atomic-violet acrylic shells, razor-sharp 1px directional bevels, and extruded liquid-chrome display typography give the portfolio unmistakable physical materiality without sacrificing recruiter-grade scan speed.\n\nThis system explicitly rejects generic neon SaaS pill-cards, bubbly rounded containers, acid-lime cyberpunk clichés, and flat black backgrounds devoid of spatial depth. Atmospheric texture stays strictly subordinate to legibility: the real-time Three.js liquid-chrome 5-point star and gliding perspective wireframe horizon fade back as visitors scroll into dense project metadata, while subtle CRT scanlines and a masked halftone veil remain non-interactive behind crisp high-contrast silver-white prose.",
+    "keyCharacteristics": [
+      "Orthogonal zero-radius hardware geometry (`0px` corners across windows, tabs, and chips; `1px` micro-chamfer only on `.btn` action controls).",
+      "Four-side directional 1px Win98/2000 bevels (`--bevel-light` top/left, `--bevel-dark` right/bottom) that invert for recessed telemetry wells and active button presses.",
+      "Dual translucent spectral accents — ocean cyan (`#26b8ff`) for primary action and telemetry focus, atomic violet (`#8b4dff`) for secondary depth and disc indexing — anchored by brushed chrome silver (`#f3f7ff`) headlines.",
+      "Continuous disc-track cataloging (`DISC_01`, `TRK 01`, `ONLINE // HH:MM:SS`) in tabular monospace paired with clean achromatic reading copy (`#eef4ff` / `#c0cde3`).",
+      "Real-time WebGL atmospheric backdrop paired with static structural clarity and full `prefers-reduced-motion` degradation."
+    ],
+    "rules": [
+      {
+        "name": "The Spectral Dual-Accent Rule",
+        "body": "Limit chromatic energy strictly to ocean cyan (`#26b8ff` / `#8eeaff`) for primary actions and system focus, and atomic violet (`#8b4dff` / `#c9a8ff`) for secondary hardware depth and metadata tags. Never introduce warm neon, acid green, or uncalibrated third accents; audit by verifying every interactive state resolves to cyan, violet, or chrome neutral.",
+        "section": "colors"
+      },
+      {
+        "name": "The Achromatic Reading Rule",
+        "body": "Long-form descriptions, list entries, and biographical prose stay on cool silver-white registers (`#eef4ff` and `#c0cde3`) against dark obsidian-cobalt wells (`rgba(9, 14, 32, 0.84)` or deeper), reserving saturated cyan and violet exclusively for interactive triggers, structural edges, and short metadata markers.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Disc-Index Rule",
+        "body": "Every numeric counter, timestamp, track identifier, and repository count (`TRK 01`, `DISC_01`, `ONLINE // 14:22:08`, `UPD // OUT 2026`) must render in `JetBrains Mono` with `font-variant-numeric: tabular-nums` (`.tabular`) so live clock ticks and GitHub sync updates never cause horizontal jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Bevel-Before-Shadow Rule",
+        "body": "Every raised container and interactive control must declare its physical elevation first through directional 1px borders (`--bevel-light` on top/left, `--bevel-dark` on right/bottom) before applying ambient black drop shadows. Recessed wells invert the light source (`--bevel-dark` top/left, subtle chrome/spectral bottom/right) plus an inner shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use strict orthogonal `0px` corners on windows, cards, tabs, and chips (reserving `1px` micro-chamfer solely for `.btn`) with four-side 1px directional bevels (`--bevel-light` top/left, `--bevel-dark` right/bottom).",
+      "Do anchor all copy on cool achromatic silver-white inks (`#eef4ff`, `#c0cde3`) over obsidian-cobalt surfaces (`#05060b`, `rgba(9, 14, 32, 0.84)`), reserving `#040914` dark ink for ocean-cyan gradient fills.",
+      "Do pair `Chakra Petch` uppercase headlines and labels with `Exo 2` body copy and `JetBrains Mono` (`tabular-nums`) for every track index, timestamp, and GitHub sync count.",
+      "Do keep atmospheric WebGL, CRT scanlines (`2.2%`), and halftone textures (`9%`) non-interactive (`pointer-events: none`) and attenuate `#bg3d` opacity down to `0.28` as the user scrolls into content.",
+      "Do respect `prefers-reduced-motion: reduce` by freezing WebGL time (`t = 0`), disabling typing animation loops, and pausing pulsing LED/cursor keyframes.",
+      "Do preserve synchronous fallback rendering (`FALLBACK_REPOS`) before async GitHub REST API and `repos.json` hydration so first paint is never empty."
+    ],
+    "donts": [
+      "Don't introduce bubbly rounded cards (`>= 8px` radius), pill-shaped buttons (`999px`), or generic floating SaaS glassmorphism without directional 1px Win98 bevels.",
+      "Don't add acid-lime, hot-pink, orange, or uncalibrated neon accents outside the ocean-cyan (`#26b8ff` / `#8eeaff`), atomic-violet (`#8b4dff` / `#c9a8ff`), and brushed-chrome (`#f3f7ff` / `#b4c4df`) palette.",
+      "Don't turn decorative Win98 titlebar glyphs (`_ □ ×`) into fake interactive traps or expose them to assistive technology (keep `aria-hidden=\"true\"`).",
+      "Don't use `JetBrains Mono` for multi-sentence body paragraphs or drop readable interface labels below `0.75rem` (`12px`).",
+      "Don't rely on `transition: all` on interactive controls; animate explicit GPU-friendly properties (`transform`, `border-color`, `background`, `color`, `box-shadow`, `opacity`) with `var(--ease-out-expo)` or crisp `0.16s`–`0.22s` detents.",
+      "Don't fabricate metrics, testimonials, or unverified repository counts; every displayed star, date, and demo button must originate from live GitHub sync or verified local fallback metadata."
+    ]
+  }
+}
