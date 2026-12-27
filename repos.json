@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:57:11.190Z",
+  "generated_at": "2026-12-27T12:11:56.044Z",
   "username": "PrK071",
   "repos": [
     {
@@ -12,8 +12,34 @@
       "forks_count": 0,
       "fork": false,
       "topics": [],
-      "pushed_at": "2026-12-26T21:07:30Z",
+      "pushed_at": "2026-12-27T07:16:53Z",
       "updated_at": "2026-08-24T01:39:20Z"
+    },
+    {
+      "name": "BloodStrikeExternal",
+      "description": "Reproducible static analysis and build-specific evidence for Blood Strike; no operational cheat implementation.",
+      "html_url": "https://github.com/PrK071/BloodStrikeExternal",
+      "homepage": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "topics": [],
+      "pushed_at": "2026-12-27T04:56:12Z",
+      "updated_at": "2026-12-27T04:48:01Z"
+    },
+    {
+      "name": "artigo-kernel-windows",
+      "description": null,
+      "html_url": "https://github.com/PrK071/artigo-kernel-windows",
+      "homepage": null,
+      "language": "Rich Text Format",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "fork": false,
+      "topics": [],
+      "pushed_at": "2026-12-27T04:34:53Z",
+      "updated_at": "2026-12-27T05:27:44Z"
     },
     {
       "name": "artigo-plasticidade-pos-backpro",
@@ -40,19 +66,6 @@
       "topics": [],
       "pushed_at": "2026-12-26T10:14:31Z",
       "updated_at": "2026-12-26T08:32:40Z"
-    },
-    {
-      "name": "artigo-kernel-windows",
-      "description": null,
-      "html_url": "https://github.com/PrK071/artigo-kernel-windows",
-      "homepage": null,
-      "language": "TeX",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "fork": false,
-      "topics": [],
-      "pushed_at": "2026-12-26T08:39:35Z",
-      "updated_at": "2026-12-26T01:14:19Z"
     },
     {
       "name": "mtc-bot",
